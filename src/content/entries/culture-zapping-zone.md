@@ -3,7 +3,7 @@ id: culture-zapping-zone
 slug: zapping-zone-disney-channel-brasil
 title: "Zapping Zone: um estúdio jovem no Disney Channel brasileiro"
 aliases: ["Zapping Zone", "ZZ"]
-summary: "Programa anunciado como ao vivo no lançamento brasileiro do Disney Channel, com apresentadores locais no centro da programação juvenil."
+summary: "Programa juvenil produzido localmente pelo Disney Channel a partir de 2001, com apresentadores brasileiros, brincadeiras e interação com o público entre atrações do canal."
 type: television_program
 period_start: 2001
 categories: ["televisão infantil", "TV por assinatura", "programação brasileira"]
@@ -22,17 +22,19 @@ blog_refs: []
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps: []
 ---
 
-*Zapping Zone* está confirmado em fonte contemporânea, não só em lembrança de fã. Na cobertura do lançamento brasileiro do Disney Channel, em abril de 2001, a *Folha Online* descreveu o programa como uma atração interativa, ao vivo, voltada ao público jovem e apresentada por brasileiros. A grade prevista era de segunda a sexta, das 18h às 20h.
 
-Em agosto daquele ano, outra reportagem da *Folha* distinguiu o programa da programação importada: o canal tinha três produções feitas no país, entre elas *Zapping Zone*. Esse ponto dá ao programa uma posição própria na história da TV paga brasileira. Ele era uma janela para o catálogo Disney, mas também um espaço de apresentação local, com gente daqui conduzindo a faixa e convocando o público para participar.
+*Zapping Zone* foi um programa juvenil do Disney Channel produzido no Brasil a partir de 2001. Apresentado por brasileiros, combinava conversas em estúdio, brincadeiras e participação do público com a programação de séries e desenhos do canal.
 
-A forma mudou com o tempo. Em entrevista de 2022, Rafael Baronesi, que apresentou o programa entre 2004 e 2009, recordou a etapa inicial no Brasil e a mudança posterior para gravações na Argentina. Segundo a reportagem da *Tangerina*, no SBT o formato chegou a ser ao vivo; já na fase do Disney Channel vivida por Baronesi (2004–2009), era gravado em sequência, com margem para improviso. Essa descrição se limita ao período dele, não a cada temporada da atração.
+## Lançamento e formato
 
-É tentador resumir o *Zapping Zone* como intervalo entre desenhos. A documentação sugere outra leitura: ele foi um formato de estúdio pensado para a juventude, no qual apresentadores, brincadeiras e séries conviviam na mesma faixa. A interatividade era parte do convite televisivo de então — uma ponte entre a tela a cabo, a programação do canal e a participação do espectador.
+Na cobertura do lançamento brasileiro do Disney Channel, em abril de 2001, a *Folha Online* descreveu *Zapping Zone* como uma atração interativa, ao vivo e voltada ao público jovem, exibida de segunda a sexta-feira, das 18h às 20h. Em agosto daquele ano, outra reportagem incluiu o programa entre as produções feitas no país.
+
+O formato e o modo de produção mudaram ao longo do tempo. Rafael Baronesi, apresentador entre 2004 e 2009, recordou em entrevista à *Tangerina* que, durante sua participação, o programa era gravado na Argentina em sequência, com espaço para improviso. A entrevista distingue essa fase da etapa anterior do formato no SBT, que chegou a ser transmitida ao vivo.
+
 
 ## Fontes
 

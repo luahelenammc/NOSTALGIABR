@@ -5,7 +5,7 @@ title: Habbo Hotel
 aliases:
   - Habbo
   - Habbo Hotel (mundo virtual)
-summary: Mundo social online da Sulake em que pessoas interagem por avatares, decoram quartos e participam de atividades criadas pela equipe ou pelos próprios usuários.
+summary: "Mundo social online da Sulake, estabelecido em 2000, no qual usuários interagem por avatares, decoram quartos e participam de jogos e atividades criados pela equipe ou pela comunidade."
 type: software
 period_start: 2000
 categories:
@@ -36,25 +36,25 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps:
   - Não foram localizadas nesta rodada fontes independentes sobre a cronologia específica do Habbo brasileiro, seus picos de usuários ou práticas locais de comunidade.
   - Dados de alcance publicados pela própria empresa são autorrelatados e não foram usados para descrever a popularidade no Brasil.
 ---
 
-Habbo Hotel é um mundo social online da Sulake, acessado por meio de avatares e espaços virtuais. A empresa descreve o serviço como um lugar para conhecer pessoas, fazer amizades e criar conteúdo. A Sulake informa que foi fundada em 2000 e que seu serviço online de expressão social se organiza em torno do Habbo; a ficha oficial do projeto Habbo Collectibles identifica o jogo como estabelecido em 2000.
 
-## Um lugar composto por quartos e atividades
+Habbo Hotel é um mundo social online desenvolvido pela empresa finlandesa Sulake. Estabelecido em 2000, o serviço permite que usuários interajam por meio de avatares, decorem quartos virtuais e participem de jogos e atividades. A empresa descreve o Habbo como uma plataforma de expressão social e criação de conteúdo.
 
-A interface e as regras do Habbo combinam conversa, decoração e jogo. A ajuda oficial em português distingue jogos e competições criados pelos próprios usuários daqueles promovidos pelo site. Assim, “jogar Habbo” pode descrever coisas diferentes: decorar um quarto, participar de uma atividade organizada, conversar ou inventar uma brincadeira dentro do mundo.
+## Quartos, jogos e comunidades
 
-Essa combinação faz do Habbo uma obra e também uma plataforma de sociabilidade. O sistema fornece o espaço, os objetos e as regras básicas; as pessoas montam ambientes e atividades que mudam a experiência. A página atual de termos da empresa identifica a Sulake Oy, sediada na Finlândia, como responsável pelo serviço Habbo Hotel.
+Os quartos são espaços centrais do serviço: podem ser decorados com mobiliário virtual e usados para conversa, encontros e atividades. A ajuda oficial em português distingue jogos e competições criados pelos próprios usuários daqueles organizados pela equipe do site. A experiência inclui, portanto, tanto desafios quanto sociabilidade e criação de ambientes.
 
-## O recorte brasileiro
+O serviço combina recursos definidos pela Sulake com espaços e eventos criados pela comunidade. Os termos atuais identificam a Sulake Oy, sediada na Finlândia, como responsável pelo Habbo Hotel.
 
-O inventário editorial do projeto inclui uma publicação intitulada “Habbo Hotel”, e o atendimento oficial mantém páginas específicas em português para os hotéis Habbo.BR e Habbo.PT. Esses registros sustentam a presença do serviço no recorte do arquivo e do suporte em português. Eles não permitem afirmar quantos usuários brasileiros participaram, quais salas se tornaram populares ou como a comunidade mudou em cada período.
+## Habbo no Brasil
 
-Histórias de quartos, grupos e amizades podem ser preservadas como memórias identificadas. Para reconstituir a cronologia do hotel brasileiro em escala, ainda são necessárias fontes locais independentes, registros arquivados e relatos contextualizados.
+O suporte oficial mantém páginas em português para Habbo.BR e Habbo.PT, e o acervo do Blog Nostalgia inclui uma publicação sobre o serviço. Esses registros não reconstituem a cronologia da comunidade brasileira ou seus períodos de maior atividade; essa história pode ser ampliada por versões arquivadas e relatos identificados de participantes.
+
 
 ## Fontes
 

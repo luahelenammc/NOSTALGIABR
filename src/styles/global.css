@@ -177,7 +177,6 @@ p { margin: 0; }
   border: 1px solid var(--line);
 }
 .skip-link:focus { transform: none; }
-
 .masthead {
   border-block-end: 1px solid var(--line);
   background: var(--surface);
@@ -357,7 +356,6 @@ p { margin: 0; }
 
 .button-outline, .button-soft { border-color: var(--line); color: var(--ink); }
 .button-outline:hover, .button-soft:hover { background: var(--inset); color: var(--teal-strong); text-decoration: underline; }
-
 .archive-docket {
   display: flex;
   flex-direction: column;
@@ -537,8 +535,7 @@ p { margin: 0; }
 .article-aliases { margin-block-start: .65rem; color: var(--muted); font-size: .9rem; }
 .article-meta {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  flex-wrap: wrap;  align-items: center;
   gap: .5rem 1.4rem;
   margin-block-start: 1.1rem;
   color: var(--muted);
@@ -717,8 +714,7 @@ input[type="search"]::placeholder { color: var(--muted); }
 @media (max-width: 25rem) {
   .wordmark { font-size: .97rem; gap: .4rem; }
   .brand-mark { width: 1.95rem; height: 1.95rem; font-size: 1.2rem; }
-  .top-nav { justify-content: space-between; gap: .35rem; }
-  .top-nav a { font-size: .78rem; }
+  .top-nav { justify-content: space-between; gap: .35rem; }  .top-nav a { font-size: .78rem; }
   .utility-nav { gap: .32rem; }
   .search-pill { padding-inline: .6rem; }
   .hero h1 { font-size: clamp(2.7rem, 10.6vw, 3.3rem); }
@@ -897,8 +893,7 @@ body {
 .entry-card, .contribute-card {
   border: 1px solid #a4bfd8;
   border-radius: .9rem;
-  background: linear-gradient(180deg, #fff, #eef6fd);
-  box-shadow: 0 1px 0 #fff inset, 0 3px 0 #bfd2e4, 0 6px 12px rgba(41,82,120,.11);
+  background: linear-gradient(180deg, #fff, #eef6fd);  box-shadow: 0 1px 0 #fff inset, 0 3px 0 #bfd2e4, 0 6px 12px rgba(41,82,120,.11);
   transition: transform .18s ease, box-shadow .18s ease;
 }
 .entry-card:hover, .contribute-card:hover {
@@ -1033,4 +1028,21 @@ input[type="search"] {
   }
   .hero::before, .hero::after { display: none; }
   .article-header :is(h1,p,a) { color: #000; }
+}
+
+/* Spacing pass: balance the article trail and the window frame. */
+.site-main:has(> .breadcrumbs) { padding-block-start: clamp(.9rem, 2.1vw, 1.6rem); }
+.breadcrumbs { padding-block: 0; margin-block-end: clamp(1rem, 2vw, 1.4rem); }
+.breadcrumbs ol { gap: .3rem .55rem; }
+.breadcrumbs li:last-child { overflow-wrap: anywhere; }
+.article-header { padding-block-start: clamp(1.6rem, 3.4vw, 2.65rem); padding-block-end: clamp(1.35rem, 2.5vw, 1.8rem); }
+.article-grid { gap: clamp(1.25rem, 2.6vw, 2.2rem); }
+.article-main { min-width: 0; }
+.article-content > :is(h2, h3, h4):first-child { margin-block-start: .25em; }
+.article-content :is(p, ul, ol, blockquote, pre) { margin-block-end: 1em; }
+@media (max-width: 43rem) {
+  .site-main:has(> .breadcrumbs) { padding-block-start: .8rem; }
+  .breadcrumbs { margin-block-end: .85rem; }
+  .article-header { padding-block: 1.45rem 1.2rem; }
+  .article-grid { padding: .9rem; gap: 1.1rem; }
 }

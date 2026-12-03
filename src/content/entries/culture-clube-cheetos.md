@@ -3,7 +3,7 @@ id: culture-clube-cheetos
 slug: clube-cheetos-vestigios-publicos
 title: "Clube Cheetos: o que a documentação pública permite afirmar"
 aliases: ["Clube Cheetos"]
-summary: "Um ambiente virtual infantil aparece no portfólio de quem o desenvolveu; a página confirma o projeto, mas não data sua circulação nem reconstitui a experiência completa."
+summary: "Projeto de ambiente virtual infantil desenvolvido para a marca Cheetos e documentado no portfólio do estúdio Zinios, com jogos, cenários e uma área central chamada Control Cheetos."
 type: platform
 categories: ["internet infantil", "jogos online", "publicidade e consumo", "preservação digital"]
 portals: [internet, games, brinquedos, vestigios]
@@ -20,17 +20,19 @@ blog_refs:
 related_ids: ["culture-brindes-colecionismo"]
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps: ["A página do estúdio não informa o ano de lançamento, a duração do serviço nem os recursos acessíveis aos jogadores além do escopo de criação descrito.", "Nenhuma imagem, depoimento privado ou material exclusivo de terceiros foi reproduzido."]
 ---
 
-Há uma fonte pública de primeira mão que confirma a existência do Clube Cheetos: o portfólio do estúdio Zinios. A página identifica o projeto como um ambiente virtual infantil encomendado para Cheetos/PepsiCo por meio da agência Usina de Desenho. A equipe atribui a si a criação dos jogos, dos cenários, das ilustrações, das telas de abertura e do “Control Cheetos”, descrito como o centro das ações do jogador dentro do clube.
 
-Isso permite dizer que houve um projeto digital de marca com jogos e um espaço infantil, além de indicar quem participou de sua criação. Não permite, por si só, datar o lançamento, calcular por quanto tempo ficou disponível, explicar todas as atividades do site ou medir quantas crianças o usaram. O aviso de direitos autorais no rodapé da página do estúdio não é uma data do Clube Cheetos; é uma informação do próprio portfólio.
+Clube Cheetos foi um projeto digital infantil associado à marca Cheetos e desenvolvido pelo estúdio Zinios por meio da agência Usina de Desenho. O portfólio do estúdio descreve um ambiente virtual com jogos, cenários, ilustrações, telas de abertura e uma área chamada “Control Cheetos”.
 
-Essa diferença entre comprovação e reconstrução é o centro do caso. Uma página profissional pode confirmar que uma experiência foi encomendada e nomear parte da estrutura que a compunha. Ela não substitui o ambiente em funcionamento, seus arquivos nem a documentação de uso. O que se pode descrever com segurança é o desenho geral deixado pelo estúdio: um mundo infantil com jogos, cenários e uma interface centralizadora.
+## Projeto e documentação
 
-Aqui, o arquivo incompleto também pede uma escolha de método: não preencher o que falta com lembranças de terceiros nem transformar ilustrações do portfólio em prova de recursos que a página não descreve. O Clube Cheetos já é interessante como objeto da internet brasileira por essa combinação modesta e específica — uma campanha comercial que adotou a linguagem de um espaço virtual, registrada hoje por quem recebeu o trabalho de criá-lo.
+A página da Zinios é uma fonte direta sobre a criação do ambiente: identifica o projeto e lista componentes produzidos pela equipe. O registro caracteriza o Clube Cheetos como uma ação de marca que adotou elementos de mundos virtuais e jogos online.
+
+O portfólio não informa o ano de lançamento, a duração do serviço ou quais atividades estavam disponíveis além das descritas. Também não apresenta dados de acesso ou depoimentos de participantes. A cronologia e a experiência cotidiana do público permanecem pouco documentadas.
+
 
 ## Fontes
 

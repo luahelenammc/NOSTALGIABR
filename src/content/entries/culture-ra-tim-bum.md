@@ -3,7 +3,7 @@ id: culture-ra-tim-bum
 slug: ra-tim-bum-formato-em-quadros
 title: "Rá-Tim-Bum: televisão infantil em pequenas peças"
 aliases: ["Rá-Tim-Bum", "Rá Tim Bum"]
-summary: "Um programa pensado como mosaico: quadros independentes, aprendizagem lúdica e uma forma de assistir que dispensava um apresentador central."
+summary: "Programa infantil da TV Cultura exibido a partir de 1990, estruturado como uma sequência de quadros independentes que combinavam histórias, animações, música e conteúdos educativos."
 type: television_program
 period_start: 1990
 period_end: 1994
@@ -24,17 +24,23 @@ blog_refs:
 related_ids: ["culture-cade-o-leo", "culture-zapping-zone"]
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps: []
 ---
 
-O *Rá-Tim-Bum* não precisava de um mestre de cerimônias para manter a casa em ordem. Sua unidade vinha da montagem: um quadro terminava, outro começava, e cada pequena peça tinha elenco, linguagem e assunto próprios. A TV Cultura registra a estreia em 5 de fevereiro de 1990 e descreve a atração como uma sequência de quadros independentes voltados à pré-alfabetização, com temas como higiene, ecologia, cidadania, português e matemática.
 
-Essa forma fazia da troca de registro parte da brincadeira. A própria moldura narrativa mostrava uma família sentada diante da televisão no começo e no fim, enquanto entre esses momentos surgiam personagens, animações, canções e pequenas lições. A estrutura não escondia que aquilo era televisão: convidava a criança a olhar para ela, mas sem deixar que um único apresentador comandasse todo o passeio.
+*Rá-Tim-Bum* é um programa infantil produzido pela TV Cultura e exibido a partir de 1990. Sua estrutura reúne quadros independentes, com personagens, técnicas e assuntos variados, sem um apresentador central. A TV Cultura registra a estreia em 5 de fevereiro de 1990 e conteúdos voltados à pré-alfabetização, como higiene, ecologia, cidadania, português e matemática.
 
-Em entrevista à *Folhinha*, Fernando Meirelles contou que o projeto foi concebido junto com Flávio de Souza a partir de uma encomenda com conteúdos de pré-escola. Marcelo Tas recordou um computador usado para reorganizar os quadros e variar a sequência. Ele comparou a experiência a uma navegação não linear; essa é a lembrança de um integrante da equipe, e ajuda a nomear uma característica formal que também aparece na descrição institucional do programa.
+## Formato e produção
 
-A TV Cultura situa a produção entre 1990 e 1994 e informa que ela abriu caminho para outras obras do universo Rá-Tim-Bum. O elo não é apenas o nome que reaparece depois: é a ideia de que uma atração infantil pode ensinar, contar histórias e mudar de linguagem de um bloco para o outro. Visto assim, o programa se parece menos com uma sala de aula televisionada do que com uma caixa de peças que a edição monta em novas combinações.
+O programa alternava esquetes, animações, canções e pequenas histórias. Uma moldura narrativa mostrava uma família diante da televisão no início e no fim da atração; entre essas cenas, os quadros mudavam de linguagem e elenco.
+
+Em entrevista à *Folhinha*, Fernando Meirelles contou que concebeu o projeto com Flávio de Souza a partir de uma encomenda de conteúdos para a pré-escola. Marcelo Tas recordou o uso de um computador para reorganizar os quadros e variar sua sequência, comparando essa possibilidade a uma navegação não linear.
+
+## Legado
+
+A TV Cultura situa a produção entre 1990 e 1994 e a relaciona a outras obras do universo *Rá-Tim-Bum*. A montagem em segmentos permitia alternar temas educativos e formas audiovisuais, característica que marcou o programa.
+
 
 ## Fontes
 

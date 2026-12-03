@@ -3,7 +3,7 @@ id: culture-os-padrinhos-magicos
 slug: os-padrinhos-magicos-fox-kids-brasil
 title: "Os Padrinhos Mágicos: Nickelodeon na tela da Fox Kids"
 aliases: ["The Fairly OddParents", "Os Padrinhos Mágicos"]
-summary: "Uma série da Nickelodeon cujo caminho brasileiro passou pela Fox Kids e pela Jetix — um lembrete de que origem e canal de exibição nem sempre coincidem."
+summary: "Série animada norte-americana da Nickelodeon exibida no Brasil pela Fox Kids e pela Jetix durante parte dos anos 2000, antes de a Nickelodeon retomar os direitos de exibição."
 type: television_program
 period_start: 2001
 period_end: 2005
@@ -27,17 +27,19 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps: []
 ---
 
-Cosmo e Wanda são da Nickelodeon; no começo da circulação brasileira de *Os Padrinhos Mágicos*, a televisão de muitas crianças podia encontrá-los na Fox Kids. Parece erro de etiqueta, mas é uma história bem documentada de licenciamento: a origem de uma série e o canal que a exibe em cada país podem seguir trajetos diferentes.
 
-A Frederator Studios, que produziu o projeto, registra que a criação de Butch Hartman surgiu na antologia *Oh Yeah! Cartoons* antes de virar série da Nickelodeon em 2001. No Brasil, a grade publicada pela *Folha de S.Paulo* já listava o desenho na Fox Kids em abril de 2003. Uma retrospectiva da *NaTelinha* situa a estreia do desenho na Fox Kids em maio de 2003 e relata que, em 2005, a Nickelodeon retomou os direitos a partir de temporadas posteriores; a grade contemporânea da *Folha* já o listava na Fox Kids em abril de 2003.
+*Os Padrinhos Mágicos* (*The Fairly OddParents*) é uma série animada criada por Butch Hartman e produzida pela Frederator Studios para a Nickelodeon. Estreou como série em 2001. No Brasil, foi exibida pela Fox Kids e pela Jetix durante parte dos anos 2000.
 
-Esse percurso explica por que a lembrança de canal pode variar sem que a memória de quem assistia esteja “errada”. O desenho tinha uma identidade de produção ligada à Nickelodeon, mas um pedaço importante de sua circulação brasileira ocorreu por outra emissora. A Fox Kids passou a usar o nome Jetix no Brasil em 2004. A grade contemporânea da *Folha* registra *Os Padrinhos Mágicos* nesse canal em dezembro de 2005; a mudança de direitos é relatada retrospectivamente pela *NaTelinha*.
+## Produção e exibição no Brasil
 
-O efeito cultural da televisão por assinatura também está nesse detalhe miúdo: o logotipo na vinheta podia contar uma história diferente da marca impressa no produto. *Os Padrinhos Mágicos* não deixa de ser uma criação Nick por ter passado pela Fox Kids/Jetix. Mas para reconstruir como chegou ao público brasileiro, olhar só para o catálogo de origem apaga um capítulo inteiro da experiência local.
+A Frederator registra que a série surgiu a partir da antologia *Oh Yeah! Cartoons* antes de ganhar produção própria. Em abril de 2003, a grade publicada pela *Folha de S.Paulo* já incluía o desenho na Fox Kids. Uma retrospectiva da *NaTelinha* situa sua estreia brasileira no canal em maio daquele ano e relata que a Nickelodeon retomou os direitos em 2005, a partir de temporadas posteriores.
+
+A Fox Kids passou a se chamar Jetix no Brasil em 2004. A programação da *Folha* registra *Os Padrinhos Mágicos* na grade do Jetix em dezembro de 2005. Assim, embora a série tenha origem na Nickelodeon, parte de sua circulação brasileira ocorreu em outros canais.
+
 
 ## Fontes
 
