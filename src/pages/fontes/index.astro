@@ -2,7 +2,7 @@
 import { getCollection } from "astro:content";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import { entryPath } from "../../lib/paths";
-import sourceCatalog from "../../data/blog-sources.json";
+import { blogSourceCatalog } from "../../lib/blog-source-catalog";
 
 const entries = await getCollection("entries", ({ data }) => data.status === "published");
 const byUrl = new Map<string, typeof entries>();
@@ -13,9 +13,9 @@ for (const entry of entries) {
     byUrl.set(url, matches);
   }
 }
-const sources = [...sourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+const sources = [...blogSourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
 const linked = sources.filter((source) => byUrl.has(source.canonical_url)).length;
-const retrieved = new Date(`${sourceCatalog.retrieved_at.slice(0, 10)}T00:00:00Z`).toLocaleDateString("pt-BR", { timeZone: "UTC" });
+const retrieved = new Date(`${blogSourceCatalog.retrieved_at.slice(0, 10)}T00:00:00Z`).toLocaleDateString("pt-BR", { timeZone: "UTC" });
 const dateFormatter = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" });
 ---
 <SiteLayout title="Acervo do Blog Nostalgia" description="Índice de proveniência dos posts públicos do Blog Nostalgia.">
@@ -26,7 +26,7 @@ const dateFormatter = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: 
     <dl class="coverage-count">
       <div><dt>Posts inventariados</dt><dd>{sources.length}</dd></div>
       <div><dt>Ligados a verbetes publicados</dt><dd>{linked}</dd></div>
-      <div><dt>Data da coleta</dt><dd><time datetime={sourceCatalog.retrieved_at}>{retrieved}</time></dd></div>
+      <div><dt>Data da coleta</dt><dd><time datetime={blogSourceCatalog.retrieved_at}>{retrieved}</time></dd></div>
     </dl>
   </header>
   <div class="source-tools" hidden>

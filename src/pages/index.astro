@@ -3,13 +3,13 @@ import { getCollection } from "astro:content";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PortalCard from "../components/PortalCard.astro";
 import EntryCard from "../components/EntryCard.astro";
-import sourceCatalog from "../data/blog-sources.json";
+import { blogSourceCatalog } from "../lib/blog-source-catalog";
 import { portals } from "../data/portals";
 import { withBase } from "../lib/paths";
 
 const published = await getCollection("entries", ({ data }) => data.status === "published");
 const recent = published.sort((a, b) => b.data.updated.localeCompare(a.data.updated) || a.data.title.localeCompare(b.data.title, "pt-BR")).slice(0, 6);
-const sources = [...sourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+const sources = [...blogSourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
 ---
 <SiteLayout description="Memória digital, midiática e material do Brasil, organizada com fontes e contexto.">
   <section class="hero" aria-labelledby="hero-heading">

@@ -2,7 +2,7 @@
 import { getCollection, render } from "astro:content";
 import ArticleContent from "../../components/ArticleContent.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
-import sourceCatalog from "../../data/blog-sources.json";
+import { blogSourceCatalog } from "../../lib/blog-source-catalog";
 import { portals } from "../../data/portals";
 import { entryPath, portalPath, withBase } from "../../lib/paths";
 
@@ -31,7 +31,7 @@ const related = data.related_ids.flatMap((id) => {
   const match = byId.get(id);
   return match ? [match] : [];
 });
-const sourceMap = new Map(sourceCatalog.entries.map((item) => [item.canonical_url, item]));
+const sourceMap = new Map(blogSourceCatalog.entries.map((item) => [item.canonical_url, item]));
 const blogSources = data.blog_refs.flatMap((url) => {
   const match = sourceMap.get(url);
   return match ? [match] : [];
