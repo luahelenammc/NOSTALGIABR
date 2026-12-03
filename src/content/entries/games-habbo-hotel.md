@@ -21,44 +21,46 @@ tags:
   - mundo virtual
   - jogos de navegador
 brazil_scope: O inventário do projeto registra uma publicação sobre Habbo Hotel, e o serviço mantém suporte oficial em português para Habbo.BR e Habbo.PT; isso não quantifica a comunidade brasileira histórica.
-status: review
-updated: 2026-12-03
+status: published
+updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: []
+reviewed_by: [editorial-evidence-review-2026-12-03]
 source_refs:
-  - https://www.sulake.com/about/
-  - https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos
-  - https://www.habbo.com/playing-habbo/terms-of-service
-  - https://collectibles.habbo.com/fact-sheet/
+  - "https://www.sulake.com/about/"
+  - "https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos"
+  - "https://www.habbo.com/playing-habbo/terms-of-service"
+  - "https://collectibles.habbo.com/fact-sheet/"
+  - "https://periodicoseletronicos.ufma.br/index.php/afluente/article/download/15641/8735/48715"
+  - "https://criancaeconsumo.org.br/nossa-atuacao/atuacao-juridica/acoes-juridicas/sulake-habbo-hotel/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "3"
 gaps:
-  - Não foram localizadas nesta rodada fontes independentes sobre a cronologia específica do Habbo brasileiro, seus picos de usuários ou práticas locais de comunidade.
-  - Dados de alcance publicados pela própria empresa são autorrelatados e não foram usados para descrever a popularidade no Brasil.
+  - "A pesquisa citada registra a inauguração brasileira em 2006, mas as fontes consultadas não reconstituem de forma contínua as mudanças da comunidade, seus picos de usuários ou diferenças regionais de acesso."
+  - "Os números de alcance divulgados pela própria empresa são autorrelatados; não são tratados aqui como medidas independentes de popularidade no Brasil."
 ---
 
+Habbo Hotel é um mundo social online criado pela empresa finlandesa Sulake. Lançado no início dos anos 2000, permite que usuários conversem por meio de avatares, montem quartos com mobiliário virtual e participem de jogos e atividades. O serviço combina recursos mantidos pela empresa com ambientes e eventos organizados por seus usuários.
 
-Habbo Hotel é um mundo social online desenvolvido pela empresa finlandesa Sulake. Estabelecido em 2000, o serviço permite que usuários interajam por meio de avatares, decorem quartos virtuais e participem de jogos e atividades. A empresa descreve o Habbo como uma plataforma de expressão social e criação de conteúdo.
+## Quartos, jogos e sociabilidade
 
-## Quartos, jogos e comunidades
+Os quartos são espaços centrais da experiência: podem ser decorados e usados para conversas, encontros e jogos. A ajuda oficial em português distingue competições e jogos criados por usuários daqueles promovidos pela equipe do site. Assim, o hotel funciona tanto como jogo online quanto como lugar de sociabilidade e criação de espaços virtuais.
 
-Os quartos são espaços centrais do serviço: podem ser decorados com mobiliário virtual e usados para conversa, encontros e atividades. A ajuda oficial em português distingue jogos e competições criados pelos próprios usuários daqueles organizados pela equipe do site. A experiência inclui, portanto, tanto desafios quanto sociabilidade e criação de ambientes.
+## O Habbo no Brasil
 
-O serviço combina recursos definidos pela Sulake com espaços e eventos criados pela comunidade. Os termos atuais identificam a Sulake Oy, sediada na Finlândia, como responsável pelo Habbo Hotel.
+Uma pesquisa acadêmica sobre comunidades virtuais registra a inauguração do Habbo no Brasil em 2006. No mesmo período, materiais brasileiros sobre o serviço também documentam ações comerciais dirigidas a usuários jovens. Em 2008, o Ministério Público de São Paulo firmou um termo de ajustamento de conduta com as empresas responsáveis pelo site no país, após questionamentos acompanhados pelo projeto Criança e Consumo, do Instituto Alana. Esses registros ajudam a situar o Habbo brasileiro não só como plataforma de entretenimento, mas também como espaço sujeito a debates sobre publicidade e proteção de crianças e adolescentes.
 
-## Habbo no Brasil
-
-O suporte oficial mantém páginas em português para Habbo.BR e Habbo.PT, e o acervo do Blog Nostalgia inclui uma publicação sobre o serviço. Esses registros não reconstituem a cronologia da comunidade brasileira ou seus períodos de maior atividade; essa história pode ser ampliada por versões arquivadas e relatos identificados de participantes.
-
+A documentação consultada não reconstitui toda a história da comunidade brasileira nem permite medir sua popularidade ao longo do tempo. Estatísticas divulgadas pela empresa são dados autorrelatados e não substituem pesquisas independentes sobre acesso e participação no país.
 
 ## Fontes
 
-- [Sulake: sobre a empresa e o Habbo](https://www.sulake.com/about/)
-- [Habbo.BR/PT: tipos de jogos e competições](https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos)
-- [Habbo: termos do serviço](https://www.habbo.com/playing-habbo/terms-of-service)
-- [Habbo Collectibles: ficha oficial e histórico declarado](https://collectibles.habbo.com/fact-sheet/)
+- [Sulake — sobre a empresa](https://www.sulake.com/about/), apresentação institucional da criadora do Habbo.
+- [Tipos de jogos e competições — Habbo.BR](https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos), documentação oficial sobre atividades criadas por usuários e pela equipe.
+- [Termos de serviço — Habbo](https://www.habbo.com/playing-habbo/terms-of-service), identificação da empresa responsável pelo serviço.
+- [Habbo Collectibles — ficha oficial](https://collectibles.habbo.com/fact-sheet/), cronologia e informações institucionais divulgadas pela empresa.
+- [Habbo Hotel e comunidades virtuais — Universidade Federal do Maranhão](https://periodicoseletronicos.ufma.br/index.php/afluente/article/download/15641/8735/48715), estudo acadêmico que situa a inauguração brasileira em 2006.
+- [Sulake — Habbo Hotel — Criança e Consumo / Instituto Alana](https://criancaeconsumo.org.br/nossa-atuacao/atuacao-juridica/acoes-juridicas/sulake-habbo-hotel/), resumo da atuação do Ministério Público de São Paulo e do termo firmado em 2008.

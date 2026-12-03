@@ -20,14 +20,17 @@ tags:
   - Electronic Arts
   - simulação de vida
 brazil_scope: O inventário do projeto registra textos sobre The Sims 1, Makin' Magic, The Sims 2 e The Sims 3; esse recorte comprova presença editorial, não vendas ou popularidade nacional.
-status: review
-updated: 2026-12-03
+status: published
+updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: []
+reviewed_by: [editorial-evidence-review-2026-12-03]
 source_refs:
-  - https://careers.ea.com/pt-br/ea-studios/maxis/about
-  - https://www.ea.com/ea-play/news/the-sims-25-birthday
+  - "https://careers.ea.com/pt-br/ea-studios/maxis/about"
+  - "https://www.ea.com/ea-play/news/the-sims-25-birthday"
+  - "https://novomilenio.inf.br/ano00/0002acdr.htm"
+  - "https://www1.folha.uol.com.br/folha/informatica/ult124u8554.shtml"
+  - "https://www1.folha.uol.com.br/folha/informatica/ult124u9593.shtml"
 blog_refs:
   - https://nostalgia.mooon.com.br/2023/10/thesims1.html
   - https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html
@@ -36,27 +39,29 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "3"
 gaps:
-  - Não foi consultada pesquisa de vendas, distribuição ou recepção do The Sims especificamente no Brasil.
-  - As páginas do inventário identificam os assuntos do arquivo, não o perfil de quem jogou.
+  - "As fontes documentam localização e lançamentos brasileiros, mas não medem vendas, distribuição por região ou a experiência de diferentes grupos de jogadores no país."
 ---
 
+*The Sims* é uma série de jogos de simulação de vida criada pela Maxis e publicada pela Electronic Arts. Lançado em 2000, o primeiro jogo permite criar personagens — os Sims —, construir casas e acompanhar rotinas e relações. Em vez de uma campanha linear única, oferece ferramentas e regras a partir das quais o jogador pode desenvolver diferentes objetivos e histórias.
 
-*The Sims* é uma franquia de jogos de simulação de vida criada pela Maxis e publicada pela Electronic Arts. Lançada em 2000, permite criar personagens — os Sims —, construir casas e acompanhar suas rotinas e relações. Em vez de uma campanha linear única, os jogos oferecem ferramentas e regras a partir das quais cada jogador desenvolve objetivos e histórias.
+## Simulação e criação de histórias
 
-## Desenvolvimento e jogos principais
+O jogador organiza o cotidiano dos Sims ao construir e mobiliar casas, escolher atividades e acompanhar necessidades, relações e carreiras. O jogo combina objetivos definidos pelo sistema com situações emergentes das decisões tomadas durante a partida. As expansões acrescentaram atividades, objetos e espaços, ampliando as possibilidades da simulação.
 
-A cronologia oficial da [Maxis](https://careers.ea.com/pt-br/ea-studios/maxis/about) situa a entrada do estúdio na Electronic Arts em 1997 e o lançamento do primeiro *The Sims* em 2000. A série principal prosseguiu com *The Sims 2* (2004), *The Sims 3* (2009) e *The Sims 4* (2014), cada um com mudanças na simulação, na criação de personagens e na organização dos espaços.
+## Lançamento e localização no Brasil
 
-A EA celebrou os 25 anos da franquia em 2025, tomando 2000 como ano de lançamento. A cronologia da empresa oferece datas e informações oficiais de produção; declarações promocionais sobre o alcance da comunidade devem ser distinguidas de pesquisas independentes.
+Uma notícia brasileira publicada na época do lançamento mundial informou que *The Sims* chegava ao Brasil totalmente em português. O texto registra que a adaptação levou cerca de três meses e descreve opções de criação de famílias e casas. Em 2001, a *Folha Online* noticiou a chegada da expansão *Encontro Marcado* às lojas brasileiras e destacou sua tradução para português.
 
-## Títulos no acervo
+Esses registros mostram que a localização linguística e a comercialização de expansões fizeram parte da circulação inicial da série no Brasil. A imprensa também acompanhou o crescimento internacional do jogo, mas esses números globais não são usados aqui como medida de vendas ou popularidade brasileira.
 
-O inventário do Blog Nostalgia inclui textos sobre *The Sims* para PC, a expansão *Makin’ Magic*, *The Sims 2* e *The Sims 3*. As fontes consultadas não informam vendas brasileiras, a data de chegada de cada título às lojas locais ou o perfil de seus jogadores.
-
+O Blog Nostalgia reúne textos sobre o primeiro *The Sims* e jogos posteriores da série. Esse acervo identifica temas de interesse editorial, mas não constitui pesquisa de audiência nem uma amostra de todos os jogadores do país.
 
 ## Fontes
 
-- [Maxis / EA: história oficial do estúdio e cronologia de The Sims](https://careers.ea.com/pt-br/ea-studios/maxis/about)
-- [EA: 25 anos de The Sims](https://www.ea.com/ea-play/news/the-sims-25-birthday)
+- [Sobre a Maxis — Electronic Arts](https://careers.ea.com/pt-br/ea-studios/maxis/about), apresentação institucional do estúdio.
+- [The Sims 25th Birthday — Electronic Arts](https://www.ea.com/ea-play/news/the-sims-25-birthday), retrospectiva oficial da série.
+- [Electronic Arts lança The Sims — Novo Milênio (2000)](https://novomilenio.inf.br/ano00/0002acdr.htm), notícia brasileira contemporânea sobre lançamento e adaptação em português.
+- [Expansão de The Sims chega na sexta com mais vida social — Folha Online (14 de novembro de 2001)](https://www1.folha.uol.com.br/folha/informatica/ult124u8554.shtml), cobertura de lançamento de uma expansão no Brasil.
+- [The Sims bate Myst e é o jogo mais vendido de todos os tempos — Folha Online](https://www1.folha.uol.com.br/folha/informatica/ult124u9593.shtml), notícia sobre números internacionais da série, não sobre vendas no Brasil.

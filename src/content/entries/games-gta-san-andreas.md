@@ -21,38 +21,45 @@ tags:
   - mundo aberto
   - PlayStation 2
 brazil_scope: O inventário editorial registra uma publicação sobre o jogo; sem fontes locais de distribuição ou audiência, esse vínculo não é apresentado como medida de popularidade brasileira.
-status: review
-updated: 2026-12-03
+status: published
+updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: []
+reviewed_by: [editorial-evidence-review-2026-12-03]
 source_refs:
-  - https://www.rockstargames.com/games/sanandreas
+  - "https://www.rockstargames.com/games/sanandreas"
+  - "https://ir.take2games.com/static-files/0ecdda36-46b7-48bb-8bac-3a67811ef473"
+  - "https://www1.folha.uol.com.br/fsp/informat/fr1008200522.htm"
+  - "https://dropsdejogos.uai.com.br/noticias/industria/gta-san-andreas-completa-20-anos-saiba-curiosidades/"
+  - "https://blog.br.playstation.com/2012/12/11/classico-do-ps2-gta-san-andreas-ja-esta-disponivel-na-ps-store-br/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/01/gta-sa.html
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "3"
 gaps:
-  - A página oficial consultada descreve a obra e sua data geral de lançamento, mas não informa o lançamento ou a distribuição no Brasil.
-  - O inventário não comprova alcance, vendas ou experiência de jogadores brasileiros.
+  - "As fontes consultadas documentam lançamentos e registros brasileiros, mas não permitem estimar vendas, alcance nacional ou a experiência de diferentes grupos de jogadores no país."
 ---
 
-
-*Grand Theft Auto: San Andreas* é um jogo de ação e mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games em 2004. Ambientado no início dos anos 1990, acompanha Carl “CJ” Johnson, que retorna à cidade fictícia de Los Santos após o assassinato de sua mãe. A história se estende pelo estado fictício de San Andreas.
+*Grand Theft Auto: San Andreas* é um jogo de ação em mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games. Lançado originalmente para PlayStation 2 em 2004, é ambientado no início dos anos 1990 e acompanha Carl “CJ” Johnson após seu retorno à cidade fictícia de Los Santos.
 
 ## Mundo e estrutura
 
-O jogo reúne missões narrativas, exploração livre e atividades opcionais em um território que inclui Los Santos, San Fierro e Las Venturas. O jogador pode avançar pela trama principal ou percorrer o mapa e realizar outras atividades, combinando deslocamento, combate, direção e interação com o ambiente.
+A história se passa em um estado ficcional inspirado na Califórnia e em outras paisagens dos Estados Unidos. O jogo combina missões narrativas e exploração livre em Los Santos, San Fierro e Las Venturas. O jogador pode avançar pela trama ou percorrer o mapa e realizar atividades opcionais, que incluem direção, combate e interação com o ambiente.
 
-A ambientação incorpora referências a cidades e imagens culturais dos Estados Unidos, mas apresenta personagens e acontecimentos ficcionais. A estrutura de mundo aberto permite alternar entre a narrativa principal e desvios escolhidos durante a partida.
+A Rockstar apresenta a ambientação como ficcional; as cidades e situações não são registros documentais dos lugares que as inspiraram. A estrutura aberta, por sua vez, permite que cada partida combine a narrativa principal com desvios escolhidos pelo jogador.
 
-## Edições
+## Registros brasileiros
 
-A página oficial da Rockstar lista versões lançadas para diferentes plataformas em períodos distintos. Essa relação inclui relançamentos posteriores e não deve ser confundida com as plataformas disponíveis na estreia original. O Blog Nostalgia também reúne uma publicação dedicada ao jogo.
+A presença do jogo no Brasil aparece em registros contemporâneos e posteriores. Em 2005, a *Folha de S.Paulo* noticiou a controvérsia internacional em torno de conteúdo oculto e informou que, no Brasil, o título era recomendado para maiores de 16 anos. Uma retrospectiva de 2024, escrita por um jornalista que participou da cobertura de games no período, identifica análises publicadas em revistas brasileiras no fim de 2004. Em 2012, o PlayStation Blog Brasil anunciou a disponibilidade do jogo na PlayStation Store brasileira como clássico de PS2.
 
+Essas fontes documentam cobertura, classificação e uma forma posterior de distribuição digital no país. Não permitem, por si só, calcular vendas locais nem afirmar que todos os jogadores tiveram a mesma experiência de acesso.
 
-## Fonte
+## Fontes
 
-- [Rockstar Games: Grand Theft Auto: San Andreas](https://www.rockstargames.com/games/sanandreas)
+- [Grand Theft Auto: San Andreas — Rockstar Games](https://www.rockstargames.com/games/sanandreas), página oficial da obra.
+- [Rockstar Games anuncia o lançamento de San Andreas para PlayStation 2 — Take-Two Interactive](https://ir.take2games.com/static-files/0ecdda36-46b7-48bb-8bac-3a67811ef473), comunicado corporativo da estreia.
+- [Videogames: só para adultos — Folha de S.Paulo (10 de agosto de 2005)](https://www1.folha.uol.com.br/fsp/informat/fr1008200522.htm), cobertura contemporânea da controvérsia e da classificação brasileira.
+- [GTA San Andreas completa 20 anos — Drops de Jogos (2024)](https://dropsdejogos.uai.com.br/noticias/industria/gta-san-andreas-completa-20-anos-saiba-curiosidades/), retrospectiva com referências à cobertura nas revistas brasileiras de 2004.
+- [Clássico do PS2, GTA: San Andreas já está disponível na PS Store BR — PlayStation Blog Brasil (2012)](https://blog.br.playstation.com/2012/12/11/classico-do-ps2-gta-san-andreas-ja-esta-disponivel-na-ps-store-br/), anúncio de distribuição digital no Brasil.
