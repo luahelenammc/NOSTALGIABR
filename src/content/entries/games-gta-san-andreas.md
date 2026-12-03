@@ -5,7 +5,7 @@ title: "Grand Theft Auto: San Andreas"
 aliases:
   - "GTA: San Andreas"
   - GTA San Andreas
-summary: "Jogo de ação e mundo aberto da Rockstar Games lançado em 2004, ambientado no início dos anos 1990 e protagonizado por Carl “CJ” Johnson, que retorna à cidade fictícia de Los Santos."
+summary: "Jogo de mundo aberto da Rockstar em que CJ retorna a Los Santos e atravessa um estado fictício de cidades, estradas rurais e deserto."
 type: work
 period_start: 2004
 period_end: 2004
@@ -20,7 +20,7 @@ tags:
   - Rockstar Games
   - mundo aberto
   - PlayStation 2
-brazil_scope: O inventário editorial registra uma publicação sobre o jogo; sem fontes locais de distribuição ou audiência, esse vínculo não é apresentado como medida de popularidade brasileira.
+brazil_scope: "O jogo teve cobertura brasileira na época e relançamento local documentado; o Blog Nostalgia registra a experiência no PS2 e releituras brasileiras do mapa."
 status: published
 updated: "2026-12-03"
 authors:
@@ -37,28 +37,24 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - "As fontes consultadas documentam lançamentos e registros brasileiros, mas não permitem estimar vendas, alcance nacional ou a experiência de diferentes grupos de jogadores no país."
 ---
 
-*Grand Theft Auto: San Andreas* é um jogo de ação em mundo aberto desenvolvido pela Rockstar North e publicado pela Rockstar Games. Lançado para PlayStation 2 em 2004, acompanha Carl “CJ” Johnson, que retorna a Los Santos após a morte de sua mãe. A história percorre disputas de gangues, relações familiares, corrupção policial e as tentativas de CJ de reconstruir sua vida e a posição da Grove Street Families.
+*Grand Theft Auto: San Andreas* é um jogo de ação em mundo aberto da Rockstar North, lançado para PlayStation 2 em 2004. A história se passa no começo dos anos 1990. Carl “CJ” Johnson volta a Los Santos após a morte da mãe e reencontra parentes, antigos aliados e inimigos ligados à Grove Street. As missões contam essa história, mas tomam apenas parte do tempo: o jogador pode passar uma tarde dirigindo sem seguir a próxima marca no mapa.
 
-## Um estado para percorrer
+## Três cidades e o caminho entre elas
 
-A aventura começa em Los Santos e se desloca por regiões rurais, pelo deserto e pelas cidades de San Fierro e Las Venturas. A mudança de escala é importante: em vez de concentrar a exploração numa única cidade, o jogo organiza um estado ficcional inspirado na Califórnia e em outras paisagens dos Estados Unidos. A campanha abre novas áreas, mas o jogador também pode interromper o avanço das missões para explorar, dirigir, procurar segredos e experimentar atividades paralelas.
+Los Santos remete a Los Angeles; San Fierro, a San Francisco; Las Venturas, a Las Vegas. A passagem de uma cidade a outra atravessa vilarejos, fazendas, florestas e áreas desérticas. A estrada não serve só para ligar missões. Ela muda o tipo de carro encontrado, o que se vê pela janela e a escala do trajeto. O contraste entre as subidas de San Fierro e as avenidas que desembocam nos cassinos de Las Venturas torna os lugares fáceis de distinguir antes mesmo de ler o mapa.
 
-O repertório inclui veículos terrestres e aéreos, personalização de aparência, habilidades que evoluem com o uso, propriedades, jogos e tarefas opcionais. O sistema de peso e condicionamento físico, por exemplo, pode afetar a aparência de CJ e algumas situações de jogo. Os detalhes são parte da impressão de que o mapa contém atividades para além da missão principal.
+CJ pode andar de bicicleta, pilotar aviões, mudar de cabelo e roupa ou treinar numa academia. Algumas habilidades melhoram com o uso. Fotografia, corridas e atividades com veículos de serviço dão motivos para prestar atenção a lugares que a campanha não exige visitar. Segredos programados dividem espaço com lendas inventadas pelos jogadores. A reputação de um lugar supostamente assombrado pertence a essa segunda história, a das buscas e conversas que o mapa inspirou.
 
-## História, rádio e comunidade
+## Um rádio para cada percurso
 
-A narrativa alterna momentos de conflito com personagens recorrentes e situações cômicas. A progressão não revela todas as relações e motivações de uma vez; parte do interesse vem de acompanhar como a lealdade entre personagens se altera ao longo da história. As estações de rádio também definem a experiência de deslocamento. O post do Blog Nostalgia destaca K-DST, dedicada ao rock clássico, e K-Rose, de música country, como trilhas que dão personalidade às viagens pelo mapa.
+Dentro dos veículos, as estações mudam a viagem. A **K-DST** toca rock clássico; a **K-Rose**, country. A mesma estrada de terra pode soar íntima ou cinematográfica dependendo da estação e da hora do jogo. No Blog Nostalgia, as duas aparecem associadas à lembrança de jogar no PS2. O post também comenta modificações inspiradas em São Paulo, exemplos de como jogadores brasileiros reaproveitaram o mapa e os carros. Elas não pertencem ao lançamento original da Rockstar.
 
-O texto do blog reúne ainda memórias de jogar no PlayStation 2 de um primo, explorar o cenário por horas e fotografar paisagens com a câmera de CJ. A autora também lembra mods brasileiros como “GTA: Rio de Janeiro” e “GTA: São Paulo”. Esses relatos registram usos e lembranças pessoais do jogo; não constituem um levantamento de sua audiência nacional ou da circulação de cada mod.
-
-## Circulação no Brasil
-
-A imprensa brasileira cobriu o jogo em 2004 e 2005, incluindo a controvérsia sobre conteúdo oculto e sua classificação etária no país. Em 2012, o PlayStation Blog Brasil anunciou a disponibilidade digital como clássico de PS2 na PlayStation Store brasileira. Esses registros documentam cobertura e canais de distribuição, sem permitir estimar vendas ou afirmar que o acesso ocorreu do mesmo modo para todos os jogadores.
+A imprensa brasileira acompanhou o jogo ainda nos anos 2000. Em 2012, o PlayStation Blog Brasil registrou seu retorno à loja digital como clássico de PS2. Esse relançamento ajuda a distinguir a chegada a outra plataforma da circulação das primeiras cópias.
 
 ## Fontes
 

@@ -1,11 +1,11 @@
 ---
 id: games-lan-house
 slug: games-lan-house
-title: Lan house
+title: "Lan house"
 aliases:
   - LAN house
   - Lan houses
-summary: "Estabelecimento que oferece acesso pago a computadores e à internet; no Brasil dos anos 2000, algumas lan houses também se tornaram espaços de jogos em rede e convivência."
+summary: "Estabelecimento de uso pago de computadores. No Brasil dos anos 2000, atendia tanto a quem precisava da internet quanto a grupos que jogavam em rede."
 type: practice
 categories:
   - games
@@ -19,7 +19,7 @@ tags:
   - jogos em rede
   - Counter-Strike
   - acesso à internet
-brazil_scope: O verbete trata da função documentada das lan houses no Brasil como pontos de acesso e sociabilidade, sem presumir que todo estabelecimento tivesse o mesmo perfil ou fosse usado principalmente para jogar.
+brazil_scope: "Prática brasileira de acesso compartilhado a computadores, internet e jogos. Usos e serviços variavam conforme o estabelecimento."
 status: published
 updated: "2026-12-03"
 authors:
@@ -37,25 +37,21 @@ related_ids:
   - games-brazil-history
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - A pesquisa TIC citada mede acesso à internet por local, não a proporção de usuários que jogava em lan houses.
   - As fontes consultadas não dão um censo completo da quantidade, duração e distribuição regional dos estabelecimentos ao longo dos anos 2000.
 ---
 
-Lan house é um estabelecimento que oferece acesso pago a computadores e, em geral, à internet. No Brasil dos anos 2000, esses locais serviam para navegar, usar programas, imprimir documentos e jogar. Alguns mantinham computadores conectados em rede local e organizavam partidas coletivas; outros tinham usos e perfis diferentes. O termo, portanto, não designa um tipo único de negócio nem implica que todo cliente fosse jogador.
+Lan house é um estabelecimento que oferece acesso pago a computadores, normalmente por tempo de uso. Num mesmo salão, o cliente que chega para imprimir um trabalho pode ocupar a máquina ao lado de um grupo que veio jogar. No Brasil dos anos 2000, esse arranjo tornava possível usar a internet sem ter em casa um computador ou uma conexão própria.
 
-## Acesso compartilhado
+## O que havia do outro lado do balcão
 
-A pesquisa TIC Domicílios 2007, do CETIC.br, registrou aumento no uso de centros públicos pagos — categoria que inclui lan houses e cibercafés — de 30% em 2006 para 49% em 2007 entre usuários de internet pesquisados em domicílios urbanos. No mesmo levantamento, o acesso domiciliar foi de 40%. Os percentuais medem locais usados para acessar a internet, não o número de pessoas que jogavam ou a quantidade de estabelecimentos.
+Cada posto reunia tela, teclado e mouse; o cliente usava a máquina pelo tempo adquirido. Navegação, mensagens, redes sociais e impressão dividiam espaço com os jogos. A diferença para uma locadora era o que se alugava: na locadora, o acesso podia ser a um cartucho, a um disco ou ao console; na lan house, o computador era ao mesmo tempo terminal de internet e máquina de jogo.
 
-O acesso compartilhado podia reduzir a barreira de custo de um computador e de uma conexão doméstica. Estudos sobre lan houses populares descrevem atividades que incluem jogos e redes sociais, além de formas de convivência. Isso não torna esses espaços substitutos de uma locadora de videogames: na locadora, o foco podia ser alugar jogos ou jogar num console; na lan house, os computadores conectados ofereciam outro conjunto de atividades.
+A sigla **LAN** vem de *local area network*, a rede que liga máquinas próximas. Num jogo em rede local, várias pessoas podiam entrar na mesma partida de computadores separados. Em *Counter-Strike*, isso fazia coincidir o mapa digital com o grupo sentado no salão: instruções, comemorações e pedidos de revanche podiam vir da mesa ao lado. Nem todos os estabelecimentos tinham a mesma configuração, nem todos frequentavam o local para disputar partidas. Há também jogadores que recordam ter conhecido *GTA: San Andreas* nesses espaços, em sessões individuais.
 
-## Jogos em rede e sociabilidade
-
-A pesquisa de Yago Nascimento e Suely Fragoso examina a relação entre *Counter-Strike* e as lan houses brasileiras na primeira década do século XXI. O trabalho descreve a proximidade entre o jogo e esses espaços, sem apresentar um censo nacional nem afirmar que *Counter-Strike* predominava em todas as cidades. Partidas em rede podiam transformar o estabelecimento em ponto de encontro, mas as práticas variavam segundo equipamento, localização, clientela e período.
-
-O post do Blog Nostalgia sobre *GTA: San Andreas* menciona jogadores que conheceram o jogo em lan houses, ao lado de quem o jogou no PlayStation 2 ou só o encontrou em versões móveis. Esse registro individual é útil como memória de acesso, não como medida da popularidade do jogo ou do perfil de todos os estabelecimentos.
+A pesquisa **TIC Domicílios 2007** registrou que 49% dos usuários de internet pesquisados em domicílios urbanos usaram centros públicos pagos, categoria que inclui lan houses e cibercafés; 40% citaram o domicílio. O dado diz onde se usava a rede, não quantas pessoas jogavam. Ajuda, porém, a dimensionar por que um salão de computadores pôde ser simultaneamente um lugar de recados, trabalho, pesquisa e convivência.
 
 ## Fontes
 
