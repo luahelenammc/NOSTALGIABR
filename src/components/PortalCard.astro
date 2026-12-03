@@ -1,0 +1,25 @@
+---
+import { portals } from "../data/portals";
+import { portalPath } from "../lib/paths";
+
+interface Props {
+  portal: (typeof portals)[number];
+}
+const { portal } = Astro.props;
+const marks = {
+  internet: "@",
+  games: "✚",
+  tv: "▣",
+  brinquedos: "✳",
+  "vida-material": "⌂",
+  vestigios: "⌁",
+};
+---
+<a class={`portal-card tone-${portal.tone}`} href={portalPath(portal.id)}>
+  <span class="portal-mark" aria-hidden="true">{marks[portal.id]}</span>
+  <span class="portal-card-copy">
+    <span class="portal-title">{portal.title}</span>
+    <span class="portal-description">{portal.short}</span>
+  </span>
+  <span class="portal-arrow" aria-hidden="true">↗</span>
+</a>

@@ -1,0 +1,118 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { withBase } from "../../lib/paths";
+const entries = await getCollection("entries", ({ data }) => data.status === "published");
+---
+<SiteLayout title="Busca">
+  <header class="page-intro">
+    <p class="eyebrow">Busca na enciclopédia</p>
+    <h1>Qual lembrança você procura?</h1>
+    <p>Pesquise em títulos, nomes alternativos e no conteúdo dos verbetes publicados.</p>
+  </header>
+  {entries.length > 0 ? (
+    <section class="search-panel" aria-label="Busca nos verbetes" data-search-root data-base={withBase()} data-module={withBase("pagefind/pagefind.js")}>
+      <form data-search-form action={withBase("busca/")} role="search">
+        <label for="wiki-search">Buscar na NOSTALGIABR</label>
+        <div class="search-row">
+          <input id="wiki-search" name="q" type="search" placeholder="Ex. MSN ou Rá-Tim-Bum" />
+          <button class="button button-primary" type="submit">Buscar <span class="search-icon" aria-hidden="true"></span></button>
+        </div>
+      </form>
+      <p data-search-status class="search-status" role="status" aria-atomic="true"></p>
+      <ol data-search-results class="search-results"></ol>
+      <noscript><p>A busca precisa de JavaScript. Você pode consultar o <a href={withBase("wiki/")}>índice de verbetes</a>.</p></noscript>
+    </section>
+  ) : (
+    <section class="empty-state">
+      <h2>A enciclopédia ainda não tem verbetes publicados.</h2>
+      <p>Por enquanto, a busca por título e ano está disponível no acervo de posts do blog.</p>
+      <a href={withBase("fontes/")}>Consultar o acervo do blog <span class="link-icon" aria-hidden="true">→</span></a>
+    </section>
+  )}
+  <script>
+    interface SearchItem {
+      data(): Promise<{ url: string; meta: { title?: string }; plain_excerpt: string }>;
+    }
+    interface Pagefind {
+      options(config: { baseUrl: string }): Promise<void>;
+      search(query: string): Promise<{ results: SearchItem[] }>;
+    }
+
+    const root = document.querySelector<HTMLElement>("[data-search-root]");
+    const form = root?.querySelector<HTMLFormElement>("[data-search-form]");
+    const input = form?.querySelector<HTMLInputElement>("#wiki-search");
+    const status = root?.querySelector<HTMLElement>("[data-search-status]");
+    const list = root?.querySelector<HTMLOListElement>("[data-search-results]");
+
+    if (root && form && input && status && list) {
+      const modulePath = root.dataset.module ?? "";
+      const baseUrl = root.dataset.base ?? "/";
+      let pagefind: Promise<Pagefind> | undefined;
+      let mostRecent = 0;
+
+      const getPagefind = () => {
+        pagefind ??= import(/* @vite-ignore */ modulePath).then(async (module: Pagefind) => {
+          await module.options({ baseUrl });
+          return module;
+        }).catch((error) => {
+          pagefind = undefined;
+          throw error;
+        });
+        return pagefind;
+      };
+
+      const search = async (value: string) => {
+        const request = ++mostRecent;
+        const query = value.trim();
+        const url = new URL(window.location.href);
+        if (query) url.searchParams.set("q", query);
+        else url.searchParams.delete("q");
+        window.history.replaceState(window.history.state, "", url);
+        list.replaceChildren();
+
+        if (!query) {
+          status.textContent = "Digite um termo para pesquisar.";
+          return;
+        }
+
+        status.textContent = "Buscando nos verbetes…";
+        try {
+          const index = await getPagefind();
+          const { results } = await index.search(query);
+          const matches = await Promise.all(results.map((item) => item.data()));
+          if (request !== mostRecent) return;
+
+          const rendered = matches.map((match) => {
+            const item = document.createElement("li");
+            const heading = document.createElement("h2");
+            const link = document.createElement("a");
+            const excerpt = document.createElement("p");
+            link.href = match.url;
+            link.textContent = match.meta.title || "Verbete";
+            excerpt.textContent = match.plain_excerpt.trim();
+            heading.append(link);
+            item.append(heading, excerpt);
+            return item;
+          });
+          list.replaceChildren(...rendered);
+          status.textContent = matches.length === 0
+            ? "Nenhum resultado. Tente outro termo."
+            : `${matches.length} ${matches.length === 1 ? "resultado" : "resultados"}.`;
+        } catch {
+          if (request === mostRecent) status.textContent = "O índice de busca está indisponível no momento.";
+        }
+      };
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        void search(input.value);
+      });
+      const initialQuery = new URLSearchParams(window.location.search).get("q");
+      if (initialQuery) {
+        input.value = initialQuery;
+        void search(initialQuery);
+      }
+    }
+  </script>
+</SiteLayout>

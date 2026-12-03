@@ -1,0 +1,28 @@
+name: Corrigir um verbete
+description: Aponte um erro, uma lacuna ou um link quebrado.
+title: '[Correção] '
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Verbete
+      description: Informe o título ou o endereço da página.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Correção proposta
+      description: Identifique o trecho ou link e explique o que precisa mudar.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência pública
+      description: Inclua a URL de uma fonte e indique o que ela sustenta. Para link quebrado, informe a URL e o problema encontrado.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Esta issue é pública. Compartilhe referências e trechos breves necessários à correção. Mantenha dados pessoais, conversas e acervos privados fora da issue.

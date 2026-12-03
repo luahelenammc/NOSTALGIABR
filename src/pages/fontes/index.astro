@@ -1,0 +1,82 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { entryPath } from "../../lib/paths";
+import sourceCatalog from "../../data/blog-sources.json";
+
+const entries = await getCollection("entries", ({ data }) => data.status === "published");
+const byUrl = new Map<string, typeof entries>();
+for (const entry of entries) {
+  for (const url of entry.data.blog_refs) {
+    const matches = byUrl.get(url) ?? [];
+    matches.push(entry);
+    byUrl.set(url, matches);
+  }
+}
+const sources = [...sourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+const linked = sources.filter((source) => byUrl.has(source.canonical_url)).length;
+const retrieved = new Date(`${sourceCatalog.retrieved_at.slice(0, 10)}T00:00:00Z`).toLocaleDateString("pt-BR", { timeZone: "UTC" });
+const dateFormatter = new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" });
+---
+<SiteLayout title="Acervo do Blog Nostalgia" description="Índice de proveniência dos posts públicos do Blog Nostalgia.">
+  <header class="page-intro source-intro">
+    <p class="eyebrow">Acervo do Blog Nostalgia</p>
+    <h1>O caminho de volta ao texto original.</h1>
+    <p>O índice reúne título, data, ID público do Blogger e permalink de cada post. Os links levam aos textos originais.</p>
+    <dl class="coverage-count">
+      <div><dt>Posts inventariados</dt><dd>{sources.length}</dd></div>
+      <div><dt>Ligados a verbetes publicados</dt><dd>{linked}</dd></div>
+      <div><dt>Data da coleta</dt><dd><time datetime={sourceCatalog.retrieved_at}>{retrieved}</time></dd></div>
+    </dl>
+  </header>
+  <div class="source-tools" hidden>
+    <label for="source-filter">Filtrar por título ou ano</label>
+    <input id="source-filter" type="search" placeholder="Ex. MSN Messenger" autocomplete="off" />
+    <p id="filter-count" role="status" aria-atomic="true">{sources.length} {sources.length === 1 ? "registro" : "registros"}</p>
+  </div>
+  <ol class="source-list" id="source-list">
+    {sources.map((source) => {
+      const linkedEntries = byUrl.get(source.canonical_url) ?? [];
+      const date = dateFormatter.format(new Date(`${source.published_at.slice(0, 10)}T00:00:00Z`));
+      return (
+        <li class="source-row" data-search={`${source.title} ${source.published_at.slice(0, 4)}`}>
+          <div class="source-date">
+            <time datetime={source.published_at}>{date}</time>
+            <small>ID {source.blogger_id.split("post-").at(-1)}</small>
+          </div>
+          <div class="source-description">
+            <h2><a href={source.canonical_url} rel="external">{source.title} <span class="link-icon" aria-hidden="true">↗</span></a></h2>
+            {linkedEntries.length > 0 ? (
+              <ul class="source-reason source-links">
+                {linkedEntries.map((entry) => <li>Verbete relacionado <a href={entryPath(entry.data.slug)}>{entry.data.title}</a></li>)}
+              </ul>
+            ) : <p class="source-reason">{source.reason}</p>}
+          </div>
+        </li>
+      );
+    })}
+  </ol>
+  <p id="source-empty" class="empty-state" hidden>Nenhum título ou ano corresponde ao filtro.</p>
+  <script>
+    const filter = document.querySelector<HTMLInputElement>("#source-filter");
+    const rows = [...document.querySelectorAll<HTMLElement>(".source-row[data-search]")];
+    const count = document.querySelector<HTMLElement>("#filter-count");
+    const empty = document.querySelector<HTMLElement>("#source-empty");
+    const normalize = (value: string) => value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("pt-BR");
+    const searchable = rows.map((row) => [row, normalize(row.dataset.search ?? "")] as const);
+
+    if (filter && count && empty) {
+      filter.closest(".source-tools")?.removeAttribute("hidden");
+      filter.addEventListener("input", () => {
+        const query = normalize(filter.value.trim());
+        let shown = 0;
+        for (const [row, text] of searchable) {
+          row.hidden = !text.includes(query);
+          if (!row.hidden) shown += 1;
+        }
+        count.textContent = `${shown} ${shown === 1 ? "registro" : "registros"}`;
+        empty.hidden = shown !== 0;
+      });
+    }
+  </script>
+</SiteLayout>

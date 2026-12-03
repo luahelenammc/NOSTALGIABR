@@ -1,0 +1,15 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { withBase } from "../../lib/paths";
+---
+<SiteLayout title="Sobre">
+  <header class="page-intro"><p class="eyebrow">Sobre o projeto</p><h1>Afeto abre a porta. Fonte sustenta o verbete.</h1><p>NOSTALGIABR é uma enciclopédia independente sobre memória digital, midiática e material no Brasil, com foco especial nos anos 1990, 2000 e começo dos 2010.</p></header>
+  <article class="prose-page">
+    <h2>O recorte</h2><p>O projeto acompanha como jogos, programas, plataformas, objetos e práticas circularam e foram vividos no Brasil. Um título internacional não vira automaticamente uma história brasileira: quando faltam dados de acesso, localização ou recepção por aqui, essa lacuna fica visível.</p>
+    <h2>Como escrevemos</h2><p>Verbetes usam fontes identificáveis e distinguem fatos, interpretação, testemunho e lembrança. Memória pessoal pode orientar uma pergunta ou registrar uma experiência, mas não substitui documentação independente. Datas aproximadas e controvérsias são sinalizadas.</p>
+    <h2>De onde vêm as fontes</h2><p>O índice do Blog Nostalgia preserva permalinks e metadados públicos, sem duplicar os corpos dos posts. Fontes externas são citadas por verbete. Imagens e entrevistas não são copiadas sem autorização específica ou fundamento de reuso.</p>
+    <h2>IA e autoria</h2><p>Ferramentas de IA podem apoiar pesquisa, estrutura, redação e revisão. A responsabilidade editorial é humana; texto gerado não serve como fonte de um fato, e uma imagem sintética nunca é apresentada como registro histórico.</p>
+    <h2>Limites de reutilização</h2><p>O repositório é público, mas não possui licença aberta para o conjunto do conteúdo. Textos originais, marcas, imagens e materiais de terceiros mantêm seus direitos e condições próprias. Veja o <a href="https://github.com/luahelenammc/NOSTALGIABR/blob/main/NOTICE.md">aviso de direitos e créditos</a> antes de reutilizar.</p>
+    <p class="prose-more"><a href={withBase("fontes/")}>Abrir inventário de proveniência <span class="link-icon" aria-hidden="true">↗</span></a></p>
+  </article>
+</SiteLayout>

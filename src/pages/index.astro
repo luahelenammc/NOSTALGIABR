@@ -1,0 +1,71 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../layouts/SiteLayout.astro";
+import PortalCard from "../components/PortalCard.astro";
+import EntryCard from "../components/EntryCard.astro";
+import sourceCatalog from "../data/blog-sources.json";
+import { portals } from "../data/portals";
+import { withBase } from "../lib/paths";
+
+const published = await getCollection("entries", ({ data }) => data.status === "published");
+const recent = published.sort((a, b) => b.data.updated.localeCompare(a.data.updated) || a.data.title.localeCompare(b.data.title, "pt-BR")).slice(0, 6);
+const sources = [...sourceCatalog.entries].sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
+---
+<SiteLayout description="Memória digital, midiática e material do Brasil, organizada com fontes e contexto.">
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-copy">
+      <p class="eyebrow hero-kicker"><span class="kicker-dash" aria-hidden="true"></span> Brasil dos anos 1990 ao início dos 2010</p>
+      <h1 id="hero-heading">As coisas que<br /><em>ficaram com a gente.</em></h1>
+      <p class="hero-deck">Jogos, programas de TV, sites, brindes e os pequenos mundos que a gente habitava. Uma enciclopédia afetiva da memória brasileira, feita com contexto e fontes.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href={withBase("wiki/")}>Explorar a enciclopédia <span class="link-icon" aria-hidden="true">→</span></a>
+        {recent.length > 0 && <a class="button button-outline" href={withBase("aleatorio/")}>Verbete aleatório <span class="link-icon" aria-hidden="true">↗</span></a>}
+      </div>
+    </div>
+    {sources.length > 0 && (
+      <aside class="archive-docket" aria-labelledby="archive-heading">
+        <p class="eyebrow docket-label">Acervo de origem</p>
+        <h2 id="archive-heading">Blog Nostalgia</h2>
+        <p class="docket-count"><strong>{sources.length}</strong><span>{sources.length === 1 ? "post inventariado" : "posts inventariados"}</span></p>
+        <p class="docket-description">Títulos, datas e os caminhos de volta aos textos originais de Lua Helena.</p>
+        <a class="docket-link" href={withBase("fontes/")}>Abrir índice de fontes <span class="link-icon" aria-hidden="true">↗</span></a>
+      </aside>
+    )}
+  </section>
+
+  <section class="section-block portal-section" aria-labelledby="portals-heading">
+    <div class="section-heading">
+      <div><p class="eyebrow">Portais temáticos</p><h2 id="portals-heading">Entre pelo assunto.</h2></div>
+      <a class="text-link" href={withBase("portais/")}>Ver todos os portais <span class="link-icon" aria-hidden="true">→</span></a>
+    </div>
+    <div class="portal-grid">{portals.map((portal) => <PortalCard portal={portal} />)}</div>
+  </section>
+
+  {recent.length > 0 && (
+    <section class="section-block" aria-labelledby="recent-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Enciclopédia</p><h2 id="recent-heading">Verbetes recentes.</h2></div>
+        <a class="text-link" href={withBase("wiki/")}>Ver todos os verbetes <span class="link-icon" aria-hidden="true">→</span></a>
+      </div>
+      <div class="entry-grid">{recent.map((entry) => <EntryCard entry={entry} level={3} />)}</div>
+    </section>
+  )}
+
+  {sources.length > 0 && (
+    <section class="section-block" aria-labelledby="source-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">Do Blog Nostalgia</p><h2 id="source-heading">Textos do acervo.</h2></div>
+        <a class="text-link" href={withBase("fontes/")}>Consultar o índice <span class="link-icon" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="featured-sources">
+        {sources.slice(0, 3).map((source) => (
+          <li><a href={source.canonical_url} rel="external">
+            <time datetime={source.published_at}>{source.published_at.slice(0, 4)}</time>
+            <span>{source.title}</span>
+            <span class="link-icon" aria-hidden="true">↗</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+</SiteLayout>

@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-03",
+  "hash_basis": "sha256 do texto do elemento Atom content type=html, com entidades XML decodificadas, do feed pÃºblico",
+  "sources": {
+    "public_atom": {
+      "url": "https://nostalgia.mooon.com.br/feeds/posts/default?alt=atom&max-results=500",
+      "status": "complete",
+      "total_reported": 42,
+      "page_count": 1,
+      "observed_count": 42,
+      "unique_post_count": 42,
+      "duplicate_id_count": 0
+    },
+    "public_sitemap": {
+      "url": "https://nostalgia.mooon.com.br/sitemap.xml",
+      "status": "inspected",
+      "observed_count": 42,
+      "unique_post_count": 42,
+      "duplicate_url_count": 0,
+      "sitemap_only_urls": [],
+      "atom_only_urls": []
+    },
+    "public_page_sitemap": {
+      "url": "https://nostalgia.mooon.com.br/sitemap-pages.xml",
+      "status": "inspected",
+      "observed_count": 0,
+      "unique_page_count": 0
+    },
+    "takeout_atom": {
+      "status": "inspected",
+      "record_count": 49,
+      "published_post_count": 42,
+      "excluded_draft_post_count": 6,
+      "excluded_draft_page_count": 1,
+      "excluded_other_record_count": 0,
+      "invalid_published_post_metadata_count": 0,
+      "duplicate_published_id_count": 0,
+      "duplicate_published_permalink_count": 0,
+      "matched_public_ids": 42,
+      "public_only_count": 0,
+      "takeout_only_count": 0,
+      "metadata_differences": [
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2024/10/hylics.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/coelho-sabido.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/thesims1.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/09/mk-deception.html",
+          "fields": [
+            "updated_at"
+          ]
+        }
+      ]
+    }
+  },
+  "editorial_refs": {
+    "reference_count": 19,
+    "exact_reference_count": 19,
+    "url_variant_count": 0,
+    "unmatched_reference_count": 0
+  },
+  "totals": {
+    "reconciled_public_posts": 42,
+    "posts_linked_to_published_entries": 4,
+    "posts_linked_to_unpublished_entries_only": 13,
+    "posts_in_source_index_only": 38,
+    "posts_pending_editorial_triage": 25
+  },
+  "records": [
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5361391915800830893",
+      "original_url": "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html",
+      "title": "Clube Cheetos (2003)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-09-20T17:44:59.658-03:00",
+      "updated_at": "2026-11-23T20:38:26.393-03:00",
+      "content_hash": "sha256:cbd19797eaac163fdbc44c8c662cdff43032bff373dc7ff0c014e9f4aeeedad4",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparaÃ§Ã£o. A publicaÃ§Ã£o do verbete depende de revisÃ£o.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-4927117772024389022",
+      "original_url": "https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html",
+      "title": "Pixcodelics (2005)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-06-18T20:23:09.749-03:00",
+      "updated_at": "2026-06-18T20:33:29.918-03:00",
+      "content_hash": "sha256:e6cad19942c998f263b9a0c3e91e4b0cf53738dab9de3a6ca6829a90ac84d5a3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3137256511971741275",
+      "original_url": "https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html",
+      "title": "Crypt Raider (2003)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-03-30T21:54:00.013-03:00",
+      "updated_at": "2026-03-30T22:08:33.547-03:00",
+      "content_hash": "sha256:109d14267ff6e7d844cf387aa9d5778882d9c1122a263466d818d394d7b9ccb3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8592331480193716149",
+      "original_url": "https://nostalgia.mooon.com.br/2026/03/jelly-battle-2007.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/03/jelly-battle-2007.html",
+      "title": "Jelly Battle (2007)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-03-30T17:25:00.025-03:00",
+      "updated_at": "2026-03-30T22:12:03.290-03:00",
+      "content_hash": "sha256:bada3b5d2fa2141d57e200686fca9c4846bab719781366f2c4ba25b990e55c6a",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2657320700500661189",
+      "original_url": "https://nostalgia.mooon.com.br/2026/01/msn-messenger.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/01/msn-messenger.html",
+      "title": "MSN Messenger",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-01-11T17:13:00.006-03:00",
+      "updated_at": "2026-03-30T23:51:55.681-03:00",
+      "content_hash": "sha256:2f233b841f0be8e70e728bb125cfb49a1ac80859d249405392b617bcf73bcc26",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7875515255393053689",
+      "original_url": "https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html",
+      "title": "Habbo Hotel",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-12-20T21:48:00.027-03:00",
+      "updated_at": "2026-09-19T01:18:07.153-03:00",
+      "content_hash": "sha256:e1a69ab3842a43af26aefc39a955153ac308ef4ff85dbe88c2c8fae775b6b58f",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparaÃ§Ã£o. A publicaÃ§Ã£o do verbete depende de revisÃ£o.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8690131579118388232",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/alice-greenfingers.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/alice-greenfingers.html",
+      "title": "Alice Greenfingers",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-19T20:20:00.012-03:00",
+      "updated_at": "2025-10-19T20:57:17.802-03:00",
+      "content_hash": "sha256:dfa78e6f90da0b54c71ad66f28d86946a633511b2be3312f32119e9ff8c7680a",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-253667542465224625",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html",
+      "title": "RÃ¡-Tim-Bum (1990)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-16T18:22:00.014-03:00",
+      "updated_at": "2026-03-30T23:52:13.458-03:00",
+      "content_hash": "sha256:5e7e8a5fd60626f8092e2dfd905b27adb016cabe3ba937ed916bba0e0c2c44c9",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-ra-tim-bum"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-ra-tim-bum"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3127031797945720066",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html",
+      "title": "CadÃª o LÃ©o? (1989)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-16T01:52:00.022-03:00",
+      "updated_at": "2026-03-30T23:52:23.173-03:00",
+      "content_hash": "sha256:226c6816b134ff60de8b38c43a380d47bc502c3881494e70db88c791d2503931",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-cade-o-leo"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-cade-o-leo"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-6163765682413583058",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html",
+      "title": "Mortal Kombat 4 (PS1)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-08T21:56:00.031-03:00",
+      "updated_at": "2025-10-09T00:23:20.261-03:00",
+      "content_hash": "sha256:23231077167009ce1c2b9985b928ea2b8f95df598079edb7a987c0cf8cf8c555",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparaÃ§Ã£o. A publicaÃ§Ã£o do verbete depende de revisÃ£o.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-6424459991537960429",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html",
+      "title": "Os Padrinhos MÃ¡gicos",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-03T00:27:00.007-03:00",
+      "updated_at": "2025-10-16T02:03:24.844-03:00",
+      "content_hash": "sha256:421c59020ac16fa8f7db9949090519d1eb5bba7bf9f9165d48e13f567f550abf",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-os-padrinhos-magicos"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-os-padrinhos-magicos"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5102244177839059434",
+      "original_url": "https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html",
+      "title": "The Sims 1 Makin' Magic",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-06-03T20:14:00.006-03:00",
+      "updated_at": "2025-06-03T20:21:31.547-03:00",
+      "content_hash": "sha256:d301b7337cd91f002d60a59cfa43d1c7ce16d9ccc9cb017555d157d7aa649ca3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparaÃ§Ã£o. A publicaÃ§Ã£o do verbete depende de revisÃ£o.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1019766346286664488",
+      "original_url": "https://nostalgia.mooon.com.br/2025/04/the-sims-3.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/04/the-sims-3.html",
+      "title": "The Sims 3",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-04-01T23:00:00.003-03:00",
+      "updated_at": "2025-04-02T15:36:09.522-03:00",
+      "content_hash": "sha256:11b80b55e737876f3ffe3bb8d3bb8ee31d546c420d529a91c0b96154115968d6",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparaÃ§Ã£o. A publicaÃ§Ã£o do verbete depende de revisÃ£o.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2933277435019748975",
+      "original_url": "https://nostalgia.mooon.com.br/2025/02/super-mario-world.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/02/super-mario-world.html",
+      "title": "Super Mario World",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-02-23T00:49:00.005-03:00",
+      "updated_at": "2025-02-23T01:03:59.334-03:00",
+      "content_hash": "sha256:f1816fcdbfdd21b1d198dc4d8f59be83edac8341a456a1107a03b635d397fa11",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no Ã­ndice. A triagem editorial para um possÃ­vel verbete estÃ¡ pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-9174730744912087830",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/the-simpsons-hit-run.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/the-simpsons-hit-run.html",
+      "title": "The Simpsons: Hit & Run",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-31T18:10:00.006-03:00",
+      "updated_at": "2025-01-31T18:24:44.559-03:00",
+      "content_hash": "sha256:ce75810a8df0bc64473004e89d65abe9f367eff792afcbac782764e49dbe7c96",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+  :Ûo4¶‰ËkºwµçKØÜÜË\\œÙ\ˆˆ—ŒŒH‹ˆ[[Y][ËÚ[[X]Ú\ˆˆ—ŒKŒËŒ‹ˆœØÛÙKÙ[[Y]Z[\ˆˆ—Œ‹KŒÈ‹ˆœØÛÙK]\šHˆ—ŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\Ëİ›Û\‹\Ù\šXÙKZ[ˆÂˆ™\œÚ[ÛˆˆŒŒÌH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™Ëİ›Û\‹\Ù\šXÙKZ[ËKİ›Û\‹\Ù\šXÙKZ[LŒÌKŞˆ‹ˆš[YÜš]HˆœÚMLL‹YNÔMÛÛÓYQRZİJÚÙÙ\ÚÜLÔÔŞ˜›”QLJÑXØ™[šÓÒ[Ú\“^SÔ“ÒS\Œ’]Œ•Ğ‘ÍYSØÙÜÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKZ[[[™İXYÙ\Ù\šXÙHˆ—KŒËŒ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒLH‹ˆœØÛÙK]\šHˆ—ŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\Ëİ›Û\‹\Ù\šXÙK\™]Y\ˆˆÂˆ™\œÚ[ÛˆˆŒŒÌH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™Ëİ›Û\‹\Ù\šXÙK\™]Y\‹ËKİ›Û\‹\Ù\šXÙK\™]Y\‹LŒÌKŞˆ‹ˆš[YÜš]HˆœÚMLL‹TÒ•’ÜQLPÙRQZV“Ğ“›“]›“™“VÑ›ŞQRL˜PÒ\ÑœP˜–ÌŒTÛÌÓYİ‘ŠŞ”ËÓ’ÕYÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙK]\šHˆ—ŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‹ˆœ™]Y\ˆˆ—Œ‹ŒˆŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆKˆœ™]Y\ˆˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\Ëİ›Û\‹\Ù\šXÙK]\\ØÜš\ˆÂˆ™\œÚ[ÛˆˆŒŒÌH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™Ëİ›Û\‹\Ù\šXÙK]\\ØÜš\ËKİ›Û\‹\Ù\šXÙK]\\ØÜš\LŒÌKŞˆ‹ˆš[YÜš]HˆœÚMLL‹^UKĞ••šŞQV[‘PŞP]š™TËÛZP›“ÙÌÓ“šT•Z[ŒÒ^›‘’œÙš™\Í”–[ÜTš”Z˜ÎU‘š›[SÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœ]Xœ›İÜÙ\šYHˆ—ŒKŒŒH‹ˆœÙ[]™\ˆˆ—Ë‹Œˆ‹ˆ\\ØÜš\X]]ËZ[\ÜXØXÚHˆ—ŒŒËH‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒLH‹ˆœØÛÙK[›Èˆ—KŒ‹Œ‹ˆœØÛÙK]\šHˆ—ŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\Ëİ›Û\‹\Ù\šXÙK]\\ØÜš\]ÛÜÛ\Ú\]Y\šY\ÈˆÂˆ™\œÚ[ÛˆˆŒŒÌH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™Ëİ›Û\‹\Ù\šXÙK]\\ØÜš\]ÛÜÛ\Ú\]Y\šY\ËËKİ›Û\‹\Ù\šXÙK]\\ØÜš\]ÛÜÛ\Ú\]Y\šY\ËLŒÌKŞˆ‹ˆš[YÜš]HˆœÚMLL‹NRÌšÍÌœÍÜ•\Í–^Z˜–ZPœšX’Ö˜’’İQ[UÖ™™UÒ–Í–ZØ‘ÜM[ØÍÕ]YZœPœ]ŞVÓÒTİŒOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙK]\šHˆ—ŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\Ëİ›Û\‹\Ù\šXÙK^X[[ˆÂˆ™\œÚ[ÛˆˆŒŒÌH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™Ëİ›Û\‹\Ù\šXÙK^X[[ËKİ›Û\‹\Ù\šXÙK^X[[LŒÌKŞˆ‹ˆš[YÜš]HˆœÚMLL‹\VQÕÑİUœU–‘İMTĞÔÓÍRTœ˜Õ››Y–Œ™T˜Ú\KÒN–ÛĞÍ^^NQ]™“›‘ULMŞZ˜İœT\Z”Ì”OOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙK]\šHˆ—ŒËŒ‹ˆX[[[[™İXYÙK\Ù\™\ˆˆŸŒKŒŒËŒ‚ˆKˆœY\‘\[™[˜ÚY\ÈˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆŸŒ‹Œ‚ˆKˆœY\‘\[™[˜ÚY\ÓY]HˆÂˆ›Û\‹Û[™İXYÙK\Ù\šXÙHˆÂˆ›Ü[Û˜[ˆYBˆBˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙKXÜÜË[[™İXYÙ\Ù\šXÙHˆÂˆ™\œÚ[Ûˆˆ‹ŒËŒL‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙKXÜÜË[[™İXYÙ\Ù\šXÙKËKİœØÛÙKXÜÜË[[™İXYÙ\Ù\šXÙKM‹ŒËŒLŞˆ‹ˆš[YÜš]HˆœÚMLL‹Y\MSQ\ŒÙÍN^™QQšP‘ÎLİĞİVÔ”Ü[™SÙÖZUÙÙ\[™Ô’YQÚ–•Î\JÌÌÌPÎJÍXÖ“UÎ˜ÓÓPOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKÛLˆˆ—ŒŒŒN‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒLˆ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆŒËŒMËH‹ˆœØÛÙK]\šHˆ—ŒËŒKŒ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙKXÜÜË[[™İXYÙ\Ù\šXÙKÛ›ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆÂˆ™\œÚ[ÛˆˆŒËŒMËH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËËKİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËLËŒMËKŞˆ‹ˆš[YÜš]HˆœÚMLL‹SU™[V\ŒÎZ’ØYXZV“L–ŒÚ•\œ“YÕÔP]Nš“]œÜİ’•Ğ•Òİ’MÓ™Ô\ÜÖš™M[ÌœSÜš]”PYÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİœØÛÙKZ[[[™İXYÙ\Ù\šXÙHˆÂˆ™\œÚ[ÛˆˆK‹Œˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙKZ[[[™İXYÙ\Ù\šXÙKËKİœØÛÙKZ[[[™İXYÙ\Ù\šXÙKMK‹Œ‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹][Ü”Û‘›™”LM–^Û–UYÑX•Q[Ö‘ÍİL™UŒÖZ“Ø”ÒÚØÌVXÙÜÛ•]Ú•YQY‘ÕZ]ÛÙ[›Ó“YÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKÛLˆˆ—ŒŒŒN‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒLˆ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\Èˆ—ŒËŒMËH‹ˆœØÛÙK]\šHˆ—ŒËŒKŒ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙKZœÛÛ‹[[™İXYÙ\Ù\šXÙHˆÂˆ™\œÚ[ÛˆˆŒK‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙKZœÛÛ‹[[™İXYÙ\Ù\šXÙKËKİœØÛÙKZœÛÛ‹[[™İXYÙ\Ù\šXÙKMŒKŞˆ‹ˆš[YÜš]HˆœÚMLL‹L”ÜÍ–Z•ŠÙVXVSŒŞ•“SÕRÙÒšÓÚ
+ÎTœÔPšÕÒÒYÚ“ÌYX™‘ÊÓTYÎSÔL˜URÚ•ÑJÔSÙÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆšœÛÛ˜Ë\\œÙ\ˆˆ—ŒËŒŒ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒH‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\Èˆ—ŒËŒM‹Œ‹ˆœØÛÙK[›Èˆ—KŒŒ‹ˆœØÛÙK]\šHˆ—ŒËŒŒˆ‚ˆKˆ™[™Ú[™\ÈˆÂˆ›œHˆMËŒŒ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙKZœÛÛœœÈˆÂˆ™\œÚ[ÛˆˆŒLŒŒˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙKZœÛÛœœËËKİœØÛÙKZœÛÛœœËLLŒŒ‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹UM’ÍİØL]•™Ù[Ò“ÔÓ™LÚN\‹ÊËÍÖÔÓL‘”ÔU“VSU”R–ZÕËÛœLUJÜN•Ş”ÕÛÍÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLMŒMËŒ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\ˆˆÂˆ™\œÚ[ÛˆˆKŒŒH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹ËKİœØÛÙK[[™İXYÙ\Ù\™\‹NKŒŒKŞˆ‹ˆš[YÜš]HˆœÚMLL‹]ÛĞQŒÔÒ•\™UXMÒÜÍÊÜUÙUÓV™ŠÖ–NÑ‹Ò”İSŒÚ–RXSÛš[ÌÓ•Ü\™ÑÍ[ÙÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛˆŒËŒMËH‚ˆKˆ˜š[ˆˆÂˆš[œİ[Ù\™\’[Ñ^[œÚ[Ûˆˆ˜š[‹Ú[œİ[Ù\™\’[Ñ^[œÚ[Ûˆ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛˆÂˆ™\œÚ[ÛˆˆŒËŒNÈ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛËKİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛLËŒNËŞˆ‹ˆš[YÜš]HˆœÚMLL‹M[Ò]Ö‘ZL–ÒÑ•S\ÛÍ”™•XŒ‘•Õ•™”^Y\ÕŒÛ•šÖLZ•ÌÓÍœNÌ“NUPÑV˜ĞSUM^LÍÜÑİYRNÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKZœÛÛœœÈˆŒLŒŒˆ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆŒËŒNˆ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆÂˆ™\œÚ[ÛˆˆŒKŒŒMˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ËKİœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[LKŒŒM‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹\YS‘]SÚNXLÜZÜT™ÑÙ™^Œ•Ó•Û•Ó™ZÒ‘ÓÎZŞ•\VVLM^Y•Zİ“İÒÒLL“ZUY–œNMS”Ü
+ÓÌPÓYÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆÂˆ™\œÚ[ÛˆˆŒËŒNˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËËKİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËLËŒN‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹QQZÍ]\ÊÛ“ÙÍRŒ’YXËÛMXM[QØĞ•‘ÖZÔRÖ”[ÌPRQŒÖ•ÚT
+ĞLÕ^Z\VY[”[š^ÍÑĞOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹Û›ÙWÛ[Ù[\ËİœØÛÙKZœÛÛœœÈˆÂˆ™\œÚ[ÛˆˆŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙKZœÛÛœœËËKİœØÛÙKZœÛÛœœËNŒ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹PÊÜŒRÒ•RYšQYÒššXLÌ
+ÕUÔR–MÒŒ[ÛRĞ[ÍÛÙŞŒÒ”RQš^]›Ğ”ÕÜÚÚ]šV™OOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLMŒŒ‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹Û›ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛˆÂˆ™\œÚ[ÛˆˆŒËŒMËH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛËKİœØÛÙK[[™İXYÙ\Ù\™\‹\›İØÛÛLËŒMËKŞˆ‹ˆš[YÜš]HˆœÚMLL‹[XŒX”’“Õ›QÑÕÓN]KØŒÒÑXÙÌLÓÙÖSŒÌÜ›ÒŒĞNVQ‹ÙVSÜÜÜZXÓÚÌRT\Ø\ZKÒ›™ÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKZœÛÛœœÈˆŒ‹Œ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆŒËŒMËH‚ˆBˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹Û›ÙWÛ[Ù[\ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ÈˆÂˆ™\œÚ[ÛˆˆŒËŒMËH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËËKİœØÛÙK[[™İXYÙ\Ù\™\‹]\\ËLËŒMËKŞˆ‹ˆš[YÜš]HˆœÚMLL‹SU™[V\ŒÎZ’ØYXZV“L–ŒÚ•\œ“YÕÔP]Nš“]œÜİ’•Ğ•Òİ’MÓ™Ô\ÜÖš™M[ÌœSÜš]”PYÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK[›ÈˆÂˆ™\œÚ[ÛˆˆKŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK[›ËËKİœØÛÙK[›ËMKŒ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹TXRĞŒM•LULÌ\
+Ü’ŞŒ‹Ş”ÛŞ\Ù’V[Î
+ÒÖ“Í”[\]œLİ•Ó˜Ü‘Ø™ZKÜœU]ÍS^ŠÓ™š›™ÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİœØÛÙK]\šHˆÂˆ™\œÚ[ÛˆˆŒËŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİœØÛÙK]\šKËKİœØÛÙK]\šKLËŒ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹[L™ÖÌØ›ŒÌZÕR[“YŒÙ•œSX‘İXÚÚŒØ’ZİÊÌTÜİŠŞZPUØT]UV•Şš‘NRQ‘Û”^Z™ÕÕ‘Õ‘™ÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËİÜ˜\X[œÚHˆÂˆ™\œÚ[ÛˆˆKŒŒˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËİÜ˜\X[œÚKËKİÜ˜\X[œÚKNKŒŒ‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹M]YÜZ•ŠÖUœÙUÓÖTšLŞœÛÓ]XÚÕ\U^X•
+Ğ‘X“KÑİ^ÍŞÜLŒ[ÚÍœSNSÜ™JÒ[Ü^]İÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆ˜[œÚK\İ[\Èˆ—‹Œ‹ŒH‹ˆœİš[™Ë]ÚYˆ—ËŒŒ‹ˆœİš\X[œÚHˆ—ËŒKŒ‚ˆKˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLN‚ˆKˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKØÚ[ËİÜ˜\X[œÚOÜÜÛœÛÜLH‚ˆBˆKˆ››ÙWÛ[Ù[\ËİÜ˜\X[œÚKÛ›ÙWÛ[Ù[\ËÜİš[™Ë]ÚYˆÂˆ™\œÚ[ÛˆˆËŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËÜİš[™Ë]ÚYËKÜİš[™Ë]ÚYMËŒ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹]ØUZÒÕÎXŠĞQZŠÔÕJÕÚ•ËŞ“ZÔİMÎSÕÔÚÍØÖSÔÒĞ’Ñ•Õ\Ì•İÜN^RÌÓYÒ”T–‘ØšMÖX™‘ÚÔOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆ™[[ÚšK\™YÙ^ˆ—ŒLŒËŒ‹ˆ™Ù]YX\İX\ÚX[‹]ÚYˆ—ŒKŒŒ‹ˆœİš\X[œÚHˆ—ËŒKŒ‚ˆKˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLN‚ˆKˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËÜÚ[™™\ÛÜš\È‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞ[Ú\œÈˆÂˆ™\œÚ[ÛˆˆŒ‹Œ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞ[Ú\œËËKŞ[Ú\œËL‹Œ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹R–›‘ÒÎŒÑÎ“™R\’ÊÒRÊÜÍÓšÜÒMÔÒ]ULÕV’œÛ]ÚJİUĞ•VSİÔÕÍÕÍÔ“™•RÜ‘İÏOH‹ˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËŞ\Ú]Ø\ÛHˆÂˆ™\œÚ[ÛˆˆŒKŒKŒ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞ\Ú]Ø\ÛKËKŞ\Ú]Ø\ÛKLKŒKŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹LMŞKÍ–Sš
+İ›™ÌœÜLÎNZ›^‹Ñ]TM›š’\›UÎP”Í[Ü\Ì‘ÊÛM•Û“RJİZŒÒœÎPœÔØÒÑOOH‹ˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËŞLNˆˆÂˆ™\œÚ[ÛˆˆKŒ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞLN‹ËKŞLN‹MKŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹L‘™YÙQÒ’’P[U”‘Ò™\ÍÚ›Î]^^ZSÙ”ÊÌÛ‘ÒSœT\R”‹ÌS•TÍ‹ÊÍÔĞØNSÙOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ’TĞÈ‹ˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLL‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞX[[ˆÂˆ™\œÚ[ÛˆˆŒ‹KŒH‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞX[[ËKŞX[[L‹KŒKŞˆ‹ˆš[YÜš]HˆœÚMLL‹LÓ
+ÍÎÙ˜•ĞËÕÚ‘ÜŞY”]˜SŒÑ“‘ÕŞÖMÛXÑÕÛÓÛYÕÎœTTQ‘›–‘LÚVL”ÙŒUS“^“ÑXŒQÏOH‹ˆ›XÙ[œÙHˆ’TĞÈ‹ˆ˜š[ˆˆÂˆX[[ˆ˜š[‹›ZœÈ‚ˆKˆ™[™Ú[™\ÈˆÂˆ››ÙHˆHMˆ‚ˆKˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËÙY[Y[H‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞX[[[[™İXYÙK\Ù\™\ˆˆÂˆ™\œÚ[ÛˆˆŒKŒŒËŒ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞX[[[[™İXYÙK\Ù\™\‹ËKŞX[[[[™İXYÙK\Ù\™\‹LKŒŒËŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹LÜUPÓÙ^ÕİÌ”XMZÔ”İ“UÓV‹ÙV™PÔ•Õ]™Ñ˜LÚÜSÍPÛL•İ[X•ÚY˜NLÍÕ[Í^UÒŒ^LÎ[ššĞOOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆœØÛÙKÛLˆˆ—ŒŒŒN‹ˆ˜Zˆˆ—ŒMËŒH‹ˆ˜Z‹Y˜YLˆ—ŒKŒŒ‹ˆ˜Z‹ZLNˆˆ—Œ‹Œ‹ˆœ™]Y\ˆˆ—ŒËŒH‹ˆœ™\]Y\İ[YÚˆ—ŒKÈ‹ˆœØÛÙKZœÛÛ‹[[™İXYÙ\Ù\šXÙHˆŒK‹ˆœØÛÙK[[™İXYÙ\Ù\™\ˆˆ—KŒŒ‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]^Øİ[Y[ˆ—ŒKŒŒH‹ˆœØÛÙK[[™İXYÙ\Ù\™\‹]\\Èˆ—ŒËŒM‹Œ‹ˆœØÛÙK]\šHˆ—ŒËŒŒˆ‹ˆX[[ˆŒ‹ŒÈ‚ˆKˆ˜š[ˆˆÂˆX[[[[™İXYÙK\Ù\™\ˆˆ˜š[‹ŞX[[[[™İXYÙK\Ù\™\ˆ‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞX[[[[™İXYÙK\Ù\™\‹Û›ÙWÛ[Ù[\ËÜ™\]Y\İ[YÚˆÂˆ™\œÚ[ÛˆˆŒK‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËÜ™\]Y\İ[YÚËKÜ™\]Y\İ[YÚLKŞˆ‹ˆš[YÜš]HˆœÚMLL‹LÖš™Ú
+ÎYš’”V›ŞJŞ˜•’ÜTQÓZØLTÕÌŞœU‘’œXÙNV\Ğ]šKÜ™ØUUÑÌÓZØ–ÒŞ[‹ÎÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‚ˆKˆ››ÙWÛ[Ù[\ËŞX[[[[™İXYÙK\Ù\™\‹Û›ÙWÛ[Ù[\ËŞX[[ˆÂˆ™\œÚ[ÛˆˆŒ‹ŒÈ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞX[[ËKŞX[[L‹ŒËŞˆ‹ˆš[YÜš]HˆœÚMLL‹P]˜˜PÓÓÌ“İËÛÍX›ZYÕÑYÑ™\–Œ–•RÜULšZUVL“Ò••ÛİÚÛ‘ÔX‹Ò]RSY–YŞPÔÍPœÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ’TĞÈ‹ˆ˜š[ˆˆÂˆX[[ˆ˜š[‹›ZœÈ‚ˆKˆ™[™Ú[™\ÈˆÂˆ››ÙHˆHMˆ‚ˆKˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËÙY[Y[H‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞX\™ÜÈˆÂˆ™\œÚ[ÛˆˆŒNŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞX\™ÜËËKŞX\™ÜËLNŒ‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹NSÜÓÓX[Ó‘™XÑ\ÔšVX™KÍPÜUÛÒÓŒÔÓ\ËÍLV“]‘“\ÜQÖ’QšNS[T]Ö^œV[ÔÑRÓÌİLÖ‹ÛÌÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ“RU‹ˆ™\[™[˜ÚY\ÈˆÂˆ˜Û]ZHˆ—KŒŒH‹ˆ™\ØØ[YHˆ—ŒËŒKŒH‹ˆ™Ù]XØ[\‹Yš[Hˆ—Œ‹ŒH‹ˆœİš[™Ë]ÚYˆ—Œ‹ŒH‹ˆLNˆˆ—KŒH‹ˆX\™ÜË\\œÙ\ˆˆ—ŒŒ‹ŒŒ‚ˆKˆ™[™Ú[™\ÈˆÂˆ››ÙHˆ—ŒŒŒNKŒŒŒ‹ŒL‹ŒLŒÈ‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞX\™ÜË\\œÙ\ˆˆÂˆ™\œÚ[ÛˆˆŒŒ‹ŒŒ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞX\™ÜË\\œÙ\‹ËKŞX\™ÜË\\œÙ\‹LŒ‹ŒŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹\İKĞÛ™Ó\ÔÜ•XŠÙ”œÔÚÓ\LY›YœÖM•Ü^•İÚÙÌKÓ”‘ÎRĞLÚÜJÊĞNÔ]Ö›İJØUØY
+ÌšÚVœ]ÏOH‹ˆ™]ˆˆYKˆ›XÙ[œÙHˆ’TĞÈ‹ˆ™[™Ú[™\ÈˆÂˆ››ÙHˆ—ŒŒŒNKŒŒŒ‹ŒL‹ŒLŒÈ‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞ[ØİË\]Y]YHˆÂˆ™\œÚ[ÛˆˆŒKŒ‹Œˆ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞ[ØİË\]Y]YKËKŞ[ØİË\]Y]YKLKŒ‹Œ‹Şˆ‹ˆš[YÜš]HˆœÚMLL‹MØÜÙKÕL“RŒÒR•‘JİÌ[ÍŞSÙYMÖÌÜÒ^Z‘ÖTSQÑŠÚÕ’œİ•T’ÕMNY‘‘”OOH‹ˆ›XÙ[œÙHˆ“RU‹ˆ™[™Ú[™\ÈˆÂˆ››ÙHˆLL‹ŒŒ‚ˆKˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËÜÚ[™™\ÛÜš\È‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞ›ÙˆÂˆ™\œÚ[Ûˆˆ‹È‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞ›ÙËKŞ›ÙM‹ËŞˆ‹ˆš[YÜš]HˆœÚMLL‹YÎÌ‘šÕM˜N[ÌLÙ–]U’Ş“MŞ\P^ËÌŞÚÎÊÍ”QŒŠÔÒÓİUŠØÌĞ‘]Ş•ŒTQØ\V’
+Ü›XÕ^”ŠÌĞÑİÙÏOH‹ˆ›XÙ[œÙHˆ“RU‹ˆ™[™[™ÈˆÂˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËØÛÛ[šXÚÜÈ‚ˆBˆKˆ››ÙWÛ[Ù[\ËŞÚ]ÚˆÂˆ™\œÚ[ÛˆˆŒ‹Œ‹ˆœ™\ÛÛ™YˆšÎ‹ËÜ™YÚ\İK›œZœË›Ü™ËŞÚ]ÚËKŞÚ]ÚL‹ŒŞˆ‹ˆš[YÜš]HˆœÚMLL‹X–MÔ‹ÚÕ–šÖ–Ôš”Y›RÕšU›[›ÕLİ˜\”QXÌ^JŞ–QÙ•ÖŒÙNMÍÌMÕ‘›[Ô
+ĞOOH‹ˆ›XÙ[œÙHˆ“RU‹ˆ™[™[™ÈˆÂˆ\Hˆ™Ú]Xˆ‹ˆ\›ˆšÎ‹ËÙÚ]X‹˜ÛÛKÜÜÛœÛÜœËİÛÛÛÜ›H‚ˆBˆBˆBŸB

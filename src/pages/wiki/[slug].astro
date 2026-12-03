@@ -1,0 +1,146 @@
+---
+import { getCollection, render } from "astro:content";
+import ArticleContent from "../../components/ArticleContent.astro";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import sourceCatalog from "../../data/blog-sources.json";
+import { portals } from "../../data/portals";
+import { entryPath, portalPath, withBase } from "../../lib/paths";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("entries", ({ data }) => data.status === "published");
+  return entries.flatMap((entry) => [
+    { params: { slug: entry.data.slug }, props: { entry, isLegacy: false } },
+    ...entry.data.legacy_redirects.map((slug) => ({ params: { slug }, props: { entry, isLegacy: true } })),
+  ]);
+}
+
+const { entry, isLegacy } = Astro.props;
+const { data } = entry;
+const { Content, headings } = await render(entry);
+const contents = headings.filter(({ depth }) => depth === 2 || depth === 3);
+const body = entry.body ?? "";
+const extraSources = [...new Set(data.source_refs)].filter((url) => !body.includes(`](${url})`));
+const all = await getCollection("entries");
+const byId = new Map(all.filter((item) => item.data.status === "published").map((item) => [item.data.id, item]));
+const links = new Map<string, string | undefined>();
+for (const { data: item } of all) {
+  const href = item.status === "published" ? entryPath(item.slug) : undefined;
+  for (const name of [item.id, item.slug, ...item.legacy_redirects]) links.set(name, href);
+}
+const related = data.related_ids.flatMap((id) => {
+  const match = byId.get(id);
+  return match ? [match] : [];
+});
+const sourceMap = new Map(sourceCatalog.entries.map((item) => [item.canonical_url, item]));
+const blogSources = data.blog_refs.flatMap((url) => {
+  const match = sourceMap.get(url);
+  return match ? [match] : [];
+});
+const articlePortals = portals.filter((portal) => data.portals.includes(portal.id));
+const fileName = entry.filePath?.split("/").pop();
+const historyUrl = fileName && `https://github.com/luahelenammc/NOSTALGIABR/commits/main/src/content/entries/${encodeURIComponent(fileName)}`;
+const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR", { timeZone: "UTC" });
+---
+{isLegacy ? (
+  <SiteLayout title={data.title} canonical={entryPath(data.slug)} robots="noindex">
+    <meta slot="head" http-equiv="refresh" content={`0;url=${entryPath(data.slug)}`} />
+    <section class="page-intro">
+      <h1>{data.title}</h1>
+      <p>Este verbete mudou de endereço.</p>
+      <a class="button button-primary" href={entryPath(data.slug)}>Abrir verbete <span class="link-icon" aria-hidden="true">→</span></a>
+    </section>
+  </SiteLayout>
+) : (
+  <SiteLayout title={data.title} description={data.summary}>
+    <nav class="breadcrumbs" aria-label="Trilha de navegação">
+      <ol><li><a href={withBase()}>Início</a></li><li><a href={withBase("wiki/")}>Enciclopédia</a></li><li aria-current="page">{data.title}</li></ol>
+    </nav>
+    <article class="article-shell" data-pagefind-body>
+      <header class="article-header">
+        <p class="eyebrow" data-pagefind-ignore>{articlePortals.map((portal) => portal.title).join(" · ")}</p>
+        <h1 data-pagefind-meta="title">{data.title}</h1>
+        <p class="article-summary">{data.summary}</p>
+        {data.aliases.length > 0 && <p class="article-aliases">Também conhecido como {data.aliases.join(", ")}.</p>}
+        <div class="article-meta" data-pagefind-ignore>
+          {data.authors.length > 0 && <span>Por {data.authors.join(", ")}</span>}
+          <span>Revisão {data.revision} · <time datetime={data.updated}>{updated}</time></span>
+          {historyUrl && <a href={historyUrl}>Histórico <span class="link-icon" aria-hidden="true">↗</span></a>}
+          <label class="read-size" hidden>
+            Tamanho do texto
+            <select name="read-size" data-read-size>
+              <option value="100">100%</option>
+              <option value="110">110%</option>
+              <option value="120">120%</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <div class="article-grid">
+        <div class="article-sidebar" data-pagefind-ignore>
+          {contents.length > 0 && (
+            <nav class="article-index" aria-label="Neste verbete">
+              <details open>
+                <summary class="eyebrow">Neste verbete</summary>
+                <ul>
+                  {contents.map(({ slug, depth, text }) => <li class:list={[depth === 3 && "toc-subheading"]}><a href={`#${slug}`}>{text}</a></li>)}
+                  <li><a href="#proveniencia">Proveniência</a></li>
+                </ul>
+              </details>
+            </nav>
+          )}
+          {articlePortals.length > 0 && (
+            <nav class="article-portals" aria-label="Portais relacionados">
+              <p class="eyebrow">Portais relacionados</p>
+              <ul>{articlePortals.map((portal) => <li><a href={portalPath(portal.id)}>{portal.title}</a></li>)}</ul>
+            </nav>
+          )}
+        </div>
+
+        <div class="article-main">
+          <ArticleContent links={links}><Content /></ArticleContent>
+          <section class="article-credits" id="proveniencia">
+            <h2>Proveniência</h2>
+            <h3>Recorte brasileiro</h3>
+            <p>{data.brazil_scope}</p>
+            {blogSources.length > 0 && (
+              <>
+                <h3>Textos do Blog Nostalgia</h3>
+                <ul class="article-blog-sources">
+                  {blogSources.map((source) => (
+                    <li>
+                      <a href={source.canonical_url} rel="external">{source.title} <span class="link-icon" aria-hidden="true">↗</span></a>
+                      <small>Lua Helena · <time datetime={source.published_at}>{source.published_at.slice(0, 4)}</time></small>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {data.gaps.length > 0 && (
+              <>
+                <h3>Lacunas documentais</h3>
+                <ul>{data.gaps.map((gap) => <li>{gap}</li>)}</ul>
+              </>
+            )}
+            {extraSources.length > 0 && (
+              <div data-pagefind-ignore>
+                <h3>Outras fontes consultadas</h3>
+                <ul>{extraSources.map((source) => <li><a href={source} rel="external">{source}</a></li>)}</ul>
+              </div>
+            )}
+          </section>
+          {related.length > 0 && (
+            <nav class="related-block" aria-label="Verbetes relacionados" data-pagefind-ignore>
+              <h2>Continue por aqui</h2>
+              <ul>{related.map((item) => <li><a href={entryPath(item.data.slug)}>{item.data.title}</a></li>)}</ul>
+            </nav>
+          )}
+          <aside class="contribution-callout" data-pagefind-ignore>
+            <p>Encontrou um erro ou uma fonte que falta?</p>
+            <a href={withBase("contribuir/")}>Sugira uma correção <span class="link-icon" aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </div>
+    </article>
+  </SiteLayout>
+)}

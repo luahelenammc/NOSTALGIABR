@@ -1,0 +1,29 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import { entryPath, withBase } from "../../lib/paths";
+
+const entries = await getCollection("entries", ({ data }) => data.status === "published");
+const hrefs = entries.map((entry) => entryPath(entry.data.slug));
+---
+<SiteLayout title="Verbete aleatório">
+  <section class="page-intro">
+    <p class="eyebrow">Verbete aleatório</p>
+    <h1>Deixa a lembrança escolher.</h1>
+    {hrefs.length > 0 ? (
+      <>
+        <p>O sorteio considera todos os verbetes publicados.</p>
+        <a class="button button-primary" id="random-entry" href={hrefs[0]}>Sortear um verbete <span class="link-icon" aria-hidden="true">→</span></a>
+      </>
+    ) : (
+      <>
+        <p>Os primeiros verbetes estão em revisão. Você já pode percorrer os textos de origem no acervo do blog.</p>
+        <a class="button button-primary" href={withBase("fontes/")}>Abrir acervo do blog <span class="link-icon" aria-hidden="true">→</span></a>
+      </>
+    )}
+  </section>
+  {hrefs.length > 0 && <script define:vars={{ hrefs }}>
+    const link = document.querySelector("#random-entry");
+    link.href = hrefs[Math.floor(Math.random() * hrefs.length)];
+  </script>}
+</SiteLayout>
