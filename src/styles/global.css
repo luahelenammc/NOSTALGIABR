@@ -1323,3 +1323,9 @@ input[type="search"]:focus-visible, .read-size select:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .portal-card, .entry-card, .contribute-card, .button { transition: none; }
 }
+
+
+/* Vertical rhythm between a page's introductory window and its next block. */
+.page-intro + * {
+  margin-block-start: clamp(1.35rem, 3vw, 2.1rem);
+}
