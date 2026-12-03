@@ -1,11 +1,11 @@
 ---
 id: games-brazil-history
 slug: games-brazil-history
-title: História dos videogames no Brasil
+title: "História dos videogames no Brasil"
 aliases:
   - Videogames no Brasil
   - História dos games no Brasil
-summary: "Panorama da história dos videogames no Brasil, marcado pela produção local, pelas políticas de informática, pelas formas de distribuição e pelas diferenças de acesso a consoles, computadores e jogos."
+summary: "Panorama de consoles, cartuchos, locadoras, fliperamas e lan houses, com ênfase nas formas pelas quais os jogos chegaram às mãos de quem jogava."
 type: event
 period_start: 1977
 categories:
@@ -19,7 +19,7 @@ tags:
   - consoles
   - computadores
   - lan house
-brazil_scope: "O Brasil é o foco deste verbete: marcos locais são tratados com pesquisa histórica e institucional, e lacunas de recepção ou audiência não são preenchidas por lembranças sem autoria identificada."
+brazil_scope: "História brasileira de fabricação, distribuição e práticas de jogo, dos primeiros consoles domésticos aos espaços de acesso em rede."
 status: published
 updated: "2026-12-03"
 authors:
@@ -39,29 +39,29 @@ related_ids:
   - games-lan-house
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - O inventário do blog comprova a existência de uma publicação sobre o tema, não representa uma amostra da experiência de quem jogou no país.
   - Faltam fontes locais sistemáticas sobre computadores domésticos, jogos em CD-ROM, preços e diferenças regionais ao longo de todo o período.
 ---
 
-A história dos videogames no Brasil não acompanha simplesmente a cronologia dos lançamentos internacionais. Ela foi formada por políticas de informática e importação, produção e adaptação locais, distribuição oficial e informal e diferenças de acesso entre domicílios, locadoras, fliperamas e espaços públicos de internet. Um console lançado em outro país num determinado ano não necessariamente chegou às lojas brasileiras ao mesmo tempo nem foi acessível a todos os jogadores.
+A história dos videogames no Brasil é também a história de conseguir um lugar para jogar. Um cartucho podia chegar pelo distribuidor oficial, pelo comércio informal ou emprestado de um parente; o aparelho nem sempre estava na mesma casa. Durante décadas, jogar em casa, alugar uma fita, disputar uma ficha no fliperama e depois pagar por uma hora de computador foram experiências diferentes que conviveram entre si.
 
-## Consoles e caminhos de circulação
+## Entre o Telejogo e os clones
 
-O Telejogo, lançado pela Philco-Ford em 1977, é um dos primeiros consoles domésticos brasileiros documentados. O Museu da Tecnologia do IFSP registra três modalidades na primeira versão: Paredão, Tênis e Futebol. Na década seguinte, a reserva de mercado para informática e as restrições às importações fizeram parte do contexto de circulação de aparelhos e software. Pesquisas sobre a formação do mercado brasileiro examinam clones de consoles, cópias e engenharia reversa como respostas locais a esse cenário, sem reduzir a história nacional a uma única modalidade de distribuição.
+O Telejogo, lançado pela Philco-Ford em 1977, trazia Paredão, Tênis e Futebol. É um vestígio do momento em que os modos de jogo podiam vir fixos no aparelho. No período dos cartuchos, tornou-se possível mudar de jogo sem trocar de console. No Brasil dos anos 1980, restrições à importação e políticas de informática deram contexto a um mercado que reunia produção local, clones e circulação informal. Aparelhos e jogos chegavam fora da sequência das estreias estrangeiras; estudar a trajetória de uma família de consoles exige seguir também suas versões brasileiras.
 
-A parceria entre a Tec Toy e a Sega levou o Master System ao mercado brasileiro em 1989. Na década de 1990, aparelhos e jogos de diferentes fabricantes circularam por canais oficiais, lojas, locadoras e outras redes. Os materiais brasileiros de *Donkey Kong Country*, por exemplo, documentam uma edição local em português associada à Playtronic e à Gradiente. A presença de produtos licenciados coexistiu com adaptações e cópias; uma não apaga a outra.
+Em 1989, a parceria entre TecToy e Sega levou o Master System ao mercado local. A TecToy também ficou associada ao Mega Drive. No lado Nintendo, o Super Nintendo chegou oficialmente pela Playtronic, parceria de Gradiente e Estrela. Manuais em português, como o de *Donkey Kong Country*, mostram um aspecto material dessa circulação licenciada. A oferta formal não eliminou os outros caminhos pelos quais aparelhos e jogos passavam de mão em mão.
 
-## Do aluguel às redes de computadores
+## A fita alugada e a disputa no fliperama
 
-O acesso não se dava apenas pela compra de um console. Locadoras de jogos permitiam experimentar títulos sem adquirir o aparelho ou cartucho, enquanto arcades ofereciam outra forma de jogar e competir. Nos anos 2000, as lan houses ampliaram o acesso a computadores conectados e, em alguns casos, a jogos em rede. A pesquisa TIC Domicílios do CETIC.br registrou que o uso de centros públicos pagos — categoria que inclui lan houses e cibercafés — passou de 30% em 2006 para 49% em 2007 entre os usuários de internet pesquisados em domicílios urbanos; o acesso domiciliar foi de 40%.
+Uma locadora permitia levar um cartucho por alguns dias ou, onde havia aparelhos montados, jogar no próprio local. Um fim de semana curto dava outro sentido a procurar saídas secretas em *Super Mario World*. Salvar no cartucho também permitia encontrar o progresso de quem o devolveu antes. O Blog Nostalgia aproxima essas práticas das conversas entre amigos, dos campeonatos e do adulto que ajudava a decifrar um manual em inglês. São cenas de um modo de acesso, não um retrato uniforme do país.
 
-Esses números dizem respeito a locais de acesso à internet, não a jogadores ou a partidas. Estudos sobre *Counter-Strike* e lan houses analisam a ligação entre jogo em rede, acesso a computadores e sociabilidade. O verbete [Lan house](games-lan-house) detalha esse recorte.
+No fliperama a unidade de acesso era a partida, não a fita. Em um jogo como *Ultimate Mortal Kombat 3*, esperar, observar e desafiar outro jogador faziam parte da circulação de técnicas e segredos. Com PlayStation e PlayStation 2, discos passaram a ocupar parte do lugar dos cartuchos nos circuitos de venda e aluguel; a diferença de preço e de oferta continuou a decidir o que era possível experimentar.
 
-## Memória e limites do panorama
+## Do balcão ao computador em rede
 
-No post do Blog Nostalgia, a autora aproxima a história dos jogos de experiências com consoles, locadoras, fliperamas, jogos como *Super Mario World* e *Ultimate Mortal Kombat 3* e o apoio de adultos que liam manuais em inglês. Esses elementos são apresentados como memória cultural e leitura pessoal, não como amostra representativa de todas as infâncias brasileiras. A história permanece desigual por região, renda, geração e acesso a equipamentos; as fontes disponíveis ainda não oferecem uma série nacional contínua que cubra essas diferenças.
+Nos anos 2000, as lan houses acrescentaram um modo de acesso. Computadores conectados permitiam tanto navegar quanto reunir jogadores numa mesma partida de *Counter-Strike*. O equipamento era usado por tempo, não comprado para uso doméstico. Os formatos anteriores não desapareceram de uma vez, mas o balcão da lan house aproximou jogos, redes sociais e tarefas de internet num único endereço. Essas passagens variaram conforme região, renda e infraestrutura; a cronologia dos aparelhos explica só parte de quando cada prática se tornou possível.
 
 ## Fontes
 

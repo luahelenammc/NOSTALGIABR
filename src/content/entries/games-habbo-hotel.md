@@ -1,11 +1,11 @@
 ---
 id: games-habbo-hotel
 slug: games-habbo-hotel
-title: Habbo Hotel
+title: "Habbo Hotel"
 aliases:
   - Habbo
   - Habbo Hotel (mundo virtual)
-summary: "Mundo social online da Sulake, estabelecido em 2000, no qual usuários interagem por avatares, decoram quartos e participam de jogos e atividades criados pela equipe ou pela comunidade."
+summary: "Mundo social online da Sulake. Em um hotel de pixel art, avatares circulam entre espaços públicos e quartos criados pelos jogadores, conversam, trocam mobis e organizam jogos."
 type: software
 period_start: 2000
 categories:
@@ -20,7 +20,7 @@ tags:
   - Sulake
   - mundo virtual
   - jogos de navegador
-brazil_scope: O inventário do projeto registra uma publicação sobre Habbo Hotel, e o serviço mantém suporte oficial em português para Habbo.BR e Habbo.PT; isso não quantifica a comunidade brasileira histórica.
+brazil_scope: "O hotel em português reuniu comunidades brasileiras em quartos, jogos e fã-sites, no mesmo cotidiano digital de MSN e Orkut."
 status: published
 updated: "2026-12-03"
 authors:
@@ -38,31 +38,29 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - "A pesquisa citada registra a inauguração brasileira em 2006, mas as fontes consultadas não reconstituem de forma contínua as mudanças da comunidade, seus picos de usuários ou diferenças regionais de acesso."
   - "Os números de alcance divulgados pela própria empresa são autorrelatados; não são tratados aqui como medidas independentes de popularidade no Brasil."
 ---
 
-Habbo Hotel é um mundo social online criado pela empresa finlandesa Sulake. O serviço permite que usuários conversem por avatares, construam e decorem quartos com mobiliário virtual e participem de jogos e atividades. A experiência combina sistemas mantidos pela empresa com espaços e brincadeiras organizados pela própria comunidade; por isso, costuma ser descrito tanto como jogo quanto como ambiente de sociabilidade.
+Habbo Hotel é um mundo social online da empresa finlandesa Sulake, inaugurado em 2000. O jogador cria um avatar, escolhe roupa e aparência e entra num hotel desenhado em pixel art isométrico. Em vez de avançar por uma campanha, circula entre salas. Pode conversar, visitar festas, mobiliar um quarto ou transformar o próprio espaço em um jogo que os visitantes aprendem ali mesmo.
 
-## Quartos, jogos e economia
+## Um hotel construído em dois níveis
 
-Os quartos funcionam como cenários pessoais e coletivos. Podem ser decorados, abertos a visitantes e usados para conversar, encontrar amigos ou organizar jogos. A ajuda oficial brasileira distingue jogos criados por usuários daqueles promovidos pela equipe. Catálogos, mobis e emblemas também ajudaram a criar objetivos de coleção e troca. Como parte dos itens e recursos depende de moeda virtual ou assinaturas, a dimensão econômica está integrada à participação, embora não esgote os usos do serviço.
+O menu de navegação separava os quartos dos jogadores dos espaços públicos mantidos pela equipe. Os primeiros tinham dono e podiam virar sala de estar, pista de dança, labirinto ou arena. Colocar cadeiras, pisos e divisórias em posições diferentes mudava o modo de circular pelo ambiente. Os segundos funcionavam como pontos de encontro: piscina, cinema, corredores e clubes tinham decoração e público característicos. No hotel clássico, o Clube Oriente e o Clube Mamute eram reconhecíveis mesmo antes de alguém começar a conversar. O [Museu Habbo](https://www.mooon.com.br/habbo/beta/) reúne referências visuais desse repertório.
 
-A plataforma atravessou mudanças tecnológicas. O Habbo começou usando Shockwave, passou a operar com Flash e precisou se adaptar ao encerramento do suporte dos navegadores a essa tecnologia. A versão posterior baseada em Unity alterou a forma de acesso e a apresentação do ambiente. Essas mudanças tiveram consequências diferentes conforme a geração de usuários; o post do Blog Nostalgia registra a percepção da autora de que a transição marcou uma ruptura com a aparência e os minijogos do Habbo clássico.
+Os jogos também vinham dos dois lados. No Wobble Squabble, dois avatares tentavam derrubar um ao outro de boias na piscina. BattleBall e SnowStorm organizavam disputas em equipe. Nos quartos particulares, regras e obstáculos podiam ser improvisados com os próprios móveis: era o anfitrião, e não necessariamente o programa, quem dizia como vencer.
 
-## A comunidade brasileira
+## Mobis, raros e emblemas
 
-Uma pesquisa acadêmica situa a inauguração do Habbo no Brasil em 2006. A autora do Blog Nostalgia relata ter começado a jogar em 2007, aos onze anos, e descreve a participação em quartos, amizades, jogos, eventos e trabalhos de equipe em hotéis alternativos. Ela associa a experiência à aprendizagem de interação social e à possibilidade de experimentar formas de apresentação de si. Esse é um testemunho individual, não uma descrição universal da comunidade.
+Os móveis do catálogo eram conhecidos como mobis. Além de decorar, serviam como peças de jogo e bens de troca. Itens raros podiam chamar atenção pelo tempo limitado de oferta e pela procura posterior. Emblemas cumpriam outra função: iam junto ao perfil e assinalavam participação em atividades, conquistas ou vínculos. O Habbo Club, modalidade por assinatura, oferecia itens e opções de aparência próprios. Uma sala exibia os móveis do dono; o avatar levava consigo os sinais de sua trajetória.
 
-O mesmo relato separa o hotel oficial dos chamados “Habbos piratas”: servidores não oficiais que reproduziam partes do serviço, com regras e economias próprias. A experiência da autora como usuária e integrante de equipes nesses ambientes documenta uma faceta da cultura de fãs, mas não substitui a história institucional da Sulake. O acesso a essas versões também envolve questões de autorização e preservação.
+## O hotel brasileiro e as versões clássicas
 
-## Moderação, publicidade e proteção de menores
+Na lembrança registrada pelo Blog Nostalgia, o Habbo brasileiro convivia no computador com Windows XP, MSN e Orkut. Fã-sites mantidos pela comunidade organizavam notícias, eventos e registros que não cabiam dentro de um quarto. Redes de moderação e recursos de denúncia também faziam parte do ambiente; o Instituto Alana documentou questionamentos sobre publicidade dirigida a crianças e práticas comerciais no hotel.
 
-O Habbo foi destinado a um público jovem e, por isso, suas formas de publicidade, moderação e proteção de usuários fazem parte de sua história. Em 2008, o Ministério Público de São Paulo firmou termo de ajustamento de conduta com empresas responsáveis pelo serviço no país após questionamentos acompanhados pelo Instituto Alana. O episódio mostra que ambientes de sociabilidade digital também estavam sujeitos a debates sobre consumo e segurança de crianças e adolescentes.
-
-A documentação consultada ainda não recompõe uma cronologia contínua da comunidade brasileira, dos picos de usuários ou das diferenças regionais de acesso. Os relatos pessoais e os números divulgados pela empresa não devem ser tratados como uma pesquisa representativa da população.
+O programa de navegador passou do Shockwave ao Flash; o fim do suporte ao Flash levou à adoção de um cliente em Unity. Alterações de interface e de jogos marcaram essas transições: a mão gigante do inventário e o console antigo pertencem à lembrança do cliente clássico, não a toda versão do Habbo. Os chamados *retros* são hotéis não oficiais, mantidos fora da rede da Sulake; registram tentativas de recriar aspectos dessa experiência, mas não são o serviço original.
 
 ## Fontes
 

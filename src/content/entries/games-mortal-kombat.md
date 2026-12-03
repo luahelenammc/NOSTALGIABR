@@ -1,11 +1,11 @@
 ---
 id: games-mortal-kombat
 slug: games-mortal-kombat
-title: Mortal Kombat
+title: "Mortal Kombat"
 aliases:
   - Mortal Kombat (franquia)
   - MK
-summary: "Franquia de jogos de luta iniciada em 1992, conhecida por combates um contra um, personagens recorrentes, narrativas de torneios e violência estilizada."
+summary: "Franquia de luta iniciada nos fliperamas em 1992, conhecida por lutadores digitalizados, torneios entre reinos e jogos que foram da arena ao modo aventura."
 type: franchise
 period_start: 1992
 categories:
@@ -19,7 +19,7 @@ tags:
   - jogos de luta
   - NetherRealm Studios
   - arcade
-brazil_scope: O inventário do projeto registra títulos da série em diferentes gerações de console; isso descreve o acervo editorial, sem afirmar quando foram lançados no Brasil ou qual foi sua audiência.
+brazil_scope: "Anúncios brasileiros de arcades e consoles domésticos documentam parte da circulação; o Blog Nostalgia reúne memórias do SNES e do PlayStation."
 status: published
 updated: "2026-12-03"
 authors:
@@ -37,26 +37,24 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - "O acervo de anúncios consultado registra peças e plataformas, mas não constitui uma amostra de vendas ou de popularidade dos jogos no Brasil."
 ---
 
-*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias, iniciada nos arcades em 1992. Os primeiros títulos combinaram combate um contra um, personagens digitalizados a partir de atores, artes marciais e fantasia. Os golpes finalizadores, conhecidos como Fatalities, tornaram-se uma marca da série e também alimentaram debates sobre violência nos videogames.
+*Mortal Kombat* é uma franquia de jogos de luta iniciada nos fliperamas em 1992. Criada por Ed Boon e John Tobias, combina lutas um contra um, artes marciais e fantasia entre reinos. A versão inicial usava imagens de atores digitalizadas para formar os lutadores. Arena, pose e som faziam parte da identificação de personagens como Liu Kang, Scorpion e Sub-Zero. Os Fatalities, golpes executados ao fim da luta, viraram uma assinatura e alimentaram disputas públicas sobre a representação da violência nos jogos.
 
-## Da trilogia clássica à luta em 3D
+## Das imagens digitalizadas aos polígonos
 
-O primeiro *Mortal Kombat* estabeleceu personagens, arenas e a lógica dos Fatalities. *Mortal Kombat II* ampliou o elenco e refinou a apresentação; *Ultimate Mortal Kombat 3* expandiu a seleção de lutadores e a velocidade dos combates. As versões domésticas variavam conforme o hardware. Os anúncios brasileiros preservados em acervo mostram, já em 1994, divulgação de edições para Mega Drive e Master System associadas à TecToy, além de versões de outras plataformas. As peças documentam promoção e distribuição anunciada, não vendas ou alcance nacional.
+O primeiro jogo apresenta o torneio e suas arenas. *Mortal Kombat II* amplia o elenco, leva o torneio a Outworld e dá mais espaço a figuras como Kitana e Mileena. Já *Mortal Kombat 3* acelera os combates com corrida e sequências de golpes, e sua edição *Ultimate* traz de volta lutadores ausentes. As conversões domésticas não eram idênticas: controles, aparência, som e conteúdo podiam mudar conforme o console.
 
-*Mortal Kombat 4* (1997) substituiu os sprites digitalizados por modelos poligonais e introduziu uma arena com possibilidade limitada de deslocamento lateral. O jogo conservou o combate em plano lateral, de modo que sua transição para o 3D foi parcial. O post do Blog Nostalgia sobre MK4 combina essa mudança técnica com a memória da autora de assistir ao jogo na casa de um amigo, como contraste com a aparência bidimensional de *Ultimate Mortal Kombat 3*.
+Anúncios preservados mostram edições para Mega Drive e Master System associadas à TecToy já em 1994. No relato do Blog Nostalgia, os cartuchos do SNES e a disputa em fliperamas representam formas diferentes de conhecer a mesma série: em um lugar, era possível experimentar e repetir; no outro, cada nova ficha podia entregar a vez ao próximo jogador. Com *Mortal Kombat 4* (1997), os atores digitalizados deram lugar a modelos poligonais. A arena ganha profundidade visual, mas o duelo frontal continua organizando o jogo.
 
-## Desvios de formato
+## Explorar o que antes era apenas cenário
 
-A série também experimentou estruturas diferentes do torneio tradicional. *Mortal Kombat: Deception* (2004) introduziu o modo Konquest, uma aventura de exploração com narrativa e progressão próprias. *Mortal Kombat: Shaolin Monks* (2005) transformou o universo da franquia num jogo de ação e aventura cooperativo, com combate contra vários inimigos e exploração de cenários tridimensionais. No conjunto de posts do Blog Nostalgia, esses títulos aparecem como respostas distintas à rigidez de movimento que a autora percebe nos jogos de luta convencionais. Essa é uma avaliação crítica pessoal, não uma propriedade objetiva nem consenso documentado entre jogadores.
+Em *Deception* (2004), o modo **Konquest** acompanha Shujinko ao longo de anos e deixa o jogador circular por reinos que antes serviam principalmente de pano de fundo. O mapa usa coordenadas, o tempo avança e certos baús só aparecem em lugares e momentos específicos. Por isso, observar o relógio e voltar a uma área pode ser tão decisivo quanto vencer uma luta. Os duelos ainda alternam estilos de combate. Fora deles, quebra-cabeças competitivos e uma modalidade de tabuleiro mudam o uso do elenco. Konquest já existia em *Deadly Alliance*; a mudança de *Deception* está na forma e na escala da exploração.
 
-## Recepção e memória brasileira
-
-A publicidade em revistas brasileiras demonstra que a franquia foi promovida localmente desde os anos 1990. O post sobre a trilogia clássica registra uma lembrança específica da autora: em janeiro de 2004, aos sete anos, conheceu *Ultimate Mortal Kombat 3* num Mega Drive na casa de um amigo da família, experiência que contrasta com o acesso mais comum ao Super Nintendo em seu entorno. É um testemunho individual, que ajuda a mostrar como um lançamento dos anos 1990 podia chegar à memória de uma criança alguns anos depois, por meio de um console emprestado.
+*Shaolin Monks* troca a estrutura do torneio por uma aventura de ação com Liu Kang e Kung Lao. Os lutadores percorrem ambientes, enfrentam vários oponentes e podem atravessar a história em modo cooperativo. O interesse está menos em escolher uma arena do que em descobrir o que há depois dela. Os textos sobre as duas obras no Blog Nostalgia documentam como esse período de PlayStation 2 alargou, para alguns jogadores, o significado de voltar aos mesmos personagens.
 
 ## Fontes
 

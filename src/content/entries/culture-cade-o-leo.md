@@ -1,15 +1,15 @@
 ---
 id: culture-cade-o-leo
 slug: cade-o-leo-um-banho-de-aventura
-title: "Cadê o Léo? Júlio antes de Cocoricó"
+title: "Um Banho de Aventura (Cadê o Léo?)"
 aliases: ["Um Banho de Aventura", "Cadê o Léo", "Cadê o Léo?"]
-summary: "Especial infantil de Natal produzido pela TV Cultura em 1989, conhecido por apresentar o boneco Júlio antes de sua participação no quadro “Cadê o Léo?” e na série Cocoricó."
+summary: "Especial infantil da TV Cultura de 1989 em que Júlio segue o rastro de um leão de pelúcia perdido, da lavanderia à ilha de Melakunka."
 type: television_program
 period_start: 1989
 categories: ["televisão infantil", "TV Cultura", "bonecos e marionetes", "memória audiovisual"]
 portals: [tv, vestigios]
 tags: ["Um Banho de Aventura", "Cocoricó", "Rá-Tim-Bum", "Júlio", "TV Cultura"]
-brazil_scope: "Especial infantil produzido pela TV Cultura em 1989; o personagem Júlio surgiu nele antes de se tornar protagonista de Cocoricó."
+brazil_scope: "Telefilme infantil da TV Cultura. Sua remontagem no Rá-Tim-Bum antecedeu a volta de Júlio como protagonista de Cocoricó."
 status: published
 updated: "2026-12-03"
 authors: ["Lua Helena"]
@@ -24,23 +24,21 @@ blog_refs:
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps: []
 ---
 
-*Um Banho de Aventura* é um telefilme infantil de Natal produzido pela TV Cultura e exibido em 1989. A produção apresentou o boneco Júlio, criado e manipulado por Fernando Gomes, antes de sua participação no quadro “Cadê o Léo?” em *Rá-Tim-Bum* e de sua trajetória como protagonista de *Cocoricó*. A canção que pergunta “Cadê o Léo?” tornou-se tão associada ao especial que o título do quadro passou a ser usado para identificar a própria obra.
+*Um Banho de Aventura* é um especial infantil de Natal da TV Cultura, exibido em 1989. Júlio descobre que Léo, seu leão de pelúcia, foi para a lavanderia e desapareceu. O que começa como uma procura doméstica se transforma numa viagem: a lavanderia dá passagem à ilha de Melakunka. A pergunta da canção-tema ficou associada à obra, também lembrada como *Cadê o Léo?*.
 
-## A busca pelo leão de pelúcia
+## Uma lavanderia que termina numa ilha
 
-Na história, Júlio procura Léo, seu leão de pelúcia, que desaparece depois de ser enviado à lavanderia. A busca leva o personagem a uma sequência de situações e figuras fantásticas. A reportagem da *Folhinha* de 1996 e o relato de Gomes reunido em pesquisa da Unesp documentam a passagem do especial para o quadro de *Rá-Tim-Bum*. Segundo o estudo, a equipe reeditou a narrativa para incorporá-la ao segmento “Senta que lá vem a História”. Assim, a circulação do material não se limitou à exibição original: partes da história reapareceram dentro de outro formato televisivo.
+O roteiro acompanha a procura sem tornar familiar o lugar a que Júlio chega. A Fraulein surge com gestos rígidos e voz entrecortada; na ilha há figuras chamadas Pato Que Ri e Criatura, além de um pelicano piloto. O sono, a brincadeira e a realidade cotidiana parecem obedecer às mesmas regras. Um objeto perdido em casa basta para pôr Júlio diante de personagens que só fazem sentido dentro daquela aventura.
 
-O Blog Nostalgia descreve o telefilme como exibido em cinco partes e chama atenção para elementos que podem escapar numa lembrança fragmentada: a lavanderia como passagem para a ilha de Melakunka, personagens de nomes incomuns, cenários feitos com materiais cotidianos, bonecos de aparência deliberadamente estranha e uma sonoplastia que, para a autora, se aproxima do suspense. A leitura do post é interpretativa; não representa uma reação uniforme do público infantil da época.
+Cenários de tecido, caixas e objetos de casa emprestam ao lugar o aspecto de uma brincadeira construída à mão. Já a sonoplastia vai em outra direção: ruídos de fundo e pausas prolongam a estranheza entre um encontro e outro. A música volta sempre à pergunta sobre Léo. Na leitura do Blog Nostalgia, o desencontro entre aparência infantil e som inquietante dá à busca um segundo sentido: trata-se de reencontrar algo querido depois de ter experimentado a possibilidade de perdê-lo.
 
-## Júlio antes de *Cocoricó*
+## Do especial ao quadro de televisão
 
-A presença de Júlio liga três momentos distintos da televisão infantil da TV Cultura: o especial de Natal, o quadro de *Rá-Tim-Bum* e, anos depois, a série *Cocoricó*. O estudo da UFRGS sobre processos de criação do programa posterior relaciona o desenvolvimento do boneco à trajetória de *Cocoricó*. A distinção entre título e apelido é útil para localizar o material: *Um Banho de Aventura* é o nome do especial; “Cadê o Léo?” é o refrão e o quadro pelo qual muita gente o recorda.
-
-Na releitura publicada no blog, a procura pelo brinquedo é tratada também como uma história sobre perda e retorno. Essa interpretação ajuda a explicar por que o especial pode permanecer na memória como algo simultaneamente infantil e inquietante, sem transformar uma leitura adulta em intenção comprovada da equipe.
+O boneco Júlio foi criado e manipulado por Fernando Gomes. Segundo o relato de Gomes retomado em pesquisa da Unesp, o material de *Um Banho de Aventura* foi reeditado para reaparecer no *Rá-Tim-Bum*, dentro de **Senta que lá vem História**. O telefilme de 1989, a versão em quadro e a série *Cocoricó* são produções distintas. Júlio é o elo entre elas: no especial, uma criança à procura do brinquedo; em *Cocoricó*, anos depois, o menino que vive novas histórias na fazenda.
 
 ## Fontes
 

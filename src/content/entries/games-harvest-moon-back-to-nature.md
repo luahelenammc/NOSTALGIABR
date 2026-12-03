@@ -5,7 +5,7 @@ title: "Harvest Moon: Back to Nature"
 aliases:
   - Harvest Moon Back to Nature
   - Back to Nature
-summary: "Jogo de simulação de fazenda para PlayStation, lançado originalmente no Japão em 1999, em que o protagonista retorna ao rancho do avô, recupera os campos e cria vínculos com os moradores."
+summary: "Simulação de fazenda para PlayStation em que o protagonista tem três anos para restaurar a propriedade do avô e criar vínculos com uma vila."
 type: work
 period_start: 1999
 categories:
@@ -19,7 +19,7 @@ tags:
   - fazenda
   - PlayStation
   - simulação de vida
-brazil_scope: O inventário registra uma publicação sobre o jogo, mas as fontes consultadas não estabelecem data, distribuição ou localização da edição brasileira.
+brazil_scope: "Relançamento registrado pela PlayStation no Brasil e tradução de fãs para português. A distribuição original brasileira não está datada."
 status: published
 updated: "2026-12-03"
 authors:
@@ -36,25 +36,25 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "4"
+revision: "5"
 gaps:
   - "As fontes consultadas não confirmam distribuição oficial brasileira ou localização para português do Brasil da edição original de PlayStation."
   - "A página de uma tradução de fãs documenta o projeto e sua versão de teste, mas não mede quantas pessoas jogaram essa versão."
 ---
 
-*Harvest Moon: Back to Nature* é um jogo de simulação desenvolvido pela Victor Interactive Software para PlayStation. Lançado no Japão em 1999 e na América do Norte em 2000, coloca o jogador no controle de uma fazenda deixada pelo avô do protagonista. O objetivo é restaurar a propriedade ao longo de três anos e criar vínculos com os moradores da vila.
+*Harvest Moon: Back to Nature* é um jogo de simulação de fazenda desenvolvido pela Victor Interactive Software para PlayStation. Lançado no Japão em 1999 e na América do Norte em 2000, começa com o retorno do protagonista à propriedade do avô. O terreno está tomado por detritos e mato. Ele tem três anos para pôr a fazenda de pé e também precisa conhecer a vila que a cerca.
 
-## Trabalho, calendário e relações
+## O relógio não espera a colheita
 
-A rotina combina plantio, colheita, cuidado de animais, manutenção do terreno e organização dos recursos. O dia avança enquanto o jogador decide o que fazer; a energia é limitada, e as estações mudam as plantações possíveis, as condições da fazenda e os eventos comunitários. Festivais e conversas com os moradores ampliam o jogo para além das tarefas agrícolas. A progressão depende, portanto, tanto do planejamento do trabalho quanto da atenção às relações e ao calendário.
+No começo há terreno a limpar, ferramentas a usar e poucas horas para cuidar de tudo. Uma plantação exige preparo, semente, rega e dias de espera; os animais acrescentam outra rotina, que continua quando muda a estação. As tarefas gastam energia, no mesmo dia em que é preciso passar na loja ou visitar alguém no horário em que essa pessoa está disponível. Planejar significa escolher o que pode ficar para amanhã.
 
-A apresentação calma não significa ausência de dificuldade. O ritmo do relógio e a energia do personagem fazem com que cumprir todas as tarefas num dia seja impossível. O jogador precisa estabelecer prioridades, reservar tempo para as mudanças de estação e aprender a sequência de ações que mantém a fazenda produtiva. Essa combinação de rotina e decisão é central à estrutura do jogo.
+Primavera, verão, outono e inverno mudam os cultivos e a paisagem. O calendário da vila inclui festivais e oportunidades de encontro que nem sempre combinam com a melhor hora da colheita. Conversar e participar da vida local não são desvios da história da fazenda: é assim que o personagem deixa de ser um recém-chegado.
 
-## Atmosfera e memória
+## Quando começa a chover
 
-O post do Blog Nostalgia destaca a trilha sonora suave e a mudança visual das estações, mas concentra sua leitura nos dias de chuva: a paisagem escurece, a chuva altera o som do espaço e o trabalho no campo dá lugar a outro compasso. A autora relata que não avançou muito jogando e que prefere assistir ao jogo; sua leitura da atmosfera parte dessa experiência de espectadora, não de uma conclusão sobre todos os jogadores.
+A chuva escurece a paisagem e faz o som das gotas se destacar. Como dispensa a rega das plantações ao ar livre, muda de fato a ordem da manhã: sobra tempo para visitar a vila ou tratar de outra parte da propriedade. É esse efeito que o Blog Nostalgia destaca. Há uma calma na cena, mas não porque o jogo esteja parado. O tempo continua avançando, e um dia com menos trabalho de rega muda as possibilidades do jogador.
 
-A versão de PlayStation foi relançada posteriormente em plataformas atuais, incluindo uma edição aprimorada disponível na loja brasileira. O relançamento não deve ser confundido com a distribuição original do disco no Brasil. As fontes consultadas não confirmam uma localização oficial em português brasileiro para aquela edição; a comunidade Romhacking.net.br registra um projeto de tradução de fãs, ainda em teste no estado descrito pela página.
+A edição oferecida décadas depois para PS4 e PS5 foi anunciada pelo PlayStation Blog Brasil. A tradução em português feita por fãs é outro registro de circulação, não evidência de que a edição original do PlayStation tenha recebido localização oficial.
 
 ## Fontes
 
