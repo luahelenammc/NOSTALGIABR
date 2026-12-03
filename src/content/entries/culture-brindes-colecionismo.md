@@ -13,7 +13,7 @@ brazil_scope: "Panorama brasileiro sobre figurinhas e brindes colecionáveis lig
 status: published
 updated: "2026-12-03"
 authors: ["Lua Helena"]
-reviewed_by: [editorial-evidence-review-2026-12-03]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - "https://acervodigital.ufpr.br/xmlui/handle/1884/91925"
   - "https://zinios.com.br/cliente/cheetos/"
@@ -22,25 +22,28 @@ blog_refs:
 related_ids: ["culture-clube-cheetos"]
 media_refs: []
 legacy_redirects: []
-revision: "3"
+revision: "4"
 gaps: []
 ---
 
-Brindes colecionáveis são objetos distribuídos em campanhas promocionais associadas a produtos ou serviços. No Brasil, figurinhas, brinquedos e peças avulsas também circularam como itens de coleção: podiam ser reunidos, organizados, trocados e guardados depois de encerrada a campanha.
+Brinde promocional é o objeto ou benefício oferecido como parte de uma campanha associada à compra, ao consumo ou à divulgação de um produto. No Brasil, figurinhas, brinquedos e outros itens distribuídos em embalagens também foram incorporados a práticas de coleção: eram guardados, organizados, trocados e, em alguns casos, procurados muito depois do fim da promoção.
 
-## Promoção e colecionismo
+## A campanha que vira coleção
 
-Uma pesquisa da Universidade Federal do Paraná acompanha a história das figurinhas promocionais no país desde as Balas Zequinha, lançadas em 1929, até campanhas ligadas a alimentos. O estudo examina a função mercadológica dessas peças e os sentidos culturais atribuídos ao ato de colecionar.
+A pesquisa da Universidade Federal do Paraná sobre figurinhas promocionais acompanha essa prática desde as Balas Zequinha, lançadas em 1929, até campanhas ligadas a alimentos. O estudo examina tanto a função de estímulo às vendas quanto os sentidos culturais que os consumidores atribuem às peças. Uma coleção depende de um conjunto reconhecível: álbum, série, numeração ou personagens criam uma meta, tornam visíveis as lacunas e favorecem a troca entre pessoas. O mesmo mecanismo que dá forma ao passatempo pode incentivar compras repetidas; os dois efeitos coexistem.
 
-Álbuns, listas e numerações dão forma a uma coleção ao estabelecer um conjunto e tornar visíveis os itens que faltam. A troca entre consumidores pode ajudar a completá-lo; ao mesmo tempo, a campanha estimula novas compras. O objeto promocional, porém, nem sempre se esgota nessa função: guardado depois, pode permanecer como lembrança material de uma marca, de uma época ou de uma experiência de infância.
+Nem todo brinde, porém, se torna coleção, e a existência de uma campanha não revela quantas pessoas participaram dela. A permanência do objeto também muda de sentido com o tempo. Uma peça produzida para promover uma marca pode ser guardada como lembrança de uma época, de uma relação ou de uma rotina de infância, mesmo quando já não cumpre a função comercial para a qual foi criada.
 
-## Do brinde físico ao ambiente digital
+## Da embalagem ao ambiente virtual
 
-As campanhas também passaram a ocupar meios digitais. O portfólio do estúdio Zinios, por exemplo, registra jogos e um ambiente virtual infantil criados para Cheetos. Nesse formato, a experiência dependia de um serviço e de arquivos digitais disponíveis; sua preservação envolve desafios diferentes dos de um álbum ou brinquedo que continua guardado em uma casa.
+As campanhas promocionais não se limitaram a objetos físicos. O Clube Cheetos, projeto digital infantil documentado pelo estúdio Zinios e por depoimentos de profissionais envolvidos, conectava a marca a um ambiente com personagem, salas, jogos e interação. Rodrigo Venkli recordou ao Blog Nostalgia que a equipe pensava em usar as embalagens como ponto de entrada para o mundo virtual. Nesse caso, a experiência promocional se estendia do produto consumido ao espaço digital.
 
-Os exemplos documentados não representam todas as campanhas brasileiras nem permitem medir quantas pessoas colecionaram cada brinde. A pesquisa sobre figurinhas e o registro de um projeto digital mostram, contudo, como a promoção podia se estender do ponto de venda às práticas de coleção e aos espaços virtuais.
+A comparação ajuda a aproximar dois modos de circulação, mas não os torna idênticos: uma figurinha podia permanecer na mão de quem a colecionava; um ambiente em Flash dependia de arquivos, equipamentos e serviço disponíveis. O caso do Clube Cheetos mostra também como uma ação digital podia deixar menos vestígios acessíveis do que um objeto físico.
+
+Este verbete reúne exemplos documentados, não um catálogo completo de promoções brasileiras. Para o ambiente virtual da marca, consulte [Clube Cheetos](culture-clube-cheetos).
 
 ## Fontes
 
-- [O fenômeno das figurinhas: a estratégia de vendas em marketing e seu papel cultural e mercadológico — Universidade Federal do Paraná (2009)](https://acervodigital.ufpr.br/xmlui/handle/1884/91925), pesquisa sobre a história e os sentidos culturais das figurinhas promocionais no Brasil.
-- [Cheetos — Zinios, Projetos Especiais](https://zinios.com.br/cliente/cheetos/), portfólio do estúdio sobre jogos e ambiente virtual criados para a marca.
+- [O fenômeno das figurinhas: a estratégia de vendas em marketing e seu papel cultural e mercadológico — Universidade Federal do Paraná (2009)](https://acervodigital.ufpr.br/xmlui/handle/1884/91925), pesquisa sobre a história e os sentidos das figurinhas promocionais.
+- [Cheetos — Zinios, Projetos Especiais](https://zinios.com.br/cliente/cheetos/), registro de produção do ambiente digital.
+- [Clube Cheetos (2003) — Blog Nostalgia](https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html), investigação com depoimentos de participantes e material de arquivo.

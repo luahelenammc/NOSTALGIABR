@@ -21,10 +21,10 @@ tags:
   - acesso à internet
 brazil_scope: O verbete trata da função documentada das lan houses no Brasil como pontos de acesso e sociabilidade, sem presumir que todo estabelecimento tivesse o mesmo perfil ou fosse usado principalmente para jogar.
 status: published
-updated: 2026-12-03
+updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: [independent-evidence-audit]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - https://cetic.br/pt/noticia/nic-br-apresenta-resultados-da-tic-domicilios-2007/
   - https://cetic.br/media/docs/publicacoes/2/tic-2007.pdf
@@ -37,32 +37,31 @@ related_ids:
   - games-brazil-history
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "4"
 gaps:
   - A pesquisa TIC citada mede acesso à internet por local, não a proporção de usuários que jogava em lan houses.
   - As fontes consultadas não dão um censo completo da quantidade, duração e distribuição regional dos estabelecimentos ao longo dos anos 2000.
 ---
 
+Lan house é um estabelecimento que oferece acesso pago a computadores e, em geral, à internet. No Brasil dos anos 2000, esses locais serviam para navegar, usar programas, imprimir documentos e jogar. Alguns mantinham computadores conectados em rede local e organizavam partidas coletivas; outros tinham usos e perfis diferentes. O termo, portanto, não designa um tipo único de negócio nem implica que todo cliente fosse jogador.
 
-Lan house é um estabelecimento que oferece acesso pago a computadores, geralmente conectados à internet e, em alguns casos, entre si. No Brasil dos anos 2000, esses locais eram usados para navegar, utilizar programas, imprimir documentos e jogar. Algumas lan houses também se tornaram espaços de convivência e jogos em rede.
+## Acesso compartilhado
 
-## Acesso à internet e convivência
+A pesquisa TIC Domicílios 2007, do CETIC.br, registrou aumento no uso de centros públicos pagos — categoria que inclui lan houses e cibercafés — de 30% em 2006 para 49% em 2007 entre usuários de internet pesquisados em domicílios urbanos. No mesmo levantamento, o acesso domiciliar foi de 40%. Os percentuais medem locais usados para acessar a internet, não o número de pessoas que jogavam ou a quantidade de estabelecimentos.
 
-A pesquisa TIC Domicílios 2007, do CETIC.br, registrou que o uso de centros públicos pagos — categoria que inclui lan houses e cibercafés — passou de 30% em 2006 para 49% em 2007. O acesso domiciliar foi de 40%. O levantamento considerou usuários de internet pesquisados em domicílios urbanos nas cinco regiões e pessoas a partir de 10 anos; os percentuais medem locais de acesso, não a prática de jogos.
+O acesso compartilhado podia reduzir a barreira de custo de um computador e de uma conexão doméstica. Estudos sobre lan houses populares descrevem atividades que incluem jogos e redes sociais, além de formas de convivência. Isso não torna esses espaços substitutos de uma locadora de videogames: na locadora, o foco podia ser alugar jogos ou jogar num console; na lan house, os computadores conectados ofereciam outro conjunto de atividades.
 
-Um estudo de Claudia Barros examina usos de computadores, jogos e redes sociais em lan houses populares e descreve esses espaços também como ambientes de convivência.
+## Jogos em rede e sociabilidade
 
-## Jogos em rede
+A pesquisa de Yago Nascimento e Suely Fragoso examina a relação entre *Counter-Strike* e as lan houses brasileiras na primeira década do século XXI. O trabalho descreve a proximidade entre o jogo e esses espaços, sem apresentar um censo nacional nem afirmar que *Counter-Strike* predominava em todas as cidades. Partidas em rede podiam transformar o estabelecimento em ponto de encontro, mas as práticas variavam segundo equipamento, localização, clientela e período.
 
-Yago Nascimento e Suely Fragoso estudam a relação entre *Counter-Strike* e as lan houses brasileiras, com foco na primeira década do século XXI. Os autores descrevem uma relação próxima entre o jogo e esses estabelecimentos e relacionam sua expansão à popularização das tecnologias digitais. O estudo não apresenta uma estatística nacional de jogadores nem estabelece que o jogo predominasse em todas as cidades.
-
-Para o panorama da circulação de consoles e computadores, consulte também [História dos videogames no Brasil](games-brazil-history).
-
+O post do Blog Nostalgia sobre *GTA: San Andreas* menciona jogadores que conheceram o jogo em lan houses, ao lado de quem o jogou no PlayStation 2 ou só o encontrou em versões móveis. Esse registro individual é útil como memória de acesso, não como medida da popularidade do jogo ou do perfil de todos os estabelecimentos.
 
 ## Fontes
 
-- [CETIC.br: TIC Domicílios 2007](https://cetic.br/pt/noticia/nic-br-apresenta-resultados-da-tic-domicilios-2007/)
+- [CETIC.br: TIC Domicílios 2007](https://cetic.br/pt/noticia/nic-br-apresenta-resultados-da-tic-domicilios-2007/), dados sobre locais de acesso à internet.
 - [TIC Domicílios 2007: relatório e metodologia](https://cetic.br/media/docs/publicacoes/2/tic-2007.pdf)
-- [Nascimento e Fragoso: Counter-Strike e a popularização das tecnologias digitais](https://periodicos.ifg.edu.br/cehd/article/view/1476)
-- [Claudia Barros: “Games e redes sociais em lan houses populares”](https://internext.espm.br/internext/article/view/73)
+- [Nascimento e Fragoso: Counter-Strike e a popularização das tecnologias digitais](https://periodicos.ifg.edu.br/cehd/article/view/1476), estudo sobre jogos e lan houses.
+- [Claudia Barros: “Games e redes sociais em lan houses populares”](https://internext.espm.br/internext/article/view/73), estudo sobre usos e convivência.
 - [Ministério Público do Paraná: definição de lan house](https://site.mppr.mp.br/crianca/Pagina/Lan-House)
+- [GTA: San Andreas — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/01/gta-sa.html), memória de circulação do jogo em diferentes plataformas.

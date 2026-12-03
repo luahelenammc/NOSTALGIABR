@@ -13,7 +13,7 @@ brazil_scope: "Produção local do Disney Channel lançada no Brasil em 2001, co
 status: published
 updated: "2026-12-03"
 authors: ["Lua Helena"]
-reviewed_by: [editorial-evidence-review-2026-12-03]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - "https://www1.folha.uol.com.br/folha/ilustrada/ult90u12403.shtml"
   - "https://www1.folha.uol.com.br/folha/ilustrada/ult90u16678.shtml"
@@ -22,26 +22,26 @@ blog_refs: []
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []
-revision: "3"
+revision: "4"
 gaps: []
 ---
 
-*Zapping Zone* foi um programa juvenil do Disney Channel cuja primeira fase brasileira estreou em 2001. A atração combinava apresentadores em estúdio, brincadeiras e participação do público com a programação do canal.
+*Zapping Zone* foi um programa juvenil produzido para o Disney Channel brasileiro a partir de 2001. A atração combinava apresentadores em estúdio, jogos, conversas e participação do público com a programação do canal. Sua primeira fase foi descrita contemporaneamente como ao vivo e apresentada por jovens brasileiros.
 
-## Estreia e formato
+## Lançamento e formato
 
-Na cobertura da chegada do Disney Channel ao Brasil, em abril de 2001, a *Folha Online* descreveu *Zapping Zone* como um programa interativo, ao vivo e apresentado por jovens brasileiros. A reportagem de lançamento indicava exibição de segunda a sexta-feira, das 18h às 20h. Em agosto, o jornal registrou a atração entre as produções feitas no país e noticiou a exibição de seu centésimo programa.
+A cobertura da chegada do Disney Channel ao Brasil, em abril de 2001, indicava que *Zapping Zone* iria ao ar de segunda a sexta-feira, das 18h às 20h. Em agosto daquele ano, a *Folha Online* noticiou o centésimo programa e o apresentou como uma das produções locais do canal. O estúdio funcionava como ponto de encontro entre as atrações da grade: apresentadores conversavam com o público, conduziam brincadeiras e anunciavam programas e concursos.
 
-A combinação de conversas, jogos e chamadas para outras atrações fazia do estúdio uma moldura para a programação do canal. A participação do público também aparecia em concursos e interações promovidos pela Disney. A grade publicada pela imprensa confirma que o programa ocupava horários próprios na programação do Disney Channel em 2001.
+Essa estrutura distinguia a atração de um bloco formado apenas por desenhos ou séries importadas. Ela oferecia uma presença brasileira cotidiana dentro de um canal internacional e usava a participação do público como parte do formato. Os registros consultados confirmam a programação e a produção local, mas não permitem reconstituir todos os jogos, quadros ou chamadas exibidos em cada temporada.
 
 ## Mudanças na produção
 
-O formato e o modo de produção mudaram ao longo do tempo. Rafael Baronesi, apresentador entre 2004 e 2009, recordou em entrevista à *Tangerina* que, durante sua participação, o programa era gravado na Argentina em sequência e mantinha espaço para improviso. Esse relato se refere à fase em que trabalhou na atração e não deve ser generalizado para todas as etapas do programa.
+A forma de produção mudou com o tempo. Rafael Baronesi, apresentador entre 2004 e 2009, contou à *Tangerina* que, durante sua participação, o programa era gravado na Argentina em sequência e ainda deixava espaço para improviso. O depoimento se refere à fase em que ele trabalhou; não deve ser projetado retrospectivamente sobre o lançamento ao vivo de 2001 nem sobre toda a história do programa.
 
-A documentação consultada permite distinguir o lançamento brasileiro ao vivo, registrado em 2001, de uma fase posterior gravada fora do país. Assim, *Zapping Zone* combina uma presença local importante na estreia do canal com mudanças de formato e produção ao longo de sua trajetória.
+O percurso de *Zapping Zone* mostra como uma atração juvenil podia combinar produção local, interação e circulação regional dentro da programação de TV paga. A documentação disponível oferece marcos de 2001 e um relato posterior, mas ainda não forma uma cronologia completa de apresentadores, temporadas e mudanças de formato.
 
 ## Fontes
 
-- [Disney Channel começa a operar e tem Cuca Lazzarotto entre estrelas — Folha Online (5 de abril de 2001)](https://www1.folha.uol.com.br/folha/ilustrada/ult90u12403.shtml), cobertura do lançamento brasileiro e descrição inicial do programa.
-- [“Zapping Zone” leva telespectadores à Disney — Folha Online (15 de agosto de 2001)](https://www1.folha.uol.com.br/folha/ilustrada/ult90u16678.shtml), registro contemporâneo do centésimo programa e das produções locais do canal.
-- [Rafael Baronesi relembra regras da Disney — Tangerina (2022)](https://tangerina.uol.com.br/por-onde-anda/rafael-baronesi-zapping-zone-entrevista/), entrevista retrospectiva sobre uma fase posterior da produção.
+- [Disney Channel começa a operar e tem Cuca Lazzarotto entre estrelas — Folha Online (5 de abril de 2001)](https://www1.folha.uol.com.br/folha/ilustrada/ult90u12403.shtml), cobertura do lançamento brasileiro.
+- [“Zapping Zone” leva telespectadores à Disney — Folha Online (15 de agosto de 2001)](https://www1.folha.uol.com.br/folha/ilustrada/ult90u16678.shtml), notícia sobre o centésimo programa e as produções locais.
+- [Rafael Baronesi relembra regras da Disney — Tangerina (2022)](https://tangerina.uol.com.br/por-onde-anda/rafael-baronesi-zapping-zone-entrevista/), lembranças de uma fase posterior.
