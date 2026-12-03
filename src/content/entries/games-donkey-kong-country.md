@@ -5,7 +5,7 @@ title: Donkey Kong Country
 aliases:
   - Donkey Kong Country (SNES)
   - DKC
-summary: Jogo de plataforma desenvolvido pela Rare e lançado para Super Nintendo em 1994, no qual Donkey Kong e Diddy Kong atravessam a ilha para recuperar uma reserva de bananas roubada.
+summary: "Jogo de plataforma desenvolvido pela Rare e lançado para Super Nintendo em 1994, no qual Donkey Kong e Diddy Kong atravessam a ilha para recuperar as bananas roubadas pelos Kremlings."
 type: work
 period_start: 1994
 period_end: 1994
@@ -35,22 +35,24 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps:
   - As fontes consultadas estabelecem a edição e a cronologia internacional, mas não identificam o percurso de distribuição ou recepção da edição brasileira.
 ---
 
-Donkey Kong Country é um jogo de plataforma para Super Nintendo, lançado em 1994. Donkey Kong e Diddy Kong atravessam fases da ilha para recuperar a reserva de bananas roubada por King K. Rool e pelos Kremlings. A página de produto da [Nintendo](https://www.nintendo.com/en-gb/Games/Super-Nintendo/Donkey-Kong-Country-276896.html) registra a data europeia de lançamento como 24 de novembro de 1994. A história institucional da empresa descreve os gráficos ACM usados pela Rare para converter imagens pré-renderizadas em cenários e personagens detalhados para o hardware de 16 bits.
 
-## Uma releitura do personagem
+*Donkey Kong Country* é um jogo de plataforma desenvolvido pela Rare para o Super Nintendo. Lançado em 1994, acompanha Donkey Kong e Diddy Kong em uma jornada pela ilha para recuperar a reserva de bananas roubada por King K. Rool e pelos Kremlings. A Nintendo registra 24 de novembro de 1994 como a data de lançamento europeia.
 
-A Nintendo descreve o jogo como uma retomada do personagem Donkey Kong e como a primeira aparição de Diddy Kong, Cranky Kong e dos Kremlings. O desenvolvimento foi feito pela britânica Rare. O manual oficial apresenta King K. Rool e os Kremlings como antagonistas da aventura.
+## Desenvolvimento e jogabilidade
 
-Esse trabalho visual é parte do jogo, mas não substitui seu ritmo de plataforma: correr, saltar, alternar entre os dois Kongs, procurar segredos e aprender a cadência de cada fase. O contraste entre um visual muito polido e controles deliberadamente legíveis foi uma das escolhas que definiu a experiência.
+A Nintendo descreve o jogo como uma retomada de Donkey Kong e a primeira aparição de Diddy Kong, Cranky Kong e dos Kremlings. Desenvolvido pela britânica Rare, o título utilizou gráficos pré-renderizados convertidos pela técnica ACM para serem exibidos no hardware de 16 bits.
 
-## O alcance do registro brasileiro
+Durante as fases, o jogador corre, salta, enfrenta inimigos, procura áreas secretas e alterna entre Donkey Kong e Diddy Kong. O manual oficial apresenta King K. Rool e os Kremlings como antagonistas da aventura.
 
-No inventário editorial deste projeto há uma entrada intitulada “Donkey Kong Country (SNES)”. Ela registra o jogo como assunto de memória e catalogação. As fontes aqui consultadas não determinam quando essa edição foi distribuída no Brasil, seu preço local ou o número de pessoas que tiveram acesso a ela. Uma lembrança individual sobre cartucho, locadora ou console pode complementar esse quadro, desde que identificada como relato.
+## Distribuição no Brasil
+
+As fontes consultadas registram a edição e a cronologia internacional do jogo, mas não identificam a data ou o percurso de distribuição da versão brasileira.
+
 
 ## Fontes
 

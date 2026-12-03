@@ -3,7 +3,7 @@ id: culture-cade-o-leo
 slug: cade-o-leo-um-banho-de-aventura
 title: "Cadê o Léo? Júlio antes de Cocoricó"
 aliases: ["Um Banho de Aventura", "Cadê o Léo", "Cadê o Léo?"]
-summary: "O especial de 1989 que apresentou Júlio e depois reapareceu em capítulos no Rá-Tim-Bum: uma pequena história com vida maior que a estreia."
+summary: "Especial infantil de Natal produzido pela TV Cultura em 1989, conhecido por apresentar o boneco Júlio antes de sua participação no quadro “Cadê o Léo?” e na série Cocoricó."
 type: television_program
 period_start: 1989
 categories: ["televisão infantil", "TV Cultura", "bonecos e marionetes", "memória audiovisual"]
@@ -24,17 +24,25 @@ blog_refs:
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps: []
 ---
 
-O nome que ficou na memória do quadro — “Cadê o Léo?” — aponta para uma história anterior: o especial de Natal *Um Banho de Aventura*, exibido pela TV Cultura em 1989. Em entrevista à *Folhinha* em 1996, Fernando Gomes, manipulador do boneco Júlio, tratou os dois momentos como partes da mesma trajetória: Júlio nasceu no especial, como um menino à procura de seu leão de pelúcia, e depois voltou no quadro “Cadê o Léo”, dentro do *Rá-Tim-Bum*.
 
-Uma entrevista acadêmica com Gomes, publicada em um trabalho de conclusão da Unesp, acrescenta o detalhe da passagem entre formatos: a equipe reeditou a história e a colocou no quadro “Senta que lá vem a História”. A TV Cultura também identifica o especial de 1989 como a primeira aparição de Júlio. Em outras palavras, não é necessário imaginar dois programas independentes; o registro aponta para uma obra que ganhou outra forma de exibição e outra maneira de ser lembrada.
+*Um Banho de Aventura* é um especial infantil de Natal exibido pela TV Cultura em 1989. A produção apresentou o boneco Júlio, que voltou a aparecer no quadro “Cadê o Léo?”, exibido no programa *Rá-Tim-Bum*, antes de se tornar protagonista de *Cocoricó*.
 
-Essa mudança importa porque o personagem sobreviveu ao próprio especial. Anos depois, Júlio seria o protagonista de *Cocoricó*. Um artigo de pesquisa publicado pela UFRGS descreve como a criação prévia do boneco, feita para *Um Banho de Aventura*, reorientou a concepção do programa posterior. O percurso de Júlio não começou com a fazenda, portanto: começou numa aventura natalina, com um brinquedo perdido e uma presença de pano que ainda não era uma franquia.
+## Do especial ao quadro
 
-“Cadê o Léo?” funciona como título de lembrança e como nome do quadro; *Um Banho de Aventura* é o título do especial nas fontes consultadas. Guardar essa diferença não diminui a força do apelido. Mostra como a televisão seriada podia deslocar uma história entre especiais, quadros e reprises — e como um boneco criado para um trabalho pontual podia acabar encontrando uma casa muito maior.
+Em entrevista à *Folhinha* em 1996, Fernando Gomes, manipulador de Júlio, descreveu a trajetória do personagem entre o especial e o quadro. Na história original, Júlio era um menino à procura de seu leão de pelúcia; no *Rá-Tim-Bum*, voltou a aparecer em “Cadê o Léo?”. A TV Cultura também identifica o especial como a primeira aparição de Júlio.
+
+Uma entrevista acadêmica com Gomes, publicada em trabalho de conclusão da Unesp, relata que a equipe reeditou a história para incluí-la no quadro “Senta que lá vem a História”. O episódio mostra como uma mesma produção pôde circular em formatos e blocos diferentes da programação infantil.
+
+## Júlio na televisão infantil
+
+Anos depois, Júlio tornou-se protagonista de *Cocoricó*. Um estudo publicado pela UFRGS relaciona a criação do boneco para *Um Banho de Aventura* ao desenvolvimento do programa posterior.
+
+“Cadê o Léo?” é o nome do quadro pelo qual a história ficou conhecida; *Um Banho de Aventura* é o título do especial de 1989. A trajetória do personagem atravessa, assim, um especial, um programa de quadros e uma série própria.
+
 
 ## Fontes
 

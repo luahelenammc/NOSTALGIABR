@@ -5,7 +5,7 @@ title: Mortal Kombat
 aliases:
   - Mortal Kombat (franquia)
   - MK
-summary: Franquia de jogos de luta iniciada em 1992 e desenvolvida hoje pela NetherRealm Studios, com narrativas de torneios, personagens recorrentes e violência estilizada que se tornou parte de sua identidade pública.
+summary: "Franquia de jogos de luta iniciada em 1992, conhecida por combates um contra um, personagens recorrentes, narrativas de torneios e violência estilizada."
 type: franchise
 period_start: 1992
 categories:
@@ -36,23 +36,25 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "1"
+revision: "2"
 gaps:
   - Não foram localizadas fontes brasileiras suficientes para afirmar datas de distribuição local ou padrões de popularidade por plataforma.
   - O acervo do projeto não é uma amostra de audiência ou vendas.
 ---
 
-Mortal Kombat começou em 1992 e se expandiu de uma série de jogos de luta para um universo de personagens, narrativas e adaptações. A própria equipe da NetherRealm Studios e da Warner Bros. Games marcou oficialmente três décadas da franquia em 2022. O site comemorativo dá um bom marco cronológico; o relato de bastidores de Ed Boon, um dos criadores, ajuda a situar o trabalho da equipe original sem converter uma lembrança pessoal em história completa da série.
 
-## Mais do que uma sequência de torneios
+*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias. O primeiro título foi lançado em 1992 e ficou conhecido pelo combate um contra um, por personagens recorrentes e por finalizações de violência estilizada. A série é atualmente desenvolvida pela NetherRealm Studios e publicada pela Warner Bros. Games.
 
-As várias versões e ramificações da série não formam uma única sequência simples. A identidade reconhecível combina confrontos um contra um, personagens que retornam, rivalidades entre mundos ficcionais e finalizações de combate. Cada jogo reorganiza esses elementos de forma própria; o nome da franquia não deve fazer parecer que todos os títulos têm o mesmo gênero ou estrutura.
+## Jogos e universo ficcional
 
-## Mortal Kombat no arquivo brasileiro
+Os títulos principais combinam combates, personagens que retornam e conflitos entre mundos ficcionais. A franquia também inclui jogos com formatos e propostas diferentes dos títulos tradicionais de luta, além de adaptações para outras mídias.
 
-O inventário do Blog Nostalgia relaciona textos sobre a trilogia clássica, Mortal Kombat 4, Shaolin Monks e Deception. São entradas sobre jogos de períodos e plataformas diferentes. Isso permite documentar que esses títulos foram selecionados para o arquivo, mas não prova em que ano foram distribuídos no Brasil, quantas pessoas os jogaram ou se uma versão foi mais acessível que outra.
+O site oficial de 30 anos da franquia celebrou seu aniversário em 2022. Em entrevista publicada pelo PlayStation Blog Brasil, Ed Boon comentou aspectos da criação do primeiro jogo.
 
-A documentação pública consultada para este verbete trata sobretudo da cronologia e da produção internacional. Um mapa brasileiro mais preciso precisaria de catálogos de distribuidoras, embalagens e anúncios nacionais, além de memórias orais identificadas. Essa lacuna fica aberta em vez de preenchida por uma narrativa genérica de “todo mundo jogava”.
+## Títulos no acervo brasileiro
+
+O Blog Nostalgia reúne textos sobre a trilogia clássica, *Mortal Kombat 4*, *Shaolin Monks* e *Deception*. As fontes consultadas para este verbete não estabelecem datas de distribuição brasileira ou níveis de popularidade local.
+
 
 ## Fontes
 
