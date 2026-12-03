@@ -1,0 +1,28 @@
+name: Propor um verbete
+description: Sugira um tema e indique pistas documentais sobre sua circulação no Brasil.
+title: '[Verbete] '
+body:
+  - type: input
+    id: subject
+    attributes:
+      label: Tema
+      description: Informe o nome conhecido do objeto, obra ou prática.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Recorte brasileiro
+      description: Explique onde, quando ou como o tema circulou no Brasil e o que ainda falta esclarecer.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Fontes e pistas
+      description: Liste URLs públicas ou referências identificáveis. Indique expressamente se uma pista vem de memória pessoal.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Esta issue é pública. Envie referências em vez de anexar reproduções. Mantenha dados pessoais, conversas e acervos privados fora da issue.

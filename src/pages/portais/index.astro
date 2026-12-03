@@ -1,0 +1,13 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import PortalCard from "../../components/PortalCard.astro";
+import { portals } from "../../data/portals";
+---
+<SiteLayout title="Portais">
+  <header class="page-intro">
+    <p class="eyebrow">Portais temáticos</p>
+    <h1>Escolha uma porta.</h1>
+    <p>Da internet discada aos brindes de infância, seis caminhos para explorar a memória brasileira.</p>
+  </header>
+  <div class="portal-grid">{portals.map((portal) => <PortalCard portal={portal} />)}</div>
+</SiteLayout>

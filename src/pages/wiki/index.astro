@@ -1,0 +1,29 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import EntryCard from "../../components/EntryCard.astro";
+import { withBase } from "../../lib/paths";
+
+const entries = (await getCollection("entries", ({ data }) => data.status === "published"))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, "pt-BR"));
+---
+<SiteLayout title="Enciclopédia">
+  <header class="page-intro">
+    <p class="eyebrow">Enciclopédia</p>
+    <h1>Um mapa do que a gente viveu.</h1>
+    <p>Verbetes sobre cultura digital, jogos, televisão, objetos e práticas cotidianas no Brasil.</p>
+    <div class="page-actions">
+      <a class="button button-primary" href={withBase("busca/")}><span class="search-icon" aria-hidden="true"></span> Buscar na enciclopédia</a>
+      <a class="button button-outline" href={withBase("portais/")}>Explorar portais <span class="link-icon" aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  {entries.length > 0 ? (
+    <div class="entry-grid">{entries.map((entry) => <EntryCard entry={entry} />)}</div>
+  ) : (
+    <section class="empty-state">
+      <h2>Os primeiros verbetes estão em revisão.</h2>
+      <p>Enquanto isso, o índice do Blog Nostalgia reúne os caminhos de volta aos textos originais.</p>
+      <a href={withBase("fontes/")}>Consultar o acervo do blog <span class="link-icon" aria-hidden="true">→</span></a>
+    </section>
+  )}
+</SiteLayout>

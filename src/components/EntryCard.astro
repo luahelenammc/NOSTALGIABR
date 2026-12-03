@@ -1,0 +1,17 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { entryPath } from "../lib/paths";
+
+interface Props {
+  entry: CollectionEntry<"entries">;
+  level?: 2 | 3;
+}
+const { entry, level = 2 } = Astro.props;
+const { data } = entry;
+const Heading = level === 2 ? "h2" : "h3";
+---
+<article class="entry-card">
+  <p class="eyebrow">{data.categories[0]}</p>
+  <Heading><a href={entryPath(data.slug)}>{data.title} <span class="link-icon" aria-hidden="true">↗</span></a></Heading>
+  <p>{data.summary}</p>
+</article>

@@ -1,0 +1,15 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import { withBase } from "../lib/paths";
+---
+<SiteLayout title="Página não encontrada" robots="noindex">
+  <section class="page-intro">
+    <p class="eyebrow">Página não encontrada</p>
+    <h1>Esse endereço se perdeu.</h1>
+    <p>O verbete pode ter mudado de lugar ou ainda estar em revisão.</p>
+    <div class="page-actions">
+      <a class="button button-primary" href={withBase("wiki/")}>Consultar a enciclopédia <span class="link-icon" aria-hidden="true">→</span></a>
+      <a class="button button-outline" href={withBase()}>Voltar ao início</a>
+    </div>
+  </section>
+</SiteLayout>

@@ -1,0 +1,992 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-03",
+  "hash_basis": "sha256 do texto do elemento Atom content type=html, com entidades XML decodificadas, do feed público",
+  "sources": {
+    "public_atom": {
+      "url": "https://nostalgia.mooon.com.br/feeds/posts/default?alt=atom&max-results=500",
+      "status": "complete",
+      "total_reported": 42,
+      "page_count": 1,
+      "observed_count": 42,
+      "unique_post_count": 42,
+      "duplicate_id_count": 0
+    },
+    "public_sitemap": {
+      "url": "https://nostalgia.mooon.com.br/sitemap.xml",
+      "status": "inspected",
+      "observed_count": 42,
+      "unique_post_count": 42,
+      "duplicate_url_count": 0,
+      "sitemap_only_urls": [],
+      "atom_only_urls": []
+    },
+    "public_page_sitemap": {
+      "url": "https://nostalgia.mooon.com.br/sitemap-pages.xml",
+      "status": "inspected",
+      "observed_count": 0,
+      "unique_page_count": 0
+    },
+    "takeout_atom": {
+      "status": "inspected",
+      "record_count": 49,
+      "published_post_count": 42,
+      "excluded_draft_post_count": 6,
+      "excluded_draft_page_count": 1,
+      "excluded_other_record_count": 0,
+      "invalid_published_post_metadata_count": 0,
+      "duplicate_published_id_count": 0,
+      "duplicate_published_permalink_count": 0,
+      "matched_public_ids": 42,
+      "public_only_count": 0,
+      "takeout_only_count": 0,
+      "metadata_differences": [
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2024/10/hylics.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/coelho-sabido.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/10/thesims1.html",
+          "fields": [
+            "updated_at"
+          ]
+        },
+        {
+          "canonical_url": "https://nostalgia.mooon.com.br/2023/09/mk-deception.html",
+          "fields": [
+            "updated_at"
+          ]
+        }
+      ]
+    }
+  },
+  "editorial_refs": {
+    "reference_count": 19,
+    "exact_reference_count": 19,
+    "url_variant_count": 0,
+    "unmatched_reference_count": 0
+  },
+  "totals": {
+    "reconciled_public_posts": 42,
+    "posts_linked_to_published_entries": 4,
+    "posts_linked_to_unpublished_entries_only": 13,
+    "posts_in_source_index_only": 38,
+    "posts_pending_editorial_triage": 25
+  },
+  "records": [
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5361391915800830893",
+      "original_url": "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html",
+      "title": "Clube Cheetos (2003)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-09-20T17:44:59.658-03:00",
+      "updated_at": "2026-11-23T20:38:26.393-03:00",
+      "content_hash": "sha256:cbd19797eaac163fdbc44c8c662cdff43032bff373dc7ff0c014e9f4aeeedad4",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-4927117772024389022",
+      "original_url": "https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html",
+      "title": "Pixcodelics (2005)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-06-18T20:23:09.749-03:00",
+      "updated_at": "2026-06-18T20:33:29.918-03:00",
+      "content_hash": "sha256:e6cad19942c998f263b9a0c3e91e4b0cf53738dab9de3a6ca6829a90ac84d5a3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3137256511971741275",
+      "original_url": "https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html",
+      "title": "Crypt Raider (2003)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-03-30T21:54:00.013-03:00",
+      "updated_at": "2026-03-30T22:08:33.547-03:00",
+      "content_hash": "sha256:109d14267ff6e7d844cf387aa9d5778882d9c1122a263466d818d394d7b9ccb3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8592331480193716149",
+      "original_url": "https://nostalgia.mooon.com.br/2026/03/jelly-battle-2007.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/03/jelly-battle-2007.html",
+      "title": "Jelly Battle (2007)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-03-30T17:25:00.025-03:00",
+      "updated_at": "2026-03-30T22:12:03.290-03:00",
+      "content_hash": "sha256:bada3b5d2fa2141d57e200686fca9c4846bab719781366f2c4ba25b990e55c6a",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2657320700500661189",
+      "original_url": "https://nostalgia.mooon.com.br/2026/01/msn-messenger.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2026/01/msn-messenger.html",
+      "title": "MSN Messenger",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2026-01-11T17:13:00.006-03:00",
+      "updated_at": "2026-03-30T23:51:55.681-03:00",
+      "content_hash": "sha256:2f233b841f0be8e70e728bb125cfb49a1ac80859d249405392b617bcf73bcc26",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7875515255393053689",
+      "original_url": "https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html",
+      "title": "Habbo Hotel",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-12-20T21:48:00.027-03:00",
+      "updated_at": "2026-09-19T01:18:07.153-03:00",
+      "content_hash": "sha256:e1a69ab3842a43af26aefc39a955153ac308ef4ff85dbe88c2c8fae775b6b58f",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8690131579118388232",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/alice-greenfingers.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/alice-greenfingers.html",
+      "title": "Alice Greenfingers",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-19T20:20:00.012-03:00",
+      "updated_at": "2025-10-19T20:57:17.802-03:00",
+      "content_hash": "sha256:dfa78e6f90da0b54c71ad66f28d86946a633511b2be3312f32119e9ff8c7680a",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-253667542465224625",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html",
+      "title": "Rá-Tim-Bum (1990)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-16T18:22:00.014-03:00",
+      "updated_at": "2026-03-30T23:52:13.458-03:00",
+      "content_hash": "sha256:5e7e8a5fd60626f8092e2dfd905b27adb016cabe3ba937ed916bba0e0c2c44c9",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-ra-tim-bum"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-ra-tim-bum"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3127031797945720066",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html",
+      "title": "Cadê o Léo? (1989)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-16T01:52:00.022-03:00",
+      "updated_at": "2026-03-30T23:52:23.173-03:00",
+      "content_hash": "sha256:226c6816b134ff60de8b38c43a380d47bc502c3881494e70db88c791d2503931",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-cade-o-leo"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-cade-o-leo"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-6163765682413583058",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html",
+      "title": "Mortal Kombat 4 (PS1)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-08T21:56:00.031-03:00",
+      "updated_at": "2025-10-09T00:23:20.261-03:00",
+      "content_hash": "sha256:23231077167009ce1c2b9985b928ea2b8f95df598079edb7a987c0cf8cf8c555",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-6424459991537960429",
+      "original_url": "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html",
+      "title": "Os Padrinhos Mágicos",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-10-03T00:27:00.007-03:00",
+      "updated_at": "2025-10-16T02:03:24.844-03:00",
+      "content_hash": "sha256:421c59020ac16fa8f7db9949090519d1eb5bba7bf9f9165d48e13f567f550abf",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "culture-os-padrinhos-magicos"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "culture-os-padrinhos-magicos"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5102244177839059434",
+      "original_url": "https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html",
+      "title": "The Sims 1 Makin' Magic",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-06-03T20:14:00.006-03:00",
+      "updated_at": "2025-06-03T20:21:31.547-03:00",
+      "content_hash": "sha256:d301b7337cd91f002d60a59cfa43d1c7ce16d9ccc9cb017555d157d7aa649ca3",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1019766346286664488",
+      "original_url": "https://nostalgia.mooon.com.br/2025/04/the-sims-3.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/04/the-sims-3.html",
+      "title": "The Sims 3",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-04-01T23:00:00.003-03:00",
+      "updated_at": "2025-04-02T15:36:09.522-03:00",
+      "content_hash": "sha256:11b80b55e737876f3ffe3bb8d3bb8ee31d546c420d529a91c0b96154115968d6",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2933277435019748975",
+      "original_url": "https://nostalgia.mooon.com.br/2025/02/super-mario-world.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/02/super-mario-world.html",
+      "title": "Super Mario World",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-02-23T00:49:00.005-03:00",
+      "updated_at": "2025-02-23T01:03:59.334-03:00",
+      "content_hash": "sha256:f1816fcdbfdd21b1d198dc4d8f59be83edac8341a456a1107a03b635d397fa11",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-9174730744912087830",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/the-simpsons-hit-run.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/the-simpsons-hit-run.html",
+      "title": "The Simpsons: Hit & Run",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-31T18:10:00.006-03:00",
+      "updated_at": "2025-01-31T18:24:44.559-03:00",
+      "content_hash": "sha256:ce75810a8df0bc64473004e89d65abe9f367eff792afcbac782764e49dbe7c96",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8533777065135703913",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/viva-pinata.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/viva-pinata.html",
+      "title": "Viva Piñata",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-26T17:48:00.013-03:00",
+      "updated_at": "2025-01-26T17:55:46.691-03:00",
+      "content_hash": "sha256:1f395b75b3ee6e4ccf10579ee91a593604ffea470ce82923672a7d1e9d0f92bf",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5079006738887420298",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/the-sims-2.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/the-sims-2.html",
+      "title": "The Sims 2",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-26T16:57:00.030-03:00",
+      "updated_at": "2025-02-03T21:26:37.792-03:00",
+      "content_hash": "sha256:7903d66734ad48c4185a5c1bc0794bc3adb6dfdc32e54092655f57c7617f94f7",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3246437140406390411",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html",
+      "title": "Harvest Moon: Back to Nature",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-13T21:30:00.029-03:00",
+      "updated_at": "2025-01-26T19:55:15.563-03:00",
+      "content_hash": "sha256:db11619f9629b3aaae60c6c4475ba4818b985ee8424595bb0b437aefbb6c27ee",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2091422201796688820",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/ori-and-blind-forest.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/ori-and-blind-forest.html",
+      "title": "Ori and the Blind Forest",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-12T11:35:00.020-03:00",
+      "updated_at": "2025-01-13T21:42:26.761-03:00",
+      "content_hash": "sha256:e3933dd0cd4014bf6a12e7633af8c8044ceb731235a7fd8eb5f54536ff810bba",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1313022419340808720",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/worms-armageddon.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/worms-armageddon.html",
+      "title": "Worms Armageddon",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-01T17:10:00.019-03:00",
+      "updated_at": "2025-01-01T19:07:47.531-03:00",
+      "content_hash": "sha256:fb83e656eea839167c947d4a59c785f7794980df3bb0a357f348e0b6e4ca5034",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7833496857013393862",
+      "original_url": "https://nostalgia.mooon.com.br/2025/01/spore.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2025/01/spore.html",
+      "title": "Spore",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2025-01-01T16:34:00.020-03:00",
+      "updated_at": "2025-01-02T22:32:11.305-03:00",
+      "content_hash": "sha256:3f1eaad13e1b6844dd1c01ba5447152a1f02d0a30b0152cafe817931bda8ee19",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-6879467457615309233",
+      "original_url": "https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html",
+      "title": "Mortal Kombat: Shaolin Monks",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-12-29T05:46:00.014-03:00",
+      "updated_at": "2025-01-12T18:26:42.109-03:00",
+      "content_hash": "sha256:3dd04f2559ade2b0452b1011b09b31b1a9f10c03d76e7f105054641e0e5979a9",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3110612285874815254",
+      "original_url": "https://nostalgia.mooon.com.br/2024/12/crash-tag-team-racing.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/12/crash-tag-team-racing.html",
+      "title": "Crash Tag Team Racing",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-12-28T06:22:00.029-03:00",
+      "updated_at": "2025-01-31T18:51:22.715-03:00",
+      "content_hash": "sha256:43225fd7dee13d6997b3392a995fb3a3e7f9404b3d8ebe9c1dfddede34734144",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3910087196378576222",
+      "original_url": "https://nostalgia.mooon.com.br/2024/12/o-beijo-do-vampiro-2002.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/12/o-beijo-do-vampiro-2002.html",
+      "title": "O Beijo do Vampiro (2002)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2024-12-15T11:55:00.015-03:00",
+      "updated_at": "2026-03-30T23:52:42.604-03:00",
+      "content_hash": "sha256:f6c2e3182793c592cbf1f5fe01882acf5bfd2672fbaeed3fe96fe4073fcb08d5",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1855303443407956509",
+      "original_url": "https://nostalgia.mooon.com.br/2024/10/rollercoaster-tycoon-1-2.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/10/rollercoaster-tycoon-1-2.html",
+      "title": "RollerCoaster Tycoon [1 & 2]",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-10-30T22:51:00.038-03:00",
+      "updated_at": "2024-12-28T07:13:47.022-03:00",
+      "content_hash": "sha256:9aa453ca96f244d693bb9a29832b720f448beddea2f5cf5ce9dfe4cd417fa021",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2194688066646638566",
+      "original_url": "https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html",
+      "title": "Resident Evil 1 (PS1)",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-10-25T13:19:00.031-03:00",
+      "updated_at": "2024-10-31T22:09:19.291-03:00",
+      "content_hash": "sha256:f8d7d4ebb4407abded78e2e6e2a853fbe476e52a67b0c930572d7800ce47c8e2",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3518124823133647130",
+      "original_url": "https://nostalgia.mooon.com.br/2024/10/hylics.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/10/hylics.html",
+      "title": "Hylics",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-10-18T22:22:00.010-03:00",
+      "updated_at": "2026-11-29T12:09:02.586-03:00",
+      "content_hash": "sha256:84cbeae42b0004ed59dd5aa57175ba5f9621cdf6bd04b009b3b9c84d2d5e644d",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3038736581464455388",
+      "original_url": "https://nostalgia.mooon.com.br/2024/09/a-bugs-life.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/09/a-bugs-life.html",
+      "title": "A Bug's Life",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-09-10T16:51:00.013-03:00",
+      "updated_at": "2025-01-01T16:57:29.350-03:00",
+      "content_hash": "sha256:d03917693d5bf868d04e067da50cf080dfacd31bf30761357dffaa7bd95a6e3d",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-4727114549993197765",
+      "original_url": "https://nostalgia.mooon.com.br/2024/09/earthbound-1995.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/09/earthbound-1995.html",
+      "title": "Earthbound",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-09-10T11:28:00.024-03:00",
+      "updated_at": "2025-01-01T17:35:20.973-03:00",
+      "content_hash": "sha256:3a90e591ef88bff8555a1442800bb49acad55fd65fb2d687a69a7298ceae3b59",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8011078035291722053",
+      "original_url": "https://nostalgia.mooon.com.br/2024/09/trilogia-bioshock-1-2-infinity.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/09/trilogia-bioshock-1-2-infinity.html",
+      "title": "Trilogia Bioshock",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-09-10T09:18:00.017-03:00",
+      "updated_at": "2025-01-01T17:34:57.061-03:00",
+      "content_hash": "sha256:d3bb4fae91913a535b0e20f1371cb11ad511f124e2cfee2b83c3d75fbe11e3a2",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1993418672460158530",
+      "original_url": "https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html",
+      "title": "A história dos videogames no Brasil",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-09-08T22:24:00.017-03:00",
+      "updated_at": "2026-03-30T23:52:55.523-03:00",
+      "content_hash": "sha256:f807c03aca8b8e48ab8368e89c336bc42985093c1dfa471566b702b0be2889ae",
+      "observed_url_variants": [],
+      "entity_ids": [
+        "games-brazil-history",
+        "games-lan-house"
+      ],
+      "planned_entry_ids": [],
+      "published_entry_ids": [
+        "games-brazil-history",
+        "games-lan-house"
+      ],
+      "disposition": "article_linked",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": null,
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3617508527340691063",
+      "original_url": "https://nostalgia.mooon.com.br/2024/08/worlds-1995.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/08/worlds-1995.html",
+      "title": "Worlds",
+      "authors": [
+        "Lua Helena Moon M. C."
+      ],
+      "published_at": "2024-08-31T20:26:00.031-03:00",
+      "updated_at": "2024-10-31T22:10:16.670-03:00",
+      "content_hash": "sha256:40adc322684218a902566b5e1c8fe4d5a928e57812a014199cee38e9afa4cf8c",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5121526594660641900",
+      "original_url": "https://nostalgia.mooon.com.br/2024/08/pokemon-vortex.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/08/pokemon-vortex.html",
+      "title": "Pokémon Vortex",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2024-08-19T22:36:00.013-03:00",
+      "updated_at": "2024-10-31T22:10:20.893-03:00",
+      "content_hash": "sha256:dedf434d881239237d4aa6c6dc0bdb572a5c96dc64f3aab71251d60638ff6857",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7241184562033974042",
+      "original_url": "https://nostalgia.mooon.com.br/2024/05/trilogiamk.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/05/trilogiamk.html",
+      "title": "Mortal Kombat (Trilogia Clássica)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2024-05-18T01:14:00.073-03:00",
+      "updated_at": "2025-10-08T22:21:58.931-03:00",
+      "content_hash": "sha256:d628a7248cf75a802c56004e5af2800faa2aee80437dade6a80a66ec8a9a6292",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-5816326037536909592",
+      "original_url": "https://nostalgia.mooon.com.br/2024/01/fruitger-aero.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/01/fruitger-aero.html",
+      "title": "Fruitger Aero",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2024-05-10T20:42:00.000-03:00",
+      "updated_at": "2024-12-28T07:04:29.090-03:00",
+      "content_hash": "sha256:02392fccf578f26eee979b2d96248f8e40b9d6b49d82f4a430c1b537b891b3c7",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3784823755424787035",
+      "original_url": "https://nostalgia.mooon.com.br/2024/01/gta-sa.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2024/01/gta-sa.html",
+      "title": "GTA: San Andreas",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2024-01-02T18:59:00.040-03:00",
+      "updated_at": "2024-12-05T17:28:21.145-03:00",
+      "content_hash": "sha256:cf28d5af678947490e39574854f1b0875d79f1b7fc239eb77a1a10edfd414b16",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2445788741827847210",
+      "original_url": "https://nostalgia.mooon.com.br/2023/10/aquapet.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/10/aquapet.html",
+      "title": "Aquapet",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-10-29T19:10:00.042-03:00",
+      "updated_at": "2024-09-10T11:54:31.772-03:00",
+      "content_hash": "sha256:1177c0abc076b6e5813fe329cd8864cf280af6399f17b83774c961aec5da6f7a",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1054603676088228337",
+      "original_url": "https://nostalgia.mooon.com.br/2023/10/coelho-sabido.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/10/coelho-sabido.html",
+      "title": "Coelho Sabido: Jardim (1999)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-10-18T20:43:00.341-03:00",
+      "updated_at": "2026-11-29T12:12:04.217-03:00",
+      "content_hash": "sha256:ffdba05fc98bbd06fd6f3a399f4932b8268c8a2285d56f55a33c93972931d497",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7708257724974184951",
+      "original_url": "https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html",
+      "title": "Donkey Kong Country (SNES)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-10-17T19:32:00.056-03:00",
+      "updated_at": "2026-11-29T12:12:14.334-03:00",
+      "content_hash": "sha256:5efbb7213ba09bd7b53a09cfa7079f11be95ba9769327e674206b18def8e6dee",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-4071802733211867620",
+      "original_url": "https://nostalgia.mooon.com.br/2023/10/thesims1.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/10/thesims1.html",
+      "title": "The Sims 1 (PC)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-10-08T18:02:00.012-03:00",
+      "updated_at": "2026-11-29T12:14:46.835-03:00",
+      "content_hash": "sha256:842bdb0f95f461f381ffe333874ebf89fefc49f3c902060ce57830373f03dc82",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-343839167226117822",
+      "original_url": "https://nostalgia.mooon.com.br/2023/09/mk-deception.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/09/mk-deception.html",
+      "title": "Mortal Kombat: Deception (PS2)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-09-26T13:00:00.062-03:00",
+      "updated_at": "2026-11-29T12:12:27.925-03:00",
+      "content_hash": "sha256:23aa639bd25ca56a10a808ec0ea1490eb14c2c629fabb7033b77170b3159f8e4",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Fonte associada a material editorial em preparação. A publicação do verbete depende de revisão.",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "source_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7390612051288968172",
+      "original_url": "https://nostalgia.mooon.com.br/2023/09/hugo.html",
+      "canonical_url": "https://nostalgia.mooon.com.br/2023/09/hugo.html",
+      "title": "Hugo (PS1)",
+      "authors": [
+        "Régis Cardoso"
+      ],
+      "published_at": "2023-09-25T11:42:00.071-03:00",
+      "updated_at": "2024-09-14T16:25:16.659-03:00",
+      "content_hash": "sha256:2f19af27a147ac39ebf2976ad7ff8280af170bb334439abdc157fa99c478fd88",
+      "observed_url_variants": [],
+      "entity_ids": [],
+      "planned_entry_ids": [],
+      "published_entry_ids": [],
+      "disposition": "source_index_only",
+      "media_status": "not_republished",
+      "verification_status": "public_atom_and_sitemap",
+      "reason_if_non_article": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
+      "checked_at": "2026-12-03"
+    }
+  ]
+}

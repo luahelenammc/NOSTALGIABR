@@ -1,0 +1,33 @@
+---
+import { getCollection } from "astro:content";
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import EntryCard from "../../components/EntryCard.astro";
+import { portals } from "../../data/portals";
+import { withBase } from "../../lib/paths";
+
+export function getStaticPaths() {
+  return portals.map((portal) => ({ params: { id: portal.id }, props: { portal } }));
+}
+const { portal } = Astro.props;
+const entries = (await getCollection("entries", ({ data }) => data.status === "published" && data.portals.includes(portal.id)))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, "pt-BR"));
+---
+<SiteLayout title={portal.title} description={portal.description}>
+  <nav class="breadcrumbs" aria-label="Trilha de navegação">
+    <ol><li><a href={withBase()}>Início</a></li><li><a href={withBase("portais/")}>Portais</a></li><li aria-current="page">{portal.title}</li></ol>
+  </nav>
+  <header class={`page-intro portal-intro tone-${portal.tone}`}>
+    <p class="eyebrow">Portal temático</p>
+    <h1>{portal.title}</h1>
+    <p>{portal.description}</p>
+  </header>
+  {entries.length > 0 ? (
+    <div class="entry-grid">{entries.map((entry) => <EntryCard entry={entry} />)}</div>
+  ) : (
+    <section class="empty-state">
+      <h2>Os verbetes deste portal estão em preparação.</h2>
+      <p>Os textos originais do Blog Nostalgia já podem ser consultados no índice de fontes.</p>
+      <a href={withBase("fontes/")}>Abrir acervo do blog <span class="link-icon" aria-hidden="true">→</span></a>
+    </section>
+  )}
+</SiteLayout>

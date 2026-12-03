@@ -1,0 +1,13 @@
+---
+interface Props {
+  links: Map<string, string | undefined>;
+}
+const { links } = Astro.props;
+const html = await Astro.slots.render("default");
+const content = html.replace(/<a href="([a-z0-9-]+)\/?"([^>]*)>([\s\S]*?)<\/a>/g, (anchor, id, attributes, label) => {
+  if (!links.has(id)) return anchor;
+  const href = links.get(id);
+  return href ? `<a href="${href}"${attributes}>${label}</a>` : label;
+});
+---
+<div class="article-content" set:html={content} />

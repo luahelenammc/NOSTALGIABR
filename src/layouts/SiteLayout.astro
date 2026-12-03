@@ -1,0 +1,123 @@
+---
+import { withBase } from "../lib/paths";
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  robots?: string;
+}
+
+const {
+  title = "NOSTALGIABR",
+  description = "Enciclopédia afetivo-documental da memória brasileira.",
+  canonical = Astro.url.pathname,
+  robots,
+} = Astro.props;
+const canonicalUrl = new URL(canonical, Astro.site ?? Astro.url);
+const isHome = Astro.url.pathname === withBase();
+const primaryLinks = [
+  { path: "wiki/", label: "Enciclopédia" },
+  { path: "portais/", label: "Portais" },
+  { path: "fontes/", label: "Acervo do blog" },
+  { path: "sobre/", label: "Sobre" },
+];
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    {robots && <meta name="robots" content={robots} />}
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href={withBase("favicon.svg")} />
+    <link rel="alternate" type="application/rss+xml" title="NOSTALGIABR" href={withBase("rss.xml")} />
+    <slot name="head" />
+    <title>{isHome ? "NOSTALGIABR · Enciclopédia da memória brasileira" : `${title} · NOSTALGIABR`}</title>
+    <script is:inline>
+      (() => {
+        try {
+          const root = document.documentElement;
+          const theme = localStorage.getItem("nostalgiabr-theme");
+          const fontSize = localStorage.getItem("nostalgiabr-font");
+
+          if (theme === "light" || theme === "dark") root.dataset.theme = theme;
+          if (fontSize === "110" || fontSize === "120") root.dataset.readSize = fontSize;
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="wordmark" href={withBase()} aria-label="NOSTALGIABR, início" aria-current={isHome ? "page" : undefined}>
+          <span class="brand-mark" aria-hidden="true">N<span>.</span></span>
+          <span>NOSTALGIA<span class="brand-suffix">BR</span></span>
+        </a>
+        <nav class="top-nav" aria-label="Navegação principal">
+          {primaryLinks.map(({ path, label }) => {
+            const href = withBase(path);
+            return <a href={href} aria-current={Astro.url.pathname === href ? "page" : undefined} class:list={[Astro.url.pathname.startsWith(href) && "is-current"]}>{label}</a>;
+          })}
+        </nav>
+        <div class="utility-nav">
+          <a class="search-pill" href={withBase("busca/")} aria-current={Astro.url.pathname === withBase("busca/") ? "page" : undefined}>
+            <span class="search-icon" aria-hidden="true"></span> <span>Buscar</span>
+          </a>
+          <button class="utility-button theme-toggle" type="button" data-theme-toggle aria-label="Modo escuro" aria-pressed="false" title="Modo escuro" hidden>
+            <span class="theme-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="site-main" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <a class="footer-brand" href={withBase()}>NOSTALGIA<span>BR</span></a>
+          <p>Enciclopédia independente da memória brasileira.</p>
+        </div>
+        <nav aria-label="Links de rodapé">
+          <a href={withBase("fontes/")}>Acervo e proveniência</a>
+          <a href={withBase("sobre/")}>Política editorial</a>
+          <a href={withBase("contribuir/")}>Contribuir</a>
+          <a href={withBase("rss.xml")}>RSS</a>
+        </nav>
+        <small>Uma iniciativa editorial de Lua Helena. Consulte os créditos antes de reutilizar materiais de terceiros.</small>
+      </div>
+    </footer>
+    <script>
+      const root = document.documentElement;
+      const themeButton = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
+      const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+      const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : systemTheme.matches;
+      const syncThemeButton = () => themeButton?.setAttribute("aria-pressed", String(isDark()));
+
+      if (themeButton) {
+        syncThemeButton();
+        themeButton.hidden = false;
+        systemTheme.addEventListener("change", syncThemeButton);
+
+        themeButton.addEventListener("click", () => {
+          root.dataset.theme = isDark() ? "light" : "dark";
+          syncThemeButton();
+          try { localStorage.setItem("nostalgiabr-theme", root.dataset.theme); } catch {}
+        });
+      }
+
+      const readSize = document.querySelector<HTMLSelectElement>("[data-read-size]");
+      if (readSize) {
+        readSize.value = root.dataset.readSize || "100";
+        readSize.closest("label")?.removeAttribute("hidden");
+        readSize.addEventListener("change", () => {
+          root.dataset.readSize = readSize.value;
+          try { localStorage.setItem("nostalgiabr-font", readSize.value); } catch {}
+        });
+      }
+    </script>
+  </body>
+</html>
