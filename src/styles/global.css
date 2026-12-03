@@ -1329,3 +1329,36 @@ input[type="search"]:focus-visible, .read-size select:focus-visible {
 .page-intro + * {
   margin-block-start: clamp(1.35rem, 3vw, 2.1rem);
 }
+
+
+/* Keep Fraunces consistent with the smaller, approved headings.
+   Large headlines were triggering a much more contrasty optical cut and
+   overly compressed spacing, which made them feel like a different typeface. */
+.hero h1,
+.page-intro h1,
+.article-header h1 {
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 36;
+  font-weight: 600;
+  letter-spacing: -.032em;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 5.1vw, 4.4rem);
+}
+
+.page-intro h1,
+.article-header h1 {
+  font-size: clamp(2.6rem, 5.25vw, 4.15rem);
+}
+
+@media (max-width: 43rem) {
+  .hero h1 {
+    font-size: clamp(2.65rem, 9vw, 3.8rem);
+  }
+
+  .page-intro h1,
+  .article-header h1 {
+    font-size: clamp(2.4rem, 8.2vw, 3.45rem);
+  }
+}
