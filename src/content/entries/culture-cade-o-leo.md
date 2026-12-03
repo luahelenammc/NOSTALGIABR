@@ -13,7 +13,7 @@ brazil_scope: "Especial infantil produzido pela TV Cultura em 1989; o personagem
 status: published
 updated: "2026-12-03"
 authors: ["Lua Helena"]
-reviewed_by: [independent-evidence-audit]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - "https://www1.folha.uol.com.br/fsp/1996/1/05/folhinha/7.html"
   - "https://repositorio.unesp.br/server/api/core/bitstreams/48597138-6017-46ec-8259-8e585281dffd/content#page=36"
@@ -24,29 +24,28 @@ blog_refs:
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "4"
 gaps: []
 ---
 
+*Um Banho de Aventura* é um telefilme infantil de Natal produzido pela TV Cultura e exibido em 1989. A produção apresentou o boneco Júlio, criado e manipulado por Fernando Gomes, antes de sua participação no quadro “Cadê o Léo?” em *Rá-Tim-Bum* e de sua trajetória como protagonista de *Cocoricó*. A canção que pergunta “Cadê o Léo?” tornou-se tão associada ao especial que o título do quadro passou a ser usado para identificar a própria obra.
 
-*Um Banho de Aventura* é um especial infantil de Natal exibido pela TV Cultura em 1989. A produção apresentou o boneco Júlio, que voltou a aparecer no quadro “Cadê o Léo?”, exibido no programa *Rá-Tim-Bum*, antes de se tornar protagonista de *Cocoricó*.
+## A busca pelo leão de pelúcia
 
-## Do especial ao quadro
+Na história, Júlio procura Léo, seu leão de pelúcia, que desaparece depois de ser enviado à lavanderia. A busca leva o personagem a uma sequência de situações e figuras fantásticas. A reportagem da *Folhinha* de 1996 e o relato de Gomes reunido em pesquisa da Unesp documentam a passagem do especial para o quadro de *Rá-Tim-Bum*. Segundo o estudo, a equipe reeditou a narrativa para incorporá-la ao segmento “Senta que lá vem a História”. Assim, a circulação do material não se limitou à exibição original: partes da história reapareceram dentro de outro formato televisivo.
 
-Em entrevista à *Folhinha* em 1996, Fernando Gomes, manipulador de Júlio, descreveu a trajetória do personagem entre o especial e o quadro. Na história original, Júlio era um menino à procura de seu leão de pelúcia; no *Rá-Tim-Bum*, voltou a aparecer em “Cadê o Léo?”. A TV Cultura também identifica o especial como a primeira aparição de Júlio.
+O Blog Nostalgia descreve o telefilme como exibido em cinco partes e chama atenção para elementos que podem escapar numa lembrança fragmentada: a lavanderia como passagem para a ilha de Melakunka, personagens de nomes incomuns, cenários feitos com materiais cotidianos, bonecos de aparência deliberadamente estranha e uma sonoplastia que, para a autora, se aproxima do suspense. A leitura do post é interpretativa; não representa uma reação uniforme do público infantil da época.
 
-Uma entrevista acadêmica com Gomes, publicada em trabalho de conclusão da Unesp, relata que a equipe reeditou a história para incluí-la no quadro “Senta que lá vem a História”. O episódio mostra como uma mesma produção pôde circular em formatos e blocos diferentes da programação infantil.
+## Júlio antes de *Cocoricó*
 
-## Júlio na televisão infantil
+A presença de Júlio liga três momentos distintos da televisão infantil da TV Cultura: o especial de Natal, o quadro de *Rá-Tim-Bum* e, anos depois, a série *Cocoricó*. O estudo da UFRGS sobre processos de criação do programa posterior relaciona o desenvolvimento do boneco à trajetória de *Cocoricó*. A distinção entre título e apelido é útil para localizar o material: *Um Banho de Aventura* é o nome do especial; “Cadê o Léo?” é o refrão e o quadro pelo qual muita gente o recorda.
 
-Anos depois, Júlio tornou-se protagonista de *Cocoricó*. Um estudo publicado pela UFRGS relaciona a criação do boneco para *Um Banho de Aventura* ao desenvolvimento do programa posterior.
-
-“Cadê o Léo?” é o nome do quadro pelo qual a história ficou conhecida; *Um Banho de Aventura* é o título do especial de 1989. A trajetória do personagem atravessa, assim, um especial, um programa de quadros e uma série própria.
-
+Na releitura publicada no blog, a procura pelo brinquedo é tratada também como uma história sobre perda e retorno. Essa interpretação ajuda a explicar por que o especial pode permanecer na memória como algo simultaneamente infantil e inquietante, sem transformar uma leitura adulta em intenção comprovada da equipe.
 
 ## Fontes
 
-- [A história do boneco Júlio — Folhinha, Folha de S.Paulo (1996)](https://www1.folha.uol.com.br/fsp/1996/1/05/folhinha/7.html), entrevista com Fernando Gomes sobre o especial e o quadro.
-- [O Rock Rural — Millena Grigoleti da Silva, Unesp (2014)](https://repositorio.unesp.br/server/api/core/bitstreams/48597138-6017-46ec-8259-8e585281dffd/content#page=36), trabalho acadêmico com entrevista a Fernando Gomes.
+- [A história do boneco Júlio — Folhinha, Folha de S.Paulo (1996)](https://www1.folha.uol.com.br/fsp/1996/1/05/folhinha/7.html), entrevista com Fernando Gomes.
+- [O Rock Rural — Millena Grigoleti da Silva, Unesp (2014)](https://repositorio.unesp.br/server/api/core/bitstreams/48597138-6017-46ec-8259-8e585281dffd/content#page=36), trabalho acadêmico com entrevista ao manipulador.
 - [TV Cultura exibe versão infantil do Roda Viva — TV Cultura](https://cultura.uol.com.br/infantil/noticias/2022/10/04/507_tv-cultura-exibe-versao-infantil-do-roda-viva-em-homenagem-ao-dia-das-criancas.html), registro institucional da primeira aparição de Júlio.
-- [Tá na hora do Cocoricó: processos de criação na televisão brasileira para a infância — UFRGS](https://seer.ufrgs.br/index.php/intexto/article/download/152783/100205#page=12), análise acadêmica da criação do programa e do personagem.
+- [Tá na hora do Cocoricó: processos de criação na televisão brasileira para a infância — UFRGS](https://seer.ufrgs.br/index.php/intexto/article/download/152783/100205#page=12), análise da criação do programa e do personagem.
+- [Cadê o Léo? (1989) — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html), descrição do enredo e leitura da atmosfera do especial.

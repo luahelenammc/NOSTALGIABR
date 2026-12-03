@@ -24,7 +24,7 @@ status: published
 updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: [editorial-evidence-review-2026-12-03]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - "https://www.natsume.com/news/news_pdffiles/pid_329_HM%20Back%20to%20Nature%20Coming%20Soon.pdf"
   - "https://www.marv.jp/titles/cs/238/"
@@ -36,30 +36,31 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "3"
+revision: "4"
 gaps:
   - "As fontes consultadas não confirmam distribuição oficial brasileira ou localização para português do Brasil da edição original de PlayStation."
   - "A página de uma tradução de fãs documenta o projeto e sua versão de teste, mas não mede quantas pessoas jogaram essa versão."
 ---
 
-*Harvest Moon: Back to Nature* é um jogo de simulação de fazenda desenvolvido pela Victor Interactive Software para PlayStation. O protagonista retorna à propriedade rural do avô e precisa recuperar a fazenda, cuidar dos animais e estabelecer relações com os moradores da vila. A Marvelous registra o lançamento japonês em dezembro de 1999; a publicadora Natsume informa a chegada à América do Norte em novembro de 2000.
+*Harvest Moon: Back to Nature* é um jogo de simulação desenvolvido pela Victor Interactive Software para PlayStation. Lançado no Japão em 1999 e na América do Norte em 2000, coloca o jogador no controle de uma fazenda deixada pelo avô do protagonista. O objetivo é restaurar a propriedade ao longo de três anos e criar vínculos com os moradores da vila.
 
-## Rotina e vida na vila
+## Trabalho, calendário e relações
 
-O jogo organiza as atividades em torno de dias e estações. Plantar, colher, cuidar dos animais, participar de festivais e conversar com os moradores compõem a rotina da fazenda. O calendário e as relações com outros personagens oferecem objetivos que vão além do trabalho agrícola.
+A rotina combina plantio, colheita, cuidado de animais, manutenção do terreno e organização dos recursos. O dia avança enquanto o jogador decide o que fazer; a energia é limitada, e as estações mudam as plantações possíveis, as condições da fazenda e os eventos comunitários. Festivais e conversas com os moradores ampliam o jogo para além das tarefas agrícolas. A progressão depende, portanto, tanto do planejamento do trabalho quanto da atenção às relações e ao calendário.
 
-A vida rural apresentada em *Back to Nature* é uma construção ficcional organizada pelas regras do jogo, pelos ciclos sazonais e pelos eventos da vila. Uma versão aprimorada passou a ser oferecida posteriormente na PlayStation Store brasileira; esse relançamento não deve ser confundido com a circulação da edição original nos anos 2000.
+A apresentação calma não significa ausência de dificuldade. O ritmo do relógio e a energia do personagem fazem com que cumprir todas as tarefas num dia seja impossível. O jogador precisa estabelecer prioridades, reservar tempo para as mudanças de estação e aprender a sequência de ações que mantém a fazenda produtiva. Essa combinação de rotina e decisão é central à estrutura do jogo.
 
-## Traduções feitas por fãs no Brasil
+## Atmosfera e memória
 
-As fontes consultadas não confirmam uma edição original oficialmente localizada para português do Brasil. Já a comunidade brasileira de romhacking documenta um projeto de tradução de fãs para *Back to Nature*, aplicado à versão norte-americana do jogo. A página do projeto informa que a versão de teste traduz os textos, mas ainda estava em revisão e não traduzia todos os elementos gráficos no registro consultado.
+O post do Blog Nostalgia destaca a trilha sonora suave e a mudança visual das estações, mas concentra sua leitura nos dias de chuva: a paisagem escurece, a chuva altera o som do espaço e o trabalho no campo dá lugar a outro compasso. A autora relata que não avançou muito jogando e que prefere assistir ao jogo; sua leitura da atmosfera parte dessa experiência de espectadora, não de uma conclusão sobre todos os jogadores.
 
-Esse trabalho mostra uma forma posterior de apropriação e preservação: jogadores e tradutores voluntários adaptam um jogo que não contava com localização oficial comprovada nas fontes disponíveis. A iniciativa documenta atividade de tradução, mas não permite estimar quantas pessoas usaram o patch.
+A versão de PlayStation foi relançada posteriormente em plataformas atuais, incluindo uma edição aprimorada disponível na loja brasileira. O relançamento não deve ser confundido com a distribuição original do disco no Brasil. As fontes consultadas não confirmam uma localização oficial em português brasileiro para aquela edição; a comunidade Romhacking.net.br registra um projeto de tradução de fãs, ainda em teste no estado descrito pela página.
 
 ## Fontes
 
 - [Harvest Moon: Back to Nature — Natsume](https://www.natsume.com/news/news_pdffiles/pid_329_HM%20Back%20to%20Nature%20Coming%20Soon.pdf), comunicado sobre o lançamento norte-americano.
 - [Harvest Moon: Back to Nature — Marvelous](https://www.marv.jp/titles/cs/238/), ficha da edição japonesa.
-- [Anúncio de Back to Nature para PS4 e PS5 — PlayStation Blog Brasil](https://blog.br.playstation.com/?p=96620), notícia sobre o relançamento.
-- [Harvest Moon: Back to Nature — PlayStation Store Brasil](https://store.playstation.com/pt-br/product/UP1023-PPSA08001_00-5286966747473913/), ficha do relançamento digital.
-- [Tradução de fãs de Harvest Moon: Back to Nature — Romhacking.net.br](https://www.romhacking.net.br/index.php?topic=3559.0), página do projeto brasileiro de tradução e seu estado de desenvolvimento.
+- [Anúncio de Back to Nature para PS4 e PS5 — PlayStation Blog Brasil](https://blog.br.playstation.com/?p=96620), notícia do relançamento.
+- [Harvest Moon: Back to Nature — PlayStation Store Brasil](https://store.playstation.com/pt-br/product/UP1023-PPSA08001_00-5286966747473913/), ficha da edição digital.
+- [Tradução de fãs de Harvest Moon: Back to Nature — Romhacking.net.br](https://www.romhacking.net.br/index.php?topic=3559.0), página do projeto brasileiro.
+- [Harvest Moon: Back to Nature — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html), análise de sistemas, atmosfera e experiência de assistir ao jogo.

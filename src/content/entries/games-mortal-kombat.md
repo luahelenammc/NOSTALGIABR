@@ -24,7 +24,7 @@ status: published
 updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: [editorial-evidence-review-2026-12-03]
+reviewed_by: [editorial-depth-review-2026-12-03]
 source_refs:
   - "https://mk30.mortalkombat.com/pt-br"
   - "https://blog.br.playstation.com/?p=94052"
@@ -37,25 +37,33 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "3"
+revision: "4"
 gaps:
   - "O acervo de anúncios consultado registra peças e plataformas, mas não constitui uma amostra de vendas ou de popularidade dos jogos no Brasil."
 ---
 
-*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias. O primeiro jogo foi lançado em 1992 e ficou conhecido pelos combates um contra um, pelo elenco de personagens e por finalizações de violência estilizada. A série também se expandiu para filmes e outros produtos culturais.
+*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias, iniciada nos arcades em 1992. Os primeiros títulos combinaram combate um contra um, personagens digitalizados a partir de atores, artes marciais e fantasia. Os golpes finalizadores, conhecidos como Fatalities, tornaram-se uma marca da série e também alimentaram debates sobre violência nos videogames.
 
-## Jogos e universo ficcional
+## Da trilogia clássica à luta em 3D
 
-Os jogos principais organizam a ação em combates entre personagens com estilos e histórias próprios. Ao longo da série, os títulos acrescentaram cenários, movimentos especiais e novas formas de apresentar os confrontos. O site oficial de 30 anos da franquia reúne uma cronologia institucional; em entrevista ao PlayStation Blog Brasil, o cocriador Ed Boon comenta a produção do primeiro jogo.
+O primeiro *Mortal Kombat* estabeleceu personagens, arenas e a lógica dos Fatalities. *Mortal Kombat II* ampliou o elenco e refinou a apresentação; *Ultimate Mortal Kombat 3* expandiu a seleção de lutadores e a velocidade dos combates. As versões domésticas variavam conforme o hardware. Os anúncios brasileiros preservados em acervo mostram, já em 1994, divulgação de edições para Mega Drive e Master System associadas à TecToy, além de versões de outras plataformas. As peças documentam promoção e distribuição anunciada, não vendas ou alcance nacional.
 
-## Publicidade e circulação no Brasil
+*Mortal Kombat 4* (1997) substituiu os sprites digitalizados por modelos poligonais e introduziu uma arena com possibilidade limitada de deslocamento lateral. O jogo conservou o combate em plano lateral, de modo que sua transição para o 3D foi parcial. O post do Blog Nostalgia sobre MK4 combina essa mudança técnica com a memória da autora de assistir ao jogo na casa de um amigo, como contraste com a aparência bidimensional de *Ultimate Mortal Kombat 3*.
 
-Anúncios preservados de revistas brasileiras mostram Mortal Kombat sendo divulgado no país desde 1994. Uma peça publicada na *Ação Games* anunciava as versões de Mega Drive e Master System comercializadas pela TecToy e destacava o sangue como parte do apelo do jogo. Anúncios da Nintendo Playtronic e de versões para Sega CD também apareceram em publicações daquele ano.
+## Desvios de formato
 
-A publicidade brasileira continuou a associar a franquia a consoles e produtos. Em 1995, anúncios e comerciais promoveram *Mortal Kombat II* e *Mortal Kombat 3*, inclusive em ofertas ligadas à compra de consoles. Esses materiais documentam estratégias de divulgação e a presença da série na imprensa especializada; não permitem inferir quantos jogos foram vendidos ou quantos brasileiros os jogaram.
+A série também experimentou estruturas diferentes do torneio tradicional. *Mortal Kombat: Deception* (2004) introduziu o modo Konquest, uma aventura de exploração com narrativa e progressão próprias. *Mortal Kombat: Shaolin Monks* (2005) transformou o universo da franquia num jogo de ação e aventura cooperativo, com combate contra vários inimigos e exploração de cenários tridimensionais. No conjunto de posts do Blog Nostalgia, esses títulos aparecem como respostas distintas à rigidez de movimento que a autora percebe nos jogos de luta convencionais. Essa é uma avaliação crítica pessoal, não uma propriedade objetiva nem consenso documentado entre jogadores.
+
+## Recepção e memória brasileira
+
+A publicidade em revistas brasileiras demonstra que a franquia foi promovida localmente desde os anos 1990. O post sobre a trilogia clássica registra uma lembrança específica da autora: em janeiro de 2004, aos sete anos, conheceu *Ultimate Mortal Kombat 3* num Mega Drive na casa de um amigo da família, experiência que contrasta com o acesso mais comum ao Super Nintendo em seu entorno. É um testemunho individual, que ajuda a mostrar como um lançamento dos anos 1990 podia chegar à memória de uma criança alguns anos depois, por meio de um console emprestado.
 
 ## Fontes
 
-- [Mortal Kombat — site oficial de 30 anos](https://mk30.mortalkombat.com/pt-br), cronologia institucional da franquia.
-- [Ed Boon fala sobre a criação de Mortal Kombat — PlayStation Blog Brasil](https://blog.br.playstation.com/?p=94052), entrevista com um dos cocriadores.
-- [Propagandas de Mortal Kombat no Brasil — GameAds](https://gameads.com.br/propagandas-mortal-kombat-brasil/), acervo comentado de anúncios impressos e comerciais brasileiros.
+- [Mortal Kombat — site oficial de 30 anos](https://mk30.mortalkombat.com/pt-br), cronologia institucional.
+- [Ed Boon fala sobre a criação de Mortal Kombat — PlayStation Blog Brasil](https://blog.br.playstation.com/?p=94052), entrevista com um cocriador.
+- [Propagandas de Mortal Kombat no Brasil — GameAds](https://gameads.com.br/propagandas-mortal-kombat-brasil/), acervo de anúncios e comerciais.
+- [Mortal Kombat (Trilogia Clássica) — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/05/trilogiamk.html), análise e relato pessoal.
+- [Mortal Kombat 4 (PS1) — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html), análise do salto para modelos poligonais.
+- [Mortal Kombat: Shaolin Monks — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html), análise do formato de ação e aventura.
+- [Mortal Kombat: Deception (PS2) — Blog Nostalgia](https://nostalgia.mooon.com.br/2023/09/mk-deception.html), análise do modo Konquest.
