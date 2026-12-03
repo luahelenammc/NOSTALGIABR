@@ -20,14 +20,15 @@ tags:
   - NetherRealm Studios
   - arcade
 brazil_scope: O inventário do projeto registra títulos da série em diferentes gerações de console; isso descreve o acervo editorial, sem afirmar quando foram lançados no Brasil ou qual foi sua audiência.
-status: review
-updated: 2026-12-03
+status: published
+updated: "2026-12-03"
 authors:
   - Lua Helena
-reviewed_by: []
+reviewed_by: [editorial-evidence-review-2026-12-03]
 source_refs:
-  - https://mk30.mortalkombat.com/pt-br
-  - https://blog.br.playstation.com/?p=94052
+  - "https://mk30.mortalkombat.com/pt-br"
+  - "https://blog.br.playstation.com/?p=94052"
+  - "https://gameads.com.br/propagandas-mortal-kombat-brasil/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/05/trilogiamk.html
   - https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html
@@ -36,27 +37,25 @@ blog_refs:
 related_ids: []
 media_refs: []
 legacy_redirects: []
-revision: "2"
+revision: "3"
 gaps:
-  - Não foram localizadas fontes brasileiras suficientes para afirmar datas de distribuição local ou padrões de popularidade por plataforma.
-  - O acervo do projeto não é uma amostra de audiência ou vendas.
+  - "O acervo de anúncios consultado registra peças e plataformas, mas não constitui uma amostra de vendas ou de popularidade dos jogos no Brasil."
 ---
 
-
-*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias. O primeiro título foi lançado em 1992 e ficou conhecido pelo combate um contra um, por personagens recorrentes e por finalizações de violência estilizada. A série é atualmente desenvolvida pela NetherRealm Studios e publicada pela Warner Bros. Games.
+*Mortal Kombat* é uma franquia de jogos de luta criada por Ed Boon e John Tobias. O primeiro jogo foi lançado em 1992 e ficou conhecido pelos combates um contra um, pelo elenco de personagens e por finalizações de violência estilizada. A série também se expandiu para filmes e outros produtos culturais.
 
 ## Jogos e universo ficcional
 
-Os títulos principais combinam combates, personagens que retornam e conflitos entre mundos ficcionais. A franquia também inclui jogos com formatos e propostas diferentes dos títulos tradicionais de luta, além de adaptações para outras mídias.
+Os jogos principais organizam a ação em combates entre personagens com estilos e histórias próprios. Ao longo da série, os títulos acrescentaram cenários, movimentos especiais e novas formas de apresentar os confrontos. O site oficial de 30 anos da franquia reúne uma cronologia institucional; em entrevista ao PlayStation Blog Brasil, o cocriador Ed Boon comenta a produção do primeiro jogo.
 
-O site oficial de 30 anos da franquia celebrou seu aniversário em 2022. Em entrevista publicada pelo PlayStation Blog Brasil, Ed Boon comentou aspectos da criação do primeiro jogo.
+## Publicidade e circulação no Brasil
 
-## Títulos no acervo brasileiro
+Anúncios preservados de revistas brasileiras mostram Mortal Kombat sendo divulgado no país desde 1994. Uma peça publicada na *Ação Games* anunciava as versões de Mega Drive e Master System comercializadas pela TecToy e destacava o sangue como parte do apelo do jogo. Anúncios da Nintendo Playtronic e de versões para Sega CD também apareceram em publicações daquele ano.
 
-O Blog Nostalgia reúne textos sobre a trilogia clássica, *Mortal Kombat 4*, *Shaolin Monks* e *Deception*. As fontes consultadas para este verbete não estabelecem datas de distribuição brasileira ou níveis de popularidade local.
-
+A publicidade brasileira continuou a associar a franquia a consoles e produtos. Em 1995, anúncios e comerciais promoveram *Mortal Kombat II* e *Mortal Kombat 3*, inclusive em ofertas ligadas à compra de consoles. Esses materiais documentam estratégias de divulgação e a presença da série na imprensa especializada; não permitem inferir quantos jogos foram vendidos ou quantos brasileiros os jogaram.
 
 ## Fontes
 
-- [Mortal Kombat: site oficial de 30 anos, em português](https://mk30.mortalkombat.com/pt-br)
-- [Ed Boon: bastidores da criação de Mortal Kombat, PlayStation.Blog Brasil (2022)](https://blog.br.playstation.com/?p=94052)
+- [Mortal Kombat — site oficial de 30 anos](https://mk30.mortalkombat.com/pt-br), cronologia institucional da franquia.
+- [Ed Boon fala sobre a criação de Mortal Kombat — PlayStation Blog Brasil](https://blog.br.playstation.com/?p=94052), entrevista com um dos cocriadores.
+- [Propagandas de Mortal Kombat no Brasil — GameAds](https://gameads.com.br/propagandas-mortal-kombat-brasil/), acervo comentado de anúncios impressos e comerciais brasileiros.
