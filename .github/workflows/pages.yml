@@ -41,9 +41,8 @@ jobs:
       - run: npm run check
       - run: npm test
       - run: npm run build:root
-      - run: npm run build:project
         env:
-          ASTRO_SITE: ${{ steps.pages.outputs.origin }}
+          ASTRO_SITE: https://wiki.mooon.com.br
       - run: npm run export
       - run: npm run restore:check
       - name: Empacotar o site
