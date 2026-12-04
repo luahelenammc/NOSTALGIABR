@@ -1,0 +1,18 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  sourceTitle: string;
+  sourceUrl: string;
+  year: string;
+}
+
+const { src, alt, width, height, sourceTitle, sourceUrl, year } = Astro.props;
+---
+
+<figure class="article-cover" data-pagefind-ignore>
+  <img src={src} alt={alt} width={width} height={height} loading="eager" decoding="async" fetchpriority="high" />
+  <figcaption>Imagem de referência publicada no Blog Nostalgia: <a href={sourceUrl} rel="external">{sourceTitle}</a> ({year}).</figcaption>
+</figure>

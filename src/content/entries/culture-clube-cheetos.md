@@ -17,6 +17,12 @@ source_refs:
   - "https://zinios.com.br/cliente/cheetos/"
 blog_refs:
   - "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html"
+post_cover:
+  file: "club-cheetos-2003.webp"
+  alt: "Tela do jogo Clube Cheetos com avatar de jogador"
+  source: https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html
+  width: 577
+  height: 365
 related_ids: ["culture-brindes-colecionismo"]
 media_refs: []
 legacy_redirects: []

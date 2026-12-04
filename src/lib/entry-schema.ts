@@ -57,6 +57,13 @@ export const entrySchema = z.strictObject({
   reviewed_by: z.array(label).default([]),
   source_refs: z.array(webUrl).min(1),
   blog_refs: z.array(blogUrl).default([]),
+  post_cover: z.strictObject({
+    file: z.string().regex(/^[a-z0-9-]+\.webp$/),
+    alt: z.string().trim().min(10),
+    source: blogUrl,
+    width: z.number().int().positive(),
+    height: z.number().int().positive(),
+  }).optional(),
   related_ids: z.array(identifier).default([]),
   media_refs: z.array(webUrl).default([]),
   legacy_redirects: z.array(identifier).default([]),
@@ -64,4 +71,7 @@ export const entrySchema = z.strictObject({
   gaps: z.array(label).default([]),
 }).refine(({ period_start, period_end }) => (
   period_start === undefined || period_end === undefined || period_start <= period_end
-), { path: ["period_end"], message: "O ano final precisa ser igual ou posterior ao ano inicial." });
+), { path: ["period_end"], message: "O ano final precisa ser igual ou posterior ao ano inicial." })
+.refine(({ blog_refs, post_cover }) => (
+  post_cover === undefined || blog_refs.includes(post_cover.source)
+), { path: ["post_cover", "source"], message: "A capa precisa corresponder a um post citado em blog_refs." });

@@ -18,6 +18,12 @@ source_refs:
   - "https://www.newgrounds.com/portal/view/104298"
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html
+post_cover:
+  file: "crypt-raider-2003.webp"
+  alt: "Tela de Crypt Raider com corredor de pedra e HUD"
+  source: https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html
+  width: 543
+  height: 394
 related_ids: ["games-lan-house", "games-brazil-history"]
 media_refs: []
 legacy_redirects: []

@@ -36,6 +36,12 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2025/06/the-sims-1-makin-magic.html
   - https://nostalgia.mooon.com.br/2025/01/the-sims-2.html
   - https://nostalgia.mooon.com.br/2025/04/the-sims-3.html
+post_cover:
+  file: "the-sims-1.webp"
+  alt: "Tela de The Sims 1 com personagens e casa"
+  source: https://nostalgia.mooon.com.br/2023/10/thesims1.html
+  width: 800
+  height: 600
 related_ids: []
 media_refs: []
 legacy_redirects: []

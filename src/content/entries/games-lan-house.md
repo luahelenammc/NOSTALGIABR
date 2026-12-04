@@ -33,6 +33,12 @@ source_refs:
   - https://site.mppr.mp.br/crianca/Pagina/Lan-House
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html
+post_cover:
+  file: "historia-dos-videogames-no-brasil.webp"
+  alt: "Composição com consoles, controles e personagens de videogame"
+  source: https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html
+  width: 700
+  height: 456
 related_ids:
   - games-brazil-history
 media_refs: []

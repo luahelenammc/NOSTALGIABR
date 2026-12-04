@@ -19,6 +19,12 @@ source_refs:
   - "https://memoriaglobo.globo.com/entretenimento/novelas/o-beijo-do-vampiro/noticia/o-beijo-do-vampiro.ghtml"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/12/o-beijo-do-vampiro-2002.html
+post_cover:
+  file: "o-beijo-do-vampiro.webp"
+  alt: "Cena de O Beijo do Vampiro com marca Globoplay"
+  source: https://nostalgia.mooon.com.br/2024/12/o-beijo-do-vampiro-2002.html
+  width: 1280
+  height: 505
 related_ids: []
 media_refs: []
 legacy_redirects: []

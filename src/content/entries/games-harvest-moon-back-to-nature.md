@@ -33,6 +33,12 @@ source_refs:
   - "https://www.romhacking.net.br/index.php?topic=3559.0"
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html
+post_cover:
+  file: "harvest-moon-back-to-nature.webp"
+  alt: "Personagem entre plantações durante chuva"
+  source: https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html
+  width: 970
+  height: 655
 related_ids: []
 media_refs: []
 legacy_redirects: []

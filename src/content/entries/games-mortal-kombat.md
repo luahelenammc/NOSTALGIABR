@@ -34,6 +34,12 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2025/10/mortal-kombat-4-ps1.html
   - https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html
   - https://nostalgia.mooon.com.br/2023/09/mk-deception.html
+post_cover:
+  file: "mortal-kombat-trilogia-classica.webp"
+  alt: "Arte de Mortal Kombat com lutadores frente a frente"
+  source: https://nostalgia.mooon.com.br/2024/05/trilogiamk.html
+  width: 1280
+  height: 720
 related_ids: []
 media_refs: []
 legacy_redirects: []

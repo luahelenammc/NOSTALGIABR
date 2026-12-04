@@ -34,6 +34,12 @@ source_refs:
   - "https://blog.br.playstation.com/2012/12/11/classico-do-ps2-gta-san-andreas-ja-esta-disponivel-na-ps-store-br/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/01/gta-sa.html
+post_cover:
+  file: "gta-san-andreas.webp"
+  alt: "Composição de Grand Theft Auto: San Andreas com logotipo e personagens"
+  source: https://nostalgia.mooon.com.br/2024/01/gta-sa.html
+  width: 1200
+  height: 676
 related_ids: []
 media_refs: []
 legacy_redirects: []
