@@ -7,7 +7,7 @@ summary: "Jogo online gratuito de Pokémon que permite capturar, batalhar e troc
 type: work
 categories: ["jogo online", "RPG", "navegador"]
 portals: [games]
-tags: ["Pokémon", "MMO", "jogo de navegador", "Pokémon Crater"]
+tags: ["Pokémon", "jogo de navegador", "Pokémon Crater"]
 brazil_scope: "A autora do Blog Nostalgia registra uma lembrança individual de jogar Pokémon Crater em um celular com conexão 3G durante férias na praia; esse testemunho não demonstra alcance nacional nem se refere a uma experiência comprovada com Vortex."
 status: published
 updated: "2026-12-04"
