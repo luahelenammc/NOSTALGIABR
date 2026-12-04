@@ -22,13 +22,15 @@ if (sourcesHeading) {
     const before = content.slice(0, headingStart);
     const bibliography = content.slice(headingStart, listClose + 5);
     const after = content.slice(listClose + 5);
-    let number = 0;
+    let fallbackNumber = 0;
     const numbered = bibliography
-      .replace(/<h2\b([^>]*)>Fontes<\/h2>/i, '<h2$1 class="source-heading">Fontes</h2>')
-      .replace(/<ul\b([^>]*)>/i, '<ul$1 class="source-bibliography">')
-      .replace(/<li\b([^>]*)>/gi, (_item, attrs) => {
-        number += 1;
-        return `<li${attrs} id="source-reference-${number}" data-source-number="${number}">`;
+      .replace(/<h2\\b([^>]*)>Fontes<\\/h2>/i, '<h2$1 class="source-heading">Fontes</h2>')
+      .replace(/<ul\\b([^>]*)>/i, '<ul$1 class="source-bibliography">')
+      .replace(/<li\\b([^>]*)>([\\s\\S]*?)<\\/li>/gi, (_item, attrs, itemHtml) => {
+        fallbackNumber += 1;
+        const href = /<a\\b[^>]*href="([^"]+)"/i.exec(itemHtml)?.[1];
+        const sourceNumber = href ? citations.get(normalizeUrl(href)) ?? fallbackNumber : fallbackNumber;
+        return `<li${attrs} id="source-reference-${sourceNumber}" data-source-number="${sourceNumber}">${itemHtml}</li>`;
       });
     const cited = before.replace(/<a href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (anchor, href, _attributes, _label) => {
       const sourceNumber = citations.get(normalizeUrl(href));
