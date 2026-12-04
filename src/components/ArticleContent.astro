@@ -1,13 +1,43 @@
 ---
 interface Props {
   links: Map<string, string | undefined>;
+  citations: Map<string, number>;
 }
-const { links } = Astro.props;
-const html = await Astro.slots.render("default");
-const content = html.replace(/<a href="([a-z0-9-]+)\/?"([^>]*)>([\s\S]*?)<\/a>/g, (anchor, id, attributes, label) => {
+const { links, citations } = Astro.props;
+const rendered = await Astro.slots.render("default");
+let content = rendered.replace(/<a href="([a-z0-9-]+)\/?"([^>]*)>([\s\S]*?)<\/a>/g, (anchor, id, attributes, label) => {
   if (!links.has(id)) return anchor;
   const href = links.get(id);
   return href ? `<a href="${href}"${attributes}>${label}</a>` : label;
 });
+
+const normalizeUrl = (url: string) => url.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'");
+const sourcesHeading = /<h2\b([^>]*\bid="fontes"[^>]*)>Fontes<\/h2>/i.exec(content);
+if (sourcesHeading) {
+  const headingStart = sourcesHeading.index;
+  const listStart = content.indexOf("<ul", headingStart + sourcesHeading[0].length);
+  const listOpenEnd = listStart < 0 ? -1 : content.indexOf(">", listStart) + 1;
+  const listClose = listOpenEnd > 0 ? content.indexOf("</ul>", listOpenEnd) : -1;
+  if (listStart >= 0 && listOpenEnd > 0 && listClose >= 0) {
+    const before = content.slice(0, headingStart);
+    const bibliography = content.slice(headingStart, listClose + 5);
+    const after = content.slice(listClose + 5);
+    let number = 0;
+    const numbered = bibliography
+      .replace(/<h2\b([^>]*)>Fontes<\/h2>/i, '<h2$1 class="source-heading">Fontes</h2>')
+      .replace(/<ul\b([^>]*)>/i, '<ul$1 class="source-bibliography">')
+      .replace(/<li\b([^>]*)>/gi, (_item, attrs) => {
+        number += 1;
+        return `<li${attrs} id="source-reference-${number}" data-source-number="${number}">`;
+      });
+    const cited = before.replace(/<a href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (anchor, href, _attributes, _label) => {
+      const sourceNumber = citations.get(normalizeUrl(href));
+      return sourceNumber
+        ? `<sup class="source-citation"><a href="#source-reference-${sourceNumber}" aria-label="Fonte ${sourceNumber}">[${sourceNumber}]</a></sup>`
+        : anchor;
+    });
+    content = cited + numbered + after;
+  }
+}
 ---
 <div class="article-content" set:html={content} />

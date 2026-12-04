@@ -20,6 +20,7 @@ const { Content, headings } = await render(entry);
 const contents = headings.filter(({ depth }) => depth === 2 || depth === 3);
 const body = entry.body ?? "";
 const extraSources = [...new Set(data.source_refs)].filter((url) => !body.includes(`](${url})`));
+const citations = new Map(data.source_refs.map((url, index) => [url, index + 1]));
 const all = await getCollection("entries");
 const byId = new Map(all.filter((item) => item.data.status === "published").map((item) => [item.data.id, item]));
 const links = new Map<string, string | undefined>();
@@ -98,7 +99,7 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
         </div>
 
         <div class="article-main">
-          <ArticleContent links={links}><Content /></ArticleContent>
+          <ArticleContent links={links} citations={citations}><Content /></ArticleContent>
           <section class="article-credits" id="proveniencia">
             <h2>Proveniência</h2>
             <h3>Recorte brasileiro</h3>
