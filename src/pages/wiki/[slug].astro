@@ -20,7 +20,8 @@ const { Content, headings } = await render(entry);
 const contents = headings.filter(({ depth }) => depth === 2 || depth === 3);
 const body = entry.body ?? "";
 const extraSources = [...new Set(data.source_refs)].filter((url) => !body.includes(`](${url})`));
-const citations = new Map(data.source_refs.map((url, index) => [url, index + 1]));
+const citationReferences = [...data.source_refs, ...data.blog_refs.filter((url) => !data.source_refs.includes(url))];
+const citations = new Map(citationReferences.map((url, index) => [url, index + 1]));
 const all = await getCollection("entries");
 const byId = new Map(all.filter((item) => item.data.status === "published").map((item) => [item.data.id, item]));
 const links = new Map<string, string | undefined>();
@@ -108,12 +109,13 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
               <>
                 <h3>Textos do Blog Nostalgia</h3>
                 <ul class="article-blog-sources">
-                  {blogSources.map((source) => (
-                    <li>
+                  {blogSources.map((source, index) => {\n                    const sourceNumber = citations.get(source.canonical_url);\n                    return (
+                    <li id={sourceNumber && !data.source_refs.includes(source.canonical_url) ? `source-reference-${sourceNumber}` : undefined} data-source-number={sourceNumber && !data.source_refs.includes(source.canonical_url) ? sourceNumber : undefined}>
                       <a href={source.canonical_url} rel="external">{source.title} <span class="link-icon" aria-hidden="true">↗</span></a>
                       <small>Lua Helena · <time datetime={source.published_at}>{source.published_at.slice(0, 4)}</time></small>
                     </li>
-                  ))}
+                    );
+                  })}
                 </ul>
               </>
             )}
@@ -126,7 +128,10 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
             {extraSources.length > 0 && (
               <div data-pagefind-ignore>
                 <h3>Outras fontes consultadas</h3>
-                <ul>{extraSources.map((source) => <li><a href={source} rel="external">{source}</a></li>)}</ul>
+                <ul class="article-extra-sources">{extraSources.map((source) => {
+                  const sourceNumber = citations.get(source);
+                  return <li id={sourceNumber ? `source-reference-${sourceNumber}` : undefined} data-source-number={sourceNumber}><a class="source-citation" href={`#source-reference-${sourceNumber}`} aria-label={`Fonte ${sourceNumber}`}>[{sourceNumber}]</a> <a href={source} rel="external">{source}</a></li>;
+                })}</ul>
               </div>
             )}
           </section>
