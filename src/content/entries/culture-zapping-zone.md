@@ -20,8 +20,7 @@ source_refs:
   - "https://tangerina.uol.com.br/por-onde-anda/rafael-baronesi-zapping-zone-entrevista/"
 blog_refs: []
 related_ids: ["culture-ra-tim-bum"]
-media_refs:
-  - "../../assets/media/zapping-zone-disney-channel-brasil.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -29,10 +28,6 @@ gaps:
 ---
 
 *Zapping Zone* foi uma atração juvenil do Disney Channel que ganhou versão brasileira em 2001. Apresentadores em estúdio chamavam séries e desenhos, conduziam brincadeiras e convidavam o público a participar. O programa funcionava como faixa de programação e, ao mesmo tempo, como o lugar para onde o espectador voltava entre duas histórias.
-
-![Comparação entre a fase brasileira inicial de 2001, apresentada como ao vivo, e a fase lembrada por Rafael Baronesi entre 2004 e 2009, gravada na Argentina.](../../assets/media/zapping-zone-disney-channel-brasil.svg)
-
-*Ilustração editorial original que compara duas fases documentadas; não reconstitui cenário nem transmissão. Baseada em [cobertura do lançamento — Folha Online](https://www1.folha.uol.com.br/folha/ilustrada/ult90u12403.shtml); [entrevista com Rafael Baronesi — Tangerina](https://tangerina.uol.com.br/por-onde-anda/rafael-baronesi-zapping-zone-entrevista/).*
 
 ## Das chamadas ao estúdio ao vivo
 

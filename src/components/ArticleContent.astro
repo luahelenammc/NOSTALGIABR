@@ -11,9 +11,6 @@ let content = rendered.replace(/<a href="([a-z0-9-]+)\/?"([^>]*)>([\s\S]*?)<\/a>
   return href ? '<a href="' + href + '"' + attributes + '>' + label + '</a>' : label;
 });
 
-content = content.replace(/<p>(<img\b[^>]*>)<\/p>\s*<p><em>([\s\S]*?)<\/em><\/p>/g,
-  '<figure class="article-figure">$1<figcaption>$2<span class="figure-scroll-hint">Diagrama amplo: deslize horizontalmente para explorar.</span></figcaption></figure>');
-
 const normalizeUrl = (url: string) => url.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'");
 const sourcesHeading = /<h2\b([^>]*\bid="fontes"[^>]*)>Fontes<\/h2>/i.exec(content);
 if (sourcesHeading) {

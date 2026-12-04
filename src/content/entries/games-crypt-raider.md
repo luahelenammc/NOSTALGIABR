@@ -19,8 +19,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html
 related_ids: ["games-lan-house", "games-brazil-history"]
-media_refs:
-  - "../../assets/media/games-crypt-raider.svg"
+media_refs: []
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -28,10 +27,6 @@ gaps:
 ---
 
 *Crypt Raider* é um jogo de quebra-cabeça para navegador publicado em 2003. Na página original do jogo no Newgrounds, atribuída à Miniclip, ele é apresentado como uma aventura de cem níveis nas pirâmides. A autora do Blog Nostalgia descreve a tarefa de mover esferas azuis até um portal enquanto Dr. Carter contorna pedras, bombas, inimigos, portas e chaves.
-
-![Sequência de resolução: observar a fase, planejar movimentos, lidar com chaves e obstáculos e alcançar o portal; senha permite retomar fases.](../../assets/media/games-crypt-raider.svg)
-
-*Ilustração editorial original das mecânicas descritas, sem reprodução do tabuleiro do jogo. Baseada em [Crypt Raider (2003) — Blog Nostalgia](https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html); [página do jogo no Newgrounds](https://www.newgrounds.com/portal/view/104298).*
 
 ## Um tabuleiro dentro da tumba
 

@@ -35,8 +35,7 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html
   - https://nostalgia.mooon.com.br/2023/09/mk-deception.html
 related_ids: []
-media_refs:
-  - "../../assets/media/games-mortal-kombat.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -44,10 +43,6 @@ gaps:
 ---
 
 *Mortal Kombat* é uma franquia de jogos de luta iniciada nos fliperamas em 1992. Criada por Ed Boon e John Tobias, combina lutas um contra um, artes marciais e fantasia entre reinos. A versão inicial usava imagens de atores digitalizadas para formar os lutadores. Arena, pose e som faziam parte da identificação de personagens como Liu Kang, Scorpion e Sub-Zero. Os Fatalities, golpes executados ao fim da luta, viraram uma assinatura e alimentaram disputas públicas sobre a representação da violência nos jogos.
-
-![Diagrama ramificado do eixo de luta de Mortal Kombat para duelo um contra um, exploração no modo Konquest e ação cooperativa em Shaolin Monks.](../../assets/media/games-mortal-kombat.svg)
-
-*Ilustração editorial original de formatos discutidos no verbete; o diagrama não sugere uma cronologia completa. Baseada em [Mortal Kombat — site oficial de 30 anos](https://mk30.mortalkombat.com/pt-br); [Mortal Kombat: Shaolin Monks — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html).*
 
 ## Das imagens digitalizadas aos polígonos
 

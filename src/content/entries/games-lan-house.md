@@ -35,8 +35,7 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html
 related_ids:
   - games-brazil-history
-media_refs:
-  - "../../assets/media/games-lan-house.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -45,10 +44,6 @@ gaps:
 ---
 
 Lan house é um estabelecimento que oferece acesso pago a computadores, normalmente por tempo de uso. Num mesmo salão, o cliente que chega para imprimir um trabalho pode ocupar a máquina ao lado de um grupo que veio jogar. No Brasil dos anos 2000, esse arranjo tornava possível usar a internet sem ter em casa um computador ou uma conexão própria.
-
-![Diagrama de um posto de lan house usado por tempo adquirido, ligado a navegação, mensagens, redes sociais, jogos em rede e impressão.](../../assets/media/games-lan-house.svg)
-
-*Ilustração editorial original dos usos descritos; não retrata um estabelecimento específico. A pesquisa TIC 2007 contextualiza locais de acesso público pago:  [TIC Domicílios 2007 — CETIC.br](https://cetic.br/media/docs/publicacoes/2/tic-2007.pdf).*
 
 ## O que havia do outro lado do balcão
 

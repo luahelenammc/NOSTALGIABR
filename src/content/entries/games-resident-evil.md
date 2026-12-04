@@ -19,8 +19,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html
 related_ids: []
-media_refs:
-  - "../../assets/media/games-resident-evil.svg"
+media_refs: []
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -28,10 +27,6 @@ gaps:
 ---
 
 *Resident Evil* é um jogo de terror e sobrevivência lançado pela Capcom em 1996. A empresa descreve a série como centrada num cenário de *survival horror*, em que o jogador tenta escapar de uma situação ameaçadora. No primeiro jogo, a investigação leva os integrantes da equipe S.T.A.R.S. a uma mansão isolada, cenário que combina exploração, perigos e portas que dependem da resolução de enigmas.
-
-![Ciclo de jogo esquemático: explorar ambientes, escolher itens limitados, resolver enigmas para avançar e salvar o progresso em uma máquina de escrever.](../../assets/media/games-resident-evil.svg)
-
-*Ilustração editorial original do ciclo de exploração descrito; não é planta da mansão nem imagem do jogo. Baseada em [Resident Evil 1 (PS1) — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html); [Resident Evil Portal — Capcom](https://game.capcom.com/residentevil/en/).*
 
 ## Espaço, risco e recursos
 
