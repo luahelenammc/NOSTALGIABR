@@ -24,7 +24,8 @@ source_refs:
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html"
 related_ids: []
-media_refs: []
+media_refs:
+  - "../../assets/media/os-padrinhos-magicos-fox-kids-brasil.svg"
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -32,6 +33,10 @@ gaps:
 ---
 
 *Os Padrinhos Mágicos* (*The Fairly OddParents*) é uma série animada criada por Butch Hartman. Timmy Turner, de dez anos, vive em Dimmsdale e tem dois padrinhos fadas, Cosmo e Wanda. Eles podem atender a seus desejos contanto que obedeçam às regras da magia e não sejam descobertos. Antes de estrear como série para a Nickelodeon em 2001, a ideia apareceu em curtas da antologia *Oh Yeah! Cartoons*.
+
+![Ciclo esquemático ligando o pedido de Timmy, a magia de Cosmo e Wanda sob regras e os efeitos que motivam rever o desejo.](../../assets/media/os-padrinhos-magicos-fox-kids-brasil.svg)
+
+*Ilustração editorial original das regras narrativas gerais; não retrata personagens nem uma cena. Baseada em [The Fairly OddParents — Frederator Studios](https://frederatorstudios.com/shows/the-fairly-oddparents/); [Os Padrinhos Mágicos — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html).*
 
 ## Um desejo funciona melhor na teoria
 

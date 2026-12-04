@@ -34,7 +34,8 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html
 related_ids: []
-media_refs: []
+media_refs:
+  - "../../assets/media/games-harvest-moon-back-to-nature.svg"
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -43,6 +44,10 @@ gaps:
 ---
 
 *Harvest Moon: Back to Nature* é um jogo de simulação de fazenda desenvolvido pela Victor Interactive Software para PlayStation. Lançado no Japão em 1999 e na América do Norte em 2000, começa com o retorno do protagonista à propriedade do avô. O terreno está tomado por detritos e mato. Ele tem três anos para pôr a fazenda de pé e também precisa conhecer a vila que a cerca.
+
+![Ciclo das quatro estações com mudança de cultivos e paisagem; a chuva reduz a rega, enquanto o relógio do dia continua avançando.](../../assets/media/games-harvest-moon-back-to-nature.svg)
+
+*Ilustração editorial original do ciclo sazonal; não identifica culturas específicas por estação. Chuva e passagem do tempo descritas em [Harvest Moon: Back to Nature — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html).*
 
 ## O relógio não espera a colheita
 

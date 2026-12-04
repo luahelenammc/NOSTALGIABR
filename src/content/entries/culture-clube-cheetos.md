@@ -18,7 +18,8 @@ source_refs:
 blog_refs:
   - "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html"
 related_ids: ["culture-brindes-colecionismo"]
-media_refs: []
+media_refs:
+  - "../../assets/media/clube-cheetos-vestigios-publicos.svg"
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -27,6 +28,10 @@ gaps:
 ---
 
 Clube Cheetos foi um mundo virtual infantil criado para a marca Cheetos no Brasil, no começo dos anos 2000. A proposta ia além de um jogo de navegador: cada visitante entraria com um personagem, circularia entre ambientes e poderia conversar ou brincar com outras crianças. Em vez de funcionar apenas como anúncio, o site convidava a permanecer num espaço que carregava a aparência e os personagens da marca.
+
+![Esquema de quatro elementos do Clube Cheetos: embalagem como convite, avatar, salas e jogos; não reproduz uma tela recuperada.](../../assets/media/clube-cheetos-vestigios-publicos.svg)
+
+*Ilustração editorial original do conceito descrito nas fontes; não é interface recuperada nem captura do site. Baseada em [portfólio Cheetos da Zinios](https://zinios.com.br/cliente/cheetos/); [Clube Cheetos (2003) — Blog Nostalgia](https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html).*
 
 ## Salas, jogos e a entrada pela embalagem
 

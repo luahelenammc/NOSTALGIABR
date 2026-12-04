@@ -20,13 +20,18 @@ source_refs:
 blog_refs:
   - "https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html"
 related_ids: ["culture-clube-cheetos"]
-media_refs: []
+media_refs:
+  - "../../assets/media/brindes-colecionaveis-memoria-material.svg"
 legacy_redirects: []
 revision: "5"
 gaps: []
 ---
 
 Brindes colecionáveis são objetos distribuídos em promoções, geralmente junto a um produto e como parte de uma série. Podem ser figurinhas de papel, discos ilustrados, como os tazos, ou pequenas miniaturas. O que transforma a peça avulsa em parte de uma coleção é a existência de outras para procurar. Um número, um personagem ou o espaço vazio no álbum indicam o que ainda falta.
+
+![Diagrama em ciclo mostrando como a peça avulsa é identificada, repetidos circulam por troca e itens passam a compor uma coleção.](../../assets/media/brindes-colecionaveis-memoria-material.svg)
+
+*Ilustração editorial original: circuito possível de colecionismo, não registro histórico nem sequência obrigatória. Baseada em [pesquisa da Universidade Federal do Paraná sobre figurinhas promocionais](https://acervodigital.ufpr.br/xmlui/handle/1884/91925).*
 
 ## Abrir, conferir e trocar
 

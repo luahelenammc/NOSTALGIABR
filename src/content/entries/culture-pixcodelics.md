@@ -19,7 +19,8 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html
 related_ids: ["culture-zapping-zone", "games-brazil-history"]
-media_refs: []
+media_refs:
+  - "../../assets/media/culture-pixcodelics.svg"
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -27,6 +28,10 @@ gaps:
 ---
 
 *Pixcodelics* é uma série brasileira de animação em CGI criada por Marco Alemar e Caio Mário Paes de Andrade. O site do criador registra a estreia no Cartoon Network América Latina em 13 de agosto de 2005. Na série, a internet aparece como um lugar ficcional: Lowpolys, cidade digital onde Pix, Nerd, Hack e Mary Chat enfrentam os planos do Dr. Ping e de seu assistente, Katslock.
+
+![Mapa de relações textual: Lowpolys é a cidade digital onde Pix, Nerd, Hack e Mary Chat enfrentam os planos de Dr. Ping e Katslock.](../../assets/media/culture-pixcodelics.svg)
+
+*Ilustração editorial original de relações narrativas; não inclui personagens desenhados. Baseada no registro do criador [Pixcodelics — Marco Alemar](https://www.marcoalemar.com/posts/Pixcodelics/index.htm).*
 
 ## Uma cidade feita de linguagem digital
 

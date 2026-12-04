@@ -19,7 +19,8 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/02/super-mario-world.html
 related_ids: ["games-brazil-history", "games-lan-house"]
-media_refs: []
+media_refs:
+  - "../../assets/media/games-super-mario-world.svg"
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -27,6 +28,10 @@ gaps:
 ---
 
 *Super Mario World* é um jogo de plataforma lançado para o Super Nintendo em 1990. A Nintendo o identifica como título de lançamento do console e como a estreia de Yoshi na série *Mario*. A jornada combina fases de travessia com um mapa que permite retornar a áreas anteriores e descobrir caminhos alternativos.
+
+![Diagrama ramificado, sem copiar o mapa do jogo: uma fase pode abrir uma rota comum ou, por saída alternativa, revelar outro caminho; Yoshi é uma opção de travessia.](../../assets/media/games-super-mario-world.svg)
+
+*Ilustração editorial original de relações de progressão; não é mapa de nível nem reprodução do jogo. Baseada em [Super Mario World — Nintendo](https://www.nintendo.com/jp/character/mario/en/history/world/index.html).*
 
 ## Exploração por rotas e saídas
 

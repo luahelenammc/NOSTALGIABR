@@ -22,13 +22,18 @@ source_refs:
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html"
 related_ids: ["culture-ra-tim-bum"]
-media_refs: []
+media_refs:
+  - "../../assets/media/cade-o-leo-um-banho-de-aventura.svg"
 legacy_redirects: []
 revision: "5"
 gaps: []
 ---
 
 *Um Banho de Aventura* é um especial infantil de Natal da TV Cultura, exibido em 1989. Júlio descobre que Léo, seu leão de pelúcia, foi para a lavanderia e desapareceu. O que começa como uma procura doméstica se transforma numa viagem: a lavanderia dá passagem à ilha de Melakunka. A pergunta da canção-tema ficou associada à obra, também lembrada como *Cadê o Léo?*.
+
+![Percurso narrativo esquemático: Léo vai à lavanderia, desaparece e Júlio segue a busca até a ilha de Melakunka.](../../assets/media/cade-o-leo-um-banho-de-aventura.svg)
+
+*Ilustração editorial original: percurso da narrativa, sem imagens do especial. Baseada no relato de [Cadê o Léo? — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html).*
 
 ## Uma lavanderia que termina numa ilha
 
