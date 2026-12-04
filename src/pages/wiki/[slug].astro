@@ -80,6 +80,16 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
         </div>
       </header>
 
+      {data.post_cover && coverSource && <ArticleCover
+        src={withBase(`images/post-covers/${data.post_cover.file}`)}
+        alt={data.post_cover.alt}
+        width={data.post_cover.width}
+        height={data.post_cover.height}
+        sourceTitle={coverSource.title}
+        sourceUrl={coverSource.canonical_url}
+        year={coverSource.published_at.slice(0, 4)}
+      />}
+
       <div class="article-grid">
         <div class="article-sidebar" data-pagefind-ignore>
           {contents.length > 0 && (
@@ -102,15 +112,6 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
         </div>
 
         <div class="article-main">
-          {data.post_cover && coverSource && <ArticleCover
-            src={withBase(`images/post-covers/${data.post_cover.file}`)}
-            alt={data.post_cover.alt}
-            width={data.post_cover.width}
-            height={data.post_cover.height}
-            sourceTitle={coverSource.title}
-            sourceUrl={coverSource.canonical_url}
-            year={coverSource.published_at.slice(0, 4)}
-          />}
           <ArticleContent links={links} citations={citations}><Content /></ArticleContent>
           <section class="article-credits" id="proveniencia">
             <h2>Proveniência</h2>
