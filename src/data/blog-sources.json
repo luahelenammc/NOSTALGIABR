@@ -519,9 +519,11 @@
         "Nostalgia",
         "Novela"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "culture-o-beijo-do-vampiro"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-1855303443407956509",
@@ -543,9 +545,11 @@
         "Simulação",
         "Windows"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "games-rollercoaster-tycoon"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-2194688066646638566",
@@ -562,9 +566,11 @@
         "PlayStation 1",
         "Violência"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "games-resident-evil"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3518124823133647130",
