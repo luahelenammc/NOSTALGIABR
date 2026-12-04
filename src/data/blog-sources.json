@@ -51,9 +51,11 @@
         "Surrealismo",
         "TV"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "culture-pixcodelics"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-3137256511971741275",
@@ -71,9 +73,11 @@
         "Navegador",
         "Nostalgia"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "games-crypt-raider"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-8592331480193716149",
