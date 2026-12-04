@@ -1362,3 +1362,135 @@ input[type="search"]:focus-visible, .read-size select:focus-visible {
     font-size: clamp(2.4rem, 8.2vw, 3.45rem);
   }
 }
+
+
+/* Theme-safe XP window materials. The classic blue title bars stay bright;
+   window interiors follow the selected light/dark palette so text never
+   inherits white over a fixed white surface. */
+:root {
+  --xp-window-top: #f9fcff;
+  --xp-window-bottom: #e8f4fe;
+  --xp-panel-top: #ffffff;
+  --xp-panel-bottom: #e8f3fc;
+  --xp-inset-top: #eff8ff;
+  --xp-inset-bottom: #d2e7f8;
+  --xp-control-top: #f5faff;
+  --xp-control-bottom: #e2effa;
+  --xp-quote-top: #fff8e5;
+  --xp-quote-bottom: #fffdf7;
+  --xp-breadcrumb: #345a7b;
+  --xp-breadcrumb-link: #145d9d;
+  --xp-sidebar-heading: #244c72;
+  --xp-border: #9ab8d3;
+}
+:root[data-theme="dark"] {
+  --xp-window-top: #29435f;
+  --xp-window-bottom: #203751;
+  --xp-panel-top: #263f59;
+  --xp-panel-bottom: #1c3046;
+  --xp-inset-top: #304d68;
+  --xp-inset-bottom: #263e57;
+  --xp-control-top: #2c4560;
+  --xp-control-bottom: #20364f;
+  --xp-quote-top: #4a432f;
+  --xp-quote-bottom: #2c3b4e;
+  --xp-breadcrumb: #c4d5e6;
+  --xp-breadcrumb-link: #a9d7fb;
+  --xp-sidebar-heading: #edf6ff;
+  --xp-border: #536f8d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --xp-window-top: #29435f;
+    --xp-window-bottom: #203751;
+    --xp-panel-top: #263f59;
+    --xp-panel-bottom: #1c3046;
+    --xp-inset-top: #304d68;
+    --xp-inset-bottom: #263e57;
+    --xp-control-top: #2c4560;
+    --xp-control-bottom: #20364f;
+    --xp-quote-top: #4a432f;
+    --xp-quote-bottom: #2c3b4e;
+    --xp-breadcrumb: #c4d5e6;
+    --xp-breadcrumb-link: #a9d7fb;
+    --xp-sidebar-heading: #edf6ff;
+    --xp-border: #536f8d;
+  }
+}
+
+/* The desktop wallpaper and window glass respond to the same theme tokens. */
+body {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse at 12% 0%, color-mix(in srgb, var(--desktop-sky) 30%, transparent), transparent 32rem),
+    radial-gradient(ellipse at 94% 12%, color-mix(in srgb, var(--teal) 12%, transparent), transparent 36rem),
+    linear-gradient(180deg, var(--desktop-sky) 0%, var(--paper) 48%, var(--desktop-horizon) 100%);
+}
+
+/* Light-theme values preserve the existing XP look; dark mode swaps only
+   window surfaces, borders and inherited colors, not the editorial fonts. */
+.hero, .page-intro {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-window-top), var(--xp-window-bottom));
+}
+.archive-docket {
+  border-color: var(--xp-border);
+  background: linear-gradient(160deg, var(--xp-window-top), var(--xp-inset-bottom));
+}
+.archive-docket h2 { color: var(--ink); }
+.docket-description { color: var(--archive-ink); }
+.section-block {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-window-top), var(--xp-window-bottom));
+}
+.portal-card, .entry-card, .contribute-card {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-panel-top), var(--xp-panel-bottom));
+  color: var(--ink);
+}
+.portal-card:hover, .entry-card:hover, .contribute-card:hover {
+  background: linear-gradient(180deg, var(--xp-inset-top), var(--xp-inset-bottom));
+}
+.entry-card .eyebrow {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-inset-top), var(--xp-inset-bottom));
+  color: var(--muted);
+}
+.article-shell { border-color: var(--xp-border); background: var(--xp-panel-bottom); }
+.article-grid { background: linear-gradient(180deg, var(--xp-panel-top), var(--xp-panel-bottom)); }
+.article-sidebar {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-inset-top), var(--xp-inset-bottom));
+}
+.article-sidebar summary {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-control-top), var(--xp-inset-bottom));
+  color: var(--xp-sidebar-heading);
+}
+.article-credits, .empty-state, .policy-callout, .source-tools, .search-panel {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-panel-top), var(--xp-panel-bottom));
+  color: var(--ink);
+}
+.article-content blockquote {
+  background: linear-gradient(90deg, var(--xp-quote-top), var(--xp-quote-bottom));
+  color: var(--ink);
+}
+.breadcrumbs { color: var(--xp-breadcrumb); }
+.breadcrumbs a { color: var(--xp-breadcrumb-link); }
+.breadcrumbs a:hover { color: var(--teal-strong); }
+.button-outline, .button-soft {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-control-top), var(--xp-control-bottom));
+  color: var(--ink);
+}
+.button-outline:hover, .button-soft:hover {
+  background: linear-gradient(180deg, var(--xp-inset-top), var(--xp-inset-bottom));
+  color: var(--teal-strong);
+}
+input[type="search"], .read-size select {
+  border-color: var(--xp-border);
+  background: linear-gradient(180deg, var(--xp-control-top), var(--xp-panel-top));
+  color: var(--ink);
+}
+input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
