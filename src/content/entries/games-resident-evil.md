@@ -18,6 +18,12 @@ source_refs:
   - "https://game.capcom.com/residentevil/en/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html
+post_cover:
+  file: "resident-evil-1-ps1.webp"
+  alt: "Hall de mansão com personagem em Resident Evil"
+  source: https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html
+  width: 320
+  height: 180
 related_ids: []
 media_refs: []
 legacy_redirects: []

@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import ArticleContent from "../../components/ArticleContent.astro";
+import ArticleCover from "../../components/ArticleCover.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
 import { blogSourceCatalog } from "../../lib/blog-source-catalog";
 import { portals } from "../../data/portals";
@@ -38,6 +39,7 @@ const blogSources = data.blog_refs.flatMap((url) => {
   const match = sourceMap.get(url);
   return match ? [match] : [];
 });
+const coverSource = data.post_cover && sourceMap.get(data.post_cover.source);
 const articlePortals = portals.filter((portal) => data.portals.includes(portal.id));
 const fileName = entry.filePath?.split("/").pop();
 const historyUrl = fileName && `https://github.com/luahelenammc/NOSTALGIABR/commits/main/src/content/entries/${encodeURIComponent(fileName)}`;
@@ -100,6 +102,15 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
         </div>
 
         <div class="article-main">
+          {data.post_cover && coverSource && <ArticleCover
+            src={withBase(`images/post-covers/${data.post_cover.file}`)}
+            alt={data.post_cover.alt}
+            width={data.post_cover.width}
+            height={data.post_cover.height}
+            sourceTitle={coverSource.title}
+            sourceUrl={coverSource.canonical_url}
+            year={coverSource.published_at.slice(0, 4)}
+          />}
           <ArticleContent links={links} citations={citations}><Content /></ArticleContent>
           <section class="article-credits" id="proveniencia">
             <h2>Proveniência</h2>

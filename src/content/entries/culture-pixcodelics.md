@@ -18,6 +18,12 @@ source_refs:
   - "https://www.marcoalemar.com/posts/Pixcodelics/index.htm"
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html
+post_cover:
+  file: "pixcodelics-2005.webp"
+  alt: "Logotipo de Pixcodelics com personagens sobre fundo laranja"
+  source: https://nostalgia.mooon.com.br/2026/06/pixcodelics-2005.html
+  width: 600
+  height: 256
 related_ids: ["culture-zapping-zone", "games-brazil-history"]
 media_refs: []
 legacy_redirects: []

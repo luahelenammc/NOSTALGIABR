@@ -18,6 +18,12 @@ source_refs:
   - "https://www.nintendo.com/jp/character/mario/en/history/world/index.html"
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/02/super-mario-world.html
+post_cover:
+  file: "super-mario-world.webp"
+  alt: "Mapa de fase nevada de Super Mario World"
+  source: https://nostalgia.mooon.com.br/2025/02/super-mario-world.html
+  width: 880
+  height: 637
 related_ids: ["games-brazil-history", "games-lan-house"]
 media_refs: []
 legacy_redirects: []

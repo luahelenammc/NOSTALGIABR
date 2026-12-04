@@ -23,6 +23,12 @@ source_refs:
   - "https://www1.folha.uol.com.br/fsp/ilustrad/fq0312200505.htm"
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html"
+post_cover:
+  file: "os-padrinhos-magicos.webp"
+  alt: "Timmy, Cosmo e Wanda em um barco roxo"
+  source: https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html
+  width: 1280
+  height: 720
 related_ids: []
 media_refs: []
 legacy_redirects: []

@@ -21,6 +21,12 @@ source_refs:
   - "https://m.folha.uol.com.br/folhinha/2015/02/1595821-fernando-meirelles-e-marcelo-tas-falam-sobre-os-25-anos-do-ra-tim-bum.shtml"
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html"
+post_cover:
+  file: "ra-tim-bum-1990.webp"
+  alt: "Logotipo de Rá-Tim-Bum sobre fundo xadrez"
+  source: https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html
+  width: 1279
+  height: 959
 related_ids: ["culture-cade-o-leo", "culture-zapping-zone"]
 media_refs: []
 legacy_redirects: []

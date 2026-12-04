@@ -36,6 +36,12 @@ source_refs:
   - https://www.nintendo.com/au/news-and-articles/the-complete-donkey-kong-country-series-on-nintendo-switch/
 blog_refs:
   - https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html
+post_cover:
+  file: "donkey-kong-country.webp"
+  alt: "Donkey Kong e personagens em arte tridimensional"
+  source: https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html
+  width: 640
+  height: 360
 related_ids: []
 media_refs: []
 legacy_redirects: []

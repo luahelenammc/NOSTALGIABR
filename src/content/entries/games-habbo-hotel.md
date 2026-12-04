@@ -35,6 +35,12 @@ source_refs:
   - "https://criancaeconsumo.org.br/nossa-atuacao/atuacao-juridica/acoes-juridicas/sulake-habbo-hotel/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html
+post_cover:
+  file: "habbo-hotel.webp"
+  alt: "Quarto pixelado do Habbo com piscina e mesas"
+  source: https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html
+  width: 656
+  height: 419
 related_ids: []
 media_refs: []
 legacy_redirects: []

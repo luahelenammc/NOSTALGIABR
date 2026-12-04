@@ -18,6 +18,12 @@ source_refs:
   - "https://www.chrissawyergames.com/info.htm"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/10/rollercoaster-tycoon-1-2.html
+post_cover:
+  file: "rollercoaster-tycoon-1-2.webp"
+  alt: "Vista isométrica de parque em RollerCoaster Tycoon"
+  source: https://nostalgia.mooon.com.br/2024/10/rollercoaster-tycoon-1-2.html
+  width: 1600
+  height: 902
 related_ids: ["games-the-sims", "games-lan-house"]
 media_refs: []
 legacy_redirects: []

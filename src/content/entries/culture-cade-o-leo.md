@@ -21,6 +21,12 @@ source_refs:
   - "https://seer.ufrgs.br/index.php/intexto/article/download/152783/100205#page=12"
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html"
+post_cover:
+  file: "cade-o-leo.webp"
+  alt: "Júlio ao lado de um fantoche em cena de Um Banho de Aventura"
+  source: https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html
+  width: 320
+  height: 180
 related_ids: ["culture-ra-tim-bum"]
 media_refs: []
 legacy_redirects: []

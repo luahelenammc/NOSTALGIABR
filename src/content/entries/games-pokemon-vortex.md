@@ -17,6 +17,12 @@ source_refs:
   - "https://www.pokemon-vortex.com/"
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/08/pokemon-vortex.html
+post_cover:
+  file: "pokemon-vortex.webp"
+  alt: "Logotipo Pokémon Vortex sobre mapa do jogo"
+  source: https://nostalgia.mooon.com.br/2024/08/pokemon-vortex.html
+  width: 1358
+  height: 758
 related_ids: ["games-habbo-hotel"]
 media_refs: []
 legacy_redirects: []

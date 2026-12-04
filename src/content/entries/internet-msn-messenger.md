@@ -18,6 +18,12 @@ source_refs:
   - "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/13761-asi-de-2005-para-2008-acesso-a-internet-aumenta-753"
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/01/msn-messenger.html
+post_cover:
+  file: "msn-messenger.webp"
+  alt: "Arte gráfica do MSN Messenger com pessoas e paisagem verde"
+  source: https://nostalgia.mooon.com.br/2026/01/msn-messenger.html
+  width: 831
+  height: 304
 related_ids: ["games-lan-house"]
 media_refs: []
 legacy_redirects: []
