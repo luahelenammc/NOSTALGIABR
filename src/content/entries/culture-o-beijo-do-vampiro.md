@@ -20,7 +20,8 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/12/o-beijo-do-vampiro-2002.html
 related_ids: []
-media_refs: []
+media_refs:
+  - "../../assets/media/culture-o-beijo-do-vampiro.svg"
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -28,6 +29,10 @@ gaps:
 ---
 
 *O Beijo do Vampiro* foi uma telenovela da TV Globo escrita por Antonio Calmon e exibida de 26 de agosto de 2002 a 3 de maio de 2003, às 19h. A história combina romance, comédia e fantasia sobrenatural: a personagem Lívia está ligada a uma vida passada como Cecília, enquanto o vampiro Bóris procura retomar esse vínculo no presente. A novela teve 215 capítulos.
+
+![Diagrama de relações com Bóris ao centro, ligado a Cecília no passado e a Lívia no presente.](../../assets/media/culture-o-beijo-do-vampiro.svg)
+
+*Ilustração editorial original das relações descritas pela fonte; não representa uma cena da novela. Baseada em [O Beijo do Vampiro — Memória Globo](https://memoriaglobo.globo.com/entretenimento/novelas/o-beijo-do-vampiro/noticia/o-beijo-do-vampiro.ghtml).*
 
 ## Maramores entre passado e presente
 

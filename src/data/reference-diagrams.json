@@ -1,0 +1,360 @@
+{
+  "edition": "2026-12-04",
+  "credit": "Diagramas vetoriais originais produzidos para esta edição da Wiki Nostalgia; não há autoria visual externa atribuída.",
+  "visual_sources": "Nenhuma imagem externa foi reutilizada. Os links por ativo são fontes de informação factual, não fontes visuais.",
+  "reuse_license": "A publicação nesta edição foi autorizada no handoff. Nenhuma licença ampla de reutilização é concedida; aplicam-se os avisos do repositório.",
+  "rights_policy": "Diagramas vetoriais originais produzidos para esta edição da Wiki Nostalgia. Não incorporam capturas, fotografias, logotipos, personagens desenhados ou arquivos visuais de terceiros. As fontes listadas sustentam os fatos representados; não são fontes de imagens. A publicação foi autorizada neste handoff. Nenhuma licença ampla de reutilização é concedida; aplicam-se os avisos do repositório.",
+  "assets": [
+    {
+      "entry_id": "culture-brindes-colecionismo",
+      "slug": "brindes-colecionaveis-memoria-material",
+      "title": "Do brinde avulso à coleção",
+      "alt": "Diagrama em ciclo mostrando como a peça avulsa é identificada, repetidos circulam por troca e itens passam a compor uma coleção.",
+      "kind": "cycle4",
+      "center": "A série dá sentido\na cada peça",
+      "nodes": [
+        ["PEÇA AVULSA", "Abre a embalagem e encontra-se um item."],
+        ["IDENTIFICAR", "Conferir número, série e repetidos."],
+        ["TROCAR", "Peças repetidas podem circular."],
+        ["COLECIONAR", "Completar, organizar ou brincar com a série."]
+      ],
+      "edges": [[0,1,""],[1,2,""],[2,3,""],[3,0,""]],
+      "caption": "Ilustração editorial original: circuito possível de colecionismo, não registro histórico nem sequência obrigatória. Baseada em",
+      "sources": [{"label":"pesquisa da Universidade Federal do Paraná sobre figurinhas promocionais","url":"https://acervodigital.ufpr.br/xmlui/handle/1884/91925"}]
+    },
+    {
+      "entry_id": "culture-cade-o-leo",
+      "slug": "cade-o-leo-um-banho-de-aventura",
+      "title": "Da lavanderia à ilha",
+      "alt": "Percurso narrativo esquemático: Léo vai à lavanderia, desaparece e Júlio segue a busca até a ilha de Melakunka.",
+      "kind": "row3",
+      "nodes": [
+        ["CASA", "Léo, o leão de pelúcia, vai à lavanderia."],
+        ["LAVANDERIA", "Júlio percebe o desaparecimento e começa a busca."],
+        ["MELAKUNKA", "A procura atravessa para uma ilha de aventura."]
+      ],
+      "edges": [[0,1,"desaparece"],[1,2,"a busca continua"]],
+      "caption": "Ilustração editorial original: percurso da narrativa, sem imagens do especial. Baseada no relato de",
+      "sources": [{"label":"Cadê o Léo? — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2025/10/cade-o-leo.html"}]
+    },
+    {
+      "entry_id": "culture-clube-cheetos",
+      "slug": "clube-cheetos-vestigios-publicos",
+      "title": "Acesso e atividades lembradas",
+      "alt": "Esquema de quatro elementos do Clube Cheetos: embalagem como convite, avatar, salas e jogos; não reproduz uma tela recuperada.",
+      "kind": "row4",
+      "nodes": [
+        ["EMBALAGEM", "Poderia convidar a entrar no clube."],
+        ["AVATAR", "Personagem usado para circular."],
+        ["SALAS", "Ambientes para explorar e conversar."],
+        ["JOGOS", "Atividades reunidas no mundo virtual."]
+      ],
+      "edges": [[0,1,"entrada"],[1,2,"circulação"],[2,3,"atividades"]],
+      "caption": "Ilustração editorial original do conceito descrito nas fontes; não é interface recuperada nem captura do site. Baseada em",
+      "sources": [{"label":"portfólio Cheetos da Zinios","url":"https://zinios.com.br/cliente/cheetos/"},{"label":"Clube Cheetos (2003) — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2026/09/clube-cheetos-2003.html"}]
+    },
+    {
+      "entry_id": "culture-o-beijo-do-vampiro",
+      "slug": "culture-o-beijo-do-vampiro",
+      "title": "Um vínculo entre duas vidas",
+      "alt": "Diagrama de relações com Bóris ao centro, ligado a Cecília no passado e a Lívia no presente.",
+      "kind": "hub3",
+      "nodes": [
+        ["BÓRIS", "Vampiro que tenta retomar o vínculo."],
+        ["CECÍLIA", "Vida passada de Lívia."],
+        ["LÍVIA", "Personagem no presente da trama."]
+      ],
+      "edges": [[0,1,"passado"],[0,2,"presente"]],
+      "caption": "Ilustração editorial original das relações descritas pela fonte; não representa uma cena da novela. Baseada em",
+      "sources": [{"label":"O Beijo do Vampiro — Memória Globo","url":"https://memoriaglobo.globo.com/entretenimento/novelas/o-beijo-do-vampiro/noticia/o-beijo-do-vampiro.ghtml"}]
+    },
+    {
+      "entry_id": "culture-os-padrinhos-magicos",
+      "slug": "os-padrinhos-magicos-fox-kids-brasil",
+      "title": "Desejo, regra e consequência",
+      "alt": "Ciclo esquemático ligando o pedido de Timmy, a magia de Cosmo e Wanda sob regras e os efeitos que motivam rever o desejo.",
+      "kind": "cycle3",
+      "center": "A magia atende\nao pedido; as regras\ncontinuam valendo",
+      "nodes": [
+        ["TIMMY", "Formula um desejo para resolver um problema."],
+        ["COSMO E WANDA", "Podem atender, sem serem descobertos."],
+        ["RESULTADO", "A solução literal pode sair do controle."]
+      ],
+      "edges": [[0,1,"pedido"],[1,2,"efeito"],[2,0,"reavaliar"]],
+      "caption": "Ilustração editorial original das regras narrativas gerais; não retrata personagens nem uma cena. Baseada em",
+      "sources": [{"label":"The Fairly OddParents — Frederator Studios","url":"https://frederatorstudios.com/shows/the-fairly-oddparents/"},{"label":"Os Padrinhos Mágicos — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2025/10/os-padrinhos-magicos.html"}]
+    },
+    {
+      "entry_id": "culture-pixcodelics",
+      "slug": "culture-pixcodelics",
+      "title": "Lowpolys e seus personagens",
+      "alt": "Mapa de relações textual: Lowpolys é a cidade digital onde Pix, Nerd, Hack e Mary Chat enfrentam os planos de Dr. Ping e Katslock.",
+      "kind": "branch4",
+      "nodes": [
+        ["LOWPOLYS", "Cidade digital da série."],
+        ["PIX · NERD", "Personagens que vivem a aventura."],
+        ["HACK · MARY CHAT", "Personagens ligados à linguagem da rede."],
+        ["DR. PING · KATSCLOCK", "Planos que os protagonistas enfrentam."]
+      ],
+      "edges": [[0,1,"habitantes"],[0,2,"habitantes"],[0,3,"conflito"]],
+      "caption": "Ilustração editorial original de relações narrativas; não inclui personagens desenhados. Baseada no registro do criador",
+      "sources": [{"label":"Pixcodelics — Marco Alemar","url":"https://www.marcoalemar.com/posts/Pixcodelics/index.htm"}]
+    },
+    {
+      "entry_id": "culture-ra-tim-bum",
+      "slug": "ra-tim-bum-formato-em-quadros",
+      "title": "Abertura, quadros e encerramento",
+      "alt": "Faixa esquemática do formato: uma família abre o programa, quadros independentes variam o assunto e a família volta no encerramento.",
+      "kind": "rail6",
+      "nodes": [
+        ["ABERTURA", "Família diante da televisão."],
+        ["ENIGMA", "Pistas e pergunta."],
+        ["COMO SE FAZ?", "Curiosidade sobre um objeto ou processo."],
+        ["JORNAL", "Paródia de telejornal infantil."],
+        ["OUTROS QUADROS", "Personagens, aulas, música e humor."],
+        ["ENCERRAMENTO", "A família volta ao fim."]
+      ],
+      "edges": [[0,1,"entre"],[1,2,"quadros variados"],[2,3,""],[3,4,""],[4,5,""]],
+      "caption": "Ilustração editorial original do formato em quadros; os exemplos não reproduzem imagens da série. Baseada em",
+      "sources": [{"label":"Almanaque infantojuvenil — TV Cultura","url":"https://assets.tvcultura.com.br/upload/tvcultura/acontece/20190607180356_almanaque-infantojuvenil.pdf#page=12"}]
+    },
+    {
+      "entry_id": "culture-zapping-zone",
+      "slug": "zapping-zone-disney-channel-brasil",
+      "title": "Duas rotinas de produção",
+      "alt": "Comparação entre a fase brasileira inicial de 2001, apresentada como ao vivo, e a fase lembrada por Rafael Baronesi entre 2004 e 2009, gravada na Argentina.",
+      "kind": "compare2",
+      "nodes": [
+        ["2001 · INÍCIO BRASILEIRO", "Produção local anunciada como ao vivo; estúdio, chamadas e participação."],
+        ["2004–2009 · FASE BARONESI", "O apresentador recorda gravações na Argentina, feitas em sequência."]
+      ],
+      "edges": [[0,1,"mudança de rotina"]],
+      "caption": "Ilustração editorial original que compara duas fases documentadas; não reconstitui cenário nem transmissão. Baseada em",
+      "sources": [{"label":"cobertura do lançamento — Folha Online","url":"https://www1.folha.uol.com.br/folha/ilustrada/ult90u12403.shtml"},{"label":"entrevista com Rafael Baronesi — Tangerina","url":"https://tangerina.uol.com.br/por-onde-anda/rafael-baronesi-zapping-zone-entrevista/"}]
+    },
+    {
+      "entry_id": "games-crypt-raider",
+      "slug": "games-crypt-raider",
+      "title": "Ler o tabuleiro antes de agir",
+      "alt": "Sequência de resolução: observar a fase, planejar movimentos, lidar com chaves e obstáculos e alcançar o portal; senha permite retomar fases.",
+      "kind": "row4",
+      "nodes": [
+        ["OBSERVAR", "Posição de esferas, portas e perigos."],
+        ["PLANEJAR", "Antecipar o resultado de cada movimento."],
+        ["MOVER", "Chave abre porta; bomba pode alterar o caminho."],
+        ["PORTAL", "Alcançar a saída e guardar a senha de progresso."]
+      ],
+      "edges": [[0,1,""],[1,2,""],[2,3,""]],
+      "caption": "Ilustração editorial original das mecânicas descritas, sem reprodução do tabuleiro do jogo. Baseada em",
+      "sources": [{"label":"Crypt Raider (2003) — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2026/03/crypt-raider-2003.html"},{"label":"página do jogo no Newgrounds","url":"https://www.newgrounds.com/portal/view/104298"}]
+    },
+    {
+      "entry_id": "games-donkey-kong-country",
+      "slug": "games-donkey-kong-country",
+      "title": "Do modelo 3D ao sprite no SNES",
+      "alt": "Pipeline gráfico descrito para Donkey Kong Country: objetos modelados em 3D, imagens renderizadas, convertidas em sprites e exibidas como jogo bidimensional no SNES.",
+      "kind": "row4",
+      "nodes": [
+        ["MODELAR", "Personagens e objetos em três dimensões."],
+        ["RENDERIZAR", "Produzir imagens a partir dos modelos."],
+        ["CONVERTER", "Preparar imagens como sprites."],
+        ["EXIBIR", "Fases bidimensionais no Super Nintendo."]
+      ],
+      "edges": [[0,1,"imagem"],[1,2,"sprite"],[2,3,"no console"]],
+      "caption": "Ilustração editorial original do processo gráfico descrito; não contém sprites ou personagens do jogo. Baseada em",
+      "sources": [{"label":"história da Nintendo e da técnica ACM — Nintendo","url":"https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html"}]
+    },
+    {
+      "entry_id": "games-gta-san-andreas",
+      "slug": "games-gta-san-andreas",
+      "title": "Três referências urbanas no estado ficcional",
+      "alt": "Relação esquemática, sem escala geográfica: Los Santos remete a Los Angeles, San Fierro a San Francisco e Las Venturas a Las Vegas.",
+      "kind": "row3",
+      "nodes": [
+        ["LOS SANTOS", "Referência: Los Angeles."],
+        ["SAN FIERRO", "Referência: San Francisco."],
+        ["LAS VENTURAS", "Referência: Las Vegas."]
+      ],
+      "edges": [[0,1,"estradas e áreas intermediárias"],[1,2,"percurso pelo estado"]],
+      "caption": "Ilustração editorial original de relações entre cidades; não é mapa, não está em escala e não reproduz o jogo. Baseada em",
+      "sources": [{"label":"Grand Theft Auto: San Andreas — Rockstar Games","url":"https://www.rockstargames.com/games/sanandreas"}]
+    },
+    {
+      "entry_id": "games-habbo-hotel",
+      "slug": "games-habbo-hotel",
+      "title": "Espaços e atividades do hotel",
+      "alt": "Diagrama de um mundo social: avatar circula entre salas públicas e quartos de usuários; mobis podem decorar e também servir a jogos improvisados.",
+      "kind": "hub4",
+      "nodes": [
+        ["HABBO", "Mundo social acessado por avatar."],
+        ["SALAS PÚBLICAS", "Pontos de encontro mantidos pela equipe."],
+        ["QUARTOS", "Espaços de usuários com diferentes usos."],
+        ["MOBIS E JOGOS", "Móveis decoram, circulam e podem virar regra de jogo."]
+      ],
+      "edges": [[0,1,"visitar"],[0,2,"criar"],[2,3,"organizar"]],
+      "caption": "Ilustração editorial original de relações funcionais; não reproduz o hotel, a interface nem pixel art de terceiros. Baseada em",
+      "sources": [{"label":"tipos de jogos e competições — Habbo","url":"https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos"},{"label":"Habbo Hotel — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html"}]
+    },
+    {
+      "entry_id": "games-harvest-moon-back-to-nature",
+      "slug": "games-harvest-moon-back-to-nature",
+      "title": "Calendário e tarefas da fazenda",
+      "alt": "Ciclo das quatro estações com mudança de cultivos e paisagem; a chuva reduz a rega, enquanto o relógio do dia continua avançando.",
+      "kind": "cycle4",
+      "center": "O calendário muda\no que cabe no dia",
+      "nodes": [
+        ["PRIMAVERA", "A estação altera cultivos disponíveis."],
+        ["VERÃO", "Paisagem e rotina seguem o calendário."],
+        ["OUTONO", "Cultivos, vila e tarefas disputam tempo."],
+        ["INVERNO", "A mudança de estação altera a fazenda."]
+      ],
+      "edges": [[0,1,""],[1,2,""],[2,3,""],[3,0,"novo ciclo"]],
+      "caption": "Ilustração editorial original do ciclo sazonal; não identifica culturas específicas por estação. Chuva e passagem do tempo descritas em",
+      "sources": [{"label":"Harvest Moon: Back to Nature — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2025/01/harvest-moon-back-to-nature.html"}]
+    },
+    {
+      "entry_id": "games-brazil-history",
+      "slug": "games-brazil-history",
+      "title": "Modos de acesso ao videogame no Brasil",
+      "alt": "Linha de formas de acesso descritas no verbete: modos fixos no Telejogo, cartuchos, locadoras e fliperamas, depois computadores compartilhados em lan houses.",
+      "kind": "rail4",
+      "nodes": [
+        ["TELEJOGO", "Modos de jogo vinham no aparelho."],
+        ["CARTUCHOS", "Trocar o jogo sem trocar o console."],
+        ["LOCADORA · FLIPERAMA", "Fita por dias ou partida por ficha."],
+        ["LAN HOUSE", "Computador conectado usado por tempo."]
+      ],
+      "edges": [[0,1,""],[1,2,""],[2,3,"" ]],
+      "caption": "Ilustração editorial original dos caminhos de acesso mencionados no verbete; as práticas coexistiram e variaram por região. Baseada em",
+      "sources": [{"label":"registro do Telejogo — Museu da Tecnologia do IFSP","url":"https://museutec.ti.srt.ifsp.edu.br/acervo/jogos/j01.html"},{"label":"A história dos videogames no Brasil — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html"}]
+    },
+    {
+      "entry_id": "games-lan-house",
+      "slug": "games-lan-house",
+      "title": "Um computador, vários usos",
+      "alt": "Diagrama de um posto de lan house usado por tempo adquirido, ligado a navegação, mensagens, redes sociais, jogos em rede e impressão.",
+      "kind": "hub4",
+      "nodes": [
+        ["POSTO COMPARTILHADO", "Computador e conexão usados pelo tempo pago."],
+        ["NAVEGAR", "Pesquisar e acessar a internet."],
+        ["CONVERSAR", "Mensagens e redes sociais."],
+        ["JOGAR · IMPRIMIR", "Partidas em rede e tarefas de impressão."]
+      ],
+      "edges": [[0,1,"uso"],[0,2,"uso"],[0,3,"uso"]],
+      "caption": "Ilustração editorial original dos usos descritos; não retrata um estabelecimento específico. A pesquisa TIC 2007 contextualiza locais de acesso público pago: ",
+      "sources": [{"label":"TIC Domicílios 2007 — CETIC.br","url":"https://cetic.br/media/docs/publicacoes/2/tic-2007.pdf"}]
+    },
+    {
+      "entry_id": "games-mortal-kombat",
+      "slug": "games-mortal-kombat",
+      "title": "Três estruturas de jogo na franquia",
+      "alt": "Diagrama ramificado do eixo de luta de Mortal Kombat para duelo um contra um, exploração no modo Konquest e ação cooperativa em Shaolin Monks.",
+      "kind": "branch3",
+      "nodes": [
+        ["MORTAL KOMBAT", "Franquia iniciada como jogo de luta."],
+        ["DUELAR", "Combate um contra um em arenas."],
+        ["EXPLORAR", "Konquest em Deception amplia a circulação pelos reinos."],
+        ["COOPERAR", "Shaolin Monks organiza ação para dois jogadores."]
+      ],
+      "edges": [[0,1,""],[0,2,""],[0,3,""]],
+      "caption": "Ilustração editorial original de formatos discutidos no verbete; o diagrama não sugere uma cronologia completa. Baseada em",
+      "sources": [{"label":"Mortal Kombat — site oficial de 30 anos","url":"https://mk30.mortalkombat.com/pt-br"},{"label":"Mortal Kombat: Shaolin Monks — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2024/12/mortal-kombat-shaolin-monks.html"}]
+    },
+    {
+      "entry_id": "games-pokemon-vortex",
+      "slug": "games-pokemon-vortex",
+      "title": "Três ações independentes no jogo",
+      "alt": "Três ações apresentadas pelo site de Pokémon Vortex em torno do jogo online: capturar Pokémon, batalhar e trocar; não são etapas obrigatórias.",
+      "kind": "hub3",
+      "nodes": [
+        ["POKÉMON VORTEX", "Jogo online acessado pelo navegador."],
+        ["CAPTURAR", "Encontrar e adicionar Pokémon."],
+        ["BATALHAR", "Participar de combates."],
+        ["TROCAR", "Negociar Pokémon com outros jogadores."]
+      ],
+      "edges": [[0,1,""],[0,2,""],[0,3,""]],
+      "caption": "Ilustração editorial original de recursos descritos pelo site oficial; não inclui personagens ou elementos visuais Pokémon. Baseada em",
+      "sources": [{"label":"Pokémon Vortex — site oficial","url":"https://www.pokemon-vortex.com/"}]
+    },
+    {
+      "entry_id": "games-resident-evil",
+      "slug": "games-resident-evil",
+      "title": "Exploração com recursos limitados",
+      "alt": "Ciclo de jogo esquemático: explorar ambientes, escolher itens limitados, resolver enigmas para avançar e salvar o progresso em uma máquina de escrever.",
+      "kind": "cycle4",
+      "center": "Cada escolha muda\no risco do percurso",
+      "nodes": [
+        ["EXPLORAR", "Observar salas e encontrar passagens."],
+        ["ESCOLHER ITENS", "Inventário limitado exige priorizar."],
+        ["RESOLVER", "Enigmas abrem caminhos."],
+        ["SALVAR", "Máquinas de escrever registram o progresso."]
+      ],
+      "edges": [[0,1,""],[1,2,""],[2,3,""],[3,0,"retomar"]],
+      "caption": "Ilustração editorial original do ciclo de exploração descrito; não é planta da mansão nem imagem do jogo. Baseada em",
+      "sources": [{"label":"Resident Evil 1 (PS1) — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2024/10/resident-evil-1-ps1.html"},{"label":"Resident Evil Portal — Capcom","url":"https://game.capcom.com/residentevil/en/"}]
+    },
+    {
+      "entry_id": "games-rollercoaster-tycoon",
+      "slug": "games-rollercoaster-tycoon",
+      "title": "Projetar, operar e ajustar o parque",
+      "alt": "Ciclo de gestão: projetar atrações e caminhos, operar equilibrando visitantes, custos e metas, e ajustar o parque conforme os resultados.",
+      "kind": "cycle3",
+      "center": "Construção e\ngestão acontecem\nao mesmo tempo",
+      "nodes": [
+        ["PROJETAR", "Atrações, caminhos e serviços."],
+        ["OPERAR", "Acompanhar visitantes, custos e objetivos."],
+        ["AJUSTAR", "Rever o parque para mantê-lo funcionando."]
+      ],
+      "edges": [[0,1,"abrir"],[1,2,"observar"],[2,0,"reprojetar"]],
+      "caption": "Ilustração editorial original do ciclo de gestão; não reproduz parques, brinquedos ou interface dos jogos. Baseada em",
+      "sources": [{"label":"Chris Sawyer — informação sobre os jogos","url":"https://www.chrissawyergames.com/info.htm"}]
+    },
+    {
+      "entry_id": "games-super-mario-world",
+      "slug": "games-super-mario-world",
+      "title": "Fases conectadas por rotas",
+      "alt": "Diagrama ramificado, sem copiar o mapa do jogo: uma fase pode abrir uma rota comum ou, por saída alternativa, revelar outro caminho; Yoshi é uma opção de travessia.",
+      "kind": "branch3",
+      "nodes": [
+        ["MAPA DE FASES", "Percurso pode incluir retornos e caminhos alternativos."],
+        ["SAÍDA COMUM", "Conecta a uma rota conhecida."],
+        ["SAÍDA ALTERNATIVA", "Pode revelar outro caminho no mapa."],
+        ["YOSHI", "Acrescenta outra possibilidade de movimento."]
+      ],
+      "edges": [[0,1,""],[0,2,""],[0,3,"opção de jogo"]],
+      "caption": "Ilustração editorial original de relações de progressão; não é mapa de nível nem reprodução do jogo. Baseada em",
+      "sources": [{"label":"Super Mario World — Nintendo","url":"https://www.nintendo.com/jp/character/mario/en/history/world/index.html"}]
+    },
+    {
+      "entry_id": "games-the-sims",
+      "slug": "games-the-sims",
+      "title": "Três modos, uma casa em uso",
+      "alt": "Ciclo entre Construção, Compra e Simulação: construir a planta, escolher objetos dentro do orçamento e testar como os Sims vivem no espaço.",
+      "kind": "cycle3",
+      "center": "A casa projetada\nprecisa funcionar\nno cotidiano",
+      "nodes": [
+        ["CONSTRUÇÃO", "Levantar paredes e distribuir cômodos."],
+        ["COMPRA", "Escolher objetos que cabem no orçamento."],
+        ["SIMULAÇÃO", "Ver necessidades e rotinas em ação."]
+      ],
+      "edges": [[0,1,"mobiliar"],[1,2,"viver"],[2,0,"reorganizar"]],
+      "caption": "Ilustração editorial original dos modos descritos; não reproduz interface nem conteúdo visual de The Sims. Baseada em",
+      "sources": [{"label":"Sobre a Maxis — Electronic Arts","url":"https://careers.ea.com/pt-br/ea-studios/maxis/about"},{"label":"The Sims 1 — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2023/10/thesims1.html"}]
+    },
+    {
+      "entry_id": "internet-msn-messenger",
+      "slug": "internet-msn-messenger",
+      "title": "Presença visível antes da conversa",
+      "alt": "Sequência conceitual: a lista de contatos mostra estados online, ocupado ou ausente e oferece o contexto para abrir uma conversa.",
+      "kind": "row3",
+      "nodes": [
+        ["CONTATOS", "Lista de pessoas adicionadas ao serviço."],
+        ["PRESENÇA", "Online · ocupado · ausente."],
+        ["CONVERSA", "Mensagens e outros recursos de comunicação."]
+      ],
+      "edges": [[0,1,"estado"],[1,2,"iniciar conversa"]],
+      "caption": "Ilustração editorial original de conceitos descritos no relato; não reproduz janela, ícones ou captura do Messenger. Baseada em",
+      "sources": [{"label":"MSN Messenger — Blog Nostalgia","url":"https://nostalgia.mooon.com.br/2026/01/msn-messenger.html"},{"label":"anúncio de transição para Skype — Microsoft América Latina","url":"https://blogs.windows.com/latam/2012/11/14/el-siguiente-captulo-para-la-red-de-windows-live-messenger/"}]
+    }
+  ]
+}

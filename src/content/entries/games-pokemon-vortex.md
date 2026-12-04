@@ -18,7 +18,8 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/08/pokemon-vortex.html
 related_ids: ["games-habbo-hotel"]
-media_refs: []
+media_refs:
+  - "../../assets/media/games-pokemon-vortex.svg"
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -26,6 +27,10 @@ gaps:
 ---
 
 Pokémon Vortex é um jogo online gratuito em que se pode capturar, batalhar e trocar Pokémon. A página oficial o apresenta como sucessor espiritual de Pokémon Crater, outro jogo de navegador. A fonte não informa quando Vortex começou; por isso, não se atribui ao título uma data de lançamento ou uma circulação histórica específica no Brasil.
+
+![Três ações apresentadas pelo site de Pokémon Vortex em torno do jogo online: capturar Pokémon, batalhar e trocar; não são etapas obrigatórias.](../../assets/media/games-pokemon-vortex.svg)
+
+*Ilustração editorial original de recursos descritos pelo site oficial; não inclui personagens ou elementos visuais Pokémon. Baseada em [Pokémon Vortex — site oficial](https://www.pokemon-vortex.com/).*
 
 ## Um jogo acessado pelo navegador
 

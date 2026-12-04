@@ -37,13 +37,18 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2023/10/donkey-kong-country-snes.html
 related_ids: []
-media_refs: []
+media_refs:
+  - "../../assets/media/games-donkey-kong-country.svg"
 legacy_redirects: []
 revision: "5"
 gaps: []
 ---
 
 A trilogia clássica *Donkey Kong Country* reúne três jogos de plataforma desenvolvidos pela Rare para o Super Nintendo entre 1994 e 1996. As fases são bidimensionais, mesmo quando animais, barris e árvores parecem ter volume. A equipe modelou objetos e personagens em 3D e converteu as imagens em sprites para o console: o estilo vem da produção dos gráficos, não de um chip próprio de renderização no cartucho.
+
+![Pipeline gráfico descrito para Donkey Kong Country: objetos modelados em 3D, imagens renderizadas, convertidas em sprites e exibidas como jogo bidimensional no SNES.](../../assets/media/games-donkey-kong-country.svg)
+
+*Ilustração editorial original do processo gráfico descrito; não contém sprites ou personagens do jogo. Baseada em [história da Nintendo e da técnica ACM — Nintendo](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-History-625945.html).*
 
 ## Três aventuras, três equipes
 
