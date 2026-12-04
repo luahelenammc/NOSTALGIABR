@@ -117,9 +117,11 @@
         "PC",
         "Windows"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "internet-msn-messenger"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-7875515255393053689",
@@ -318,9 +320,11 @@
         "Nostalgia",
         "Super Nintendo"
       ],
-      "disposition": "source_index_only",
-      "reason": "Publicado no blog e preservado no índice. A triagem editorial para um possível verbete está pendente.",
-      "entry_ids": []
+      "disposition": "article_linked",
+      "reason": "Permalink do Blog Nostalgia referenciado por novo verbete publicado.",
+      "entry_ids": [
+        "games-super-mario-world"
+      ]
     },
     {
       "blogger_id": "tag:blogger.com,1999:blog-1758119818593762462.post-9174730744912087830",
