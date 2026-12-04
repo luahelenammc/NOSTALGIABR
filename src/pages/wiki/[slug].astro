@@ -109,7 +109,9 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
               <>
                 <h3>Textos do Blog Nostalgia</h3>
                 <ul class="article-blog-sources">
-                  {blogSources.map((source, index) => {\n                    const sourceNumber = citations.get(source.canonical_url);\n                    return (
+                  {blogSources.map((source) => {
+                    const sourceNumber = citations.get(source.canonical_url);
+                    return (
                     <li id={sourceNumber && !data.source_refs.includes(source.canonical_url) ? `source-reference-${sourceNumber}` : undefined} data-source-number={sourceNumber && !data.source_refs.includes(source.canonical_url) ? sourceNumber : undefined}>
                       <a href={source.canonical_url} rel="external">{source.title} <span class="link-icon" aria-hidden="true">↗</span></a>
                       <small>Lua Helena · <time datetime={source.published_at}>{source.published_at.slice(0, 4)}</time></small>
