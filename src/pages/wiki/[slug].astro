@@ -111,8 +111,9 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
                 <ul class="article-blog-sources">
                   {blogSources.map((source) => {
                     const sourceNumber = citations.get(source.canonical_url);
+                    const alreadyInBibliography = body.includes(`](${source.canonical_url})`);
                     return (
-                    <li id={sourceNumber && !data.source_refs.includes(source.canonical_url) ? `source-reference-${sourceNumber}` : undefined} data-source-number={sourceNumber && !data.source_refs.includes(source.canonical_url) ? sourceNumber : undefined}>
+                    <li id={sourceNumber && !alreadyInBibliography ? `source-reference-${sourceNumber}` : undefined} data-source-number={sourceNumber && !alreadyInBibliography ? sourceNumber : undefined}>
                       <a href={source.canonical_url} rel="external">{source.title} <span class="link-icon" aria-hidden="true">↗</span></a>
                       <small>Lua Helena · <time datetime={source.published_at}>{source.published_at.slice(0, 4)}</time></small>
                     </li>
