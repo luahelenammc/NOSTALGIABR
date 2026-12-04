@@ -18,6 +18,9 @@ export const blogUrl = webUrl.refine((value) => {
     /^\/\d{4}\/\d{2}\/[^/]+\.html$/.test(url.pathname);
 }, "Use o permalink canônico do Blog Nostalgia.");
 
+const localMediaRef = z.string().regex(/^\.\.\/\.\.\/assets\/media\/[a-z0-9]+(?:-[a-z0-9]+)*\.svg$/);
+const mediaRef = z.union([webUrl, localMediaRef]);
+
 // O parser do Astro converte datas YAML sem aspas em Date.
 const calendarDate = z.preprocess((value) => {
   if (value instanceof Date && !Number.isNaN(value.getTime())) {
@@ -58,7 +61,7 @@ export const entrySchema = z.strictObject({
   source_refs: z.array(webUrl).min(1),
   blog_refs: z.array(blogUrl).default([]),
   related_ids: z.array(identifier).default([]),
-  media_refs: z.array(webUrl).default([]),
+  media_refs: z.array(mediaRef).default([]),
   legacy_redirects: z.array(identifier).default([]),
   revision: label.default("1"),
   gaps: z.array(label).default([]),

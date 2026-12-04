@@ -1,4 +1,4 @@
-import { readdir, readFile } from "node:fs/promises";
+import { lstat, readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { z } from "astro/zod";
@@ -179,6 +179,20 @@ export async function validateContent(root = projectRoot) {
   const entries = results.map(({ value }) => value);
   const catalog = parseSourceCatalog(JSON.parse(await readFile(path.join(root, sourceCatalogPath), "utf8")), entries);
   const issues = articleIssues(entries, catalog);
+  for (const { file, data } of entries) {
+    for (const mediaRef of data.media_refs) {
+      const local = /^\.\.\/\.\.\/assets\/media\/([a-z0-9-]+\.svg)$/.exec(mediaRef);
+      if (!local) continue;
+      const mediaPath = path.join(root, "src", "assets", "media", local[1]);
+      try {
+        const stats = await lstat(mediaPath);
+        if (!stats.isFile() || stats.isSymbolicLink()) issues.push(`${file}: mídia local não é um arquivo regular: ${mediaRef}`);
+      } catch (error) {
+        if (error.code === "ENOENT") issues.push(`${file}: ativo local ausente: ${mediaRef}`);
+        else throw error;
+      }
+    }
+  }
   if (issues.length) throw new AggregateError(issues.map((issue) => new Error(issue)));
   return { entries, catalog };
 }
