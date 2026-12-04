@@ -1500,3 +1500,5 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
 .docket-count strong { color: var(--amber-text); }
 .docket-link { color: var(--archive-ink); }
 .docket-link:hover { color: var(--archive-accent); }
+
+.archive-docket { color: var(--archive-ink); }
