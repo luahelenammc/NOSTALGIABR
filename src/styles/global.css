@@ -1549,3 +1549,31 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
 .article-content .source-citation a:focus-visible {
   border-radius: .12em;
 }
+
+
+/* Provenance references use the same compact numbered bibliography treatment. */
+.article-credits .article-blog-sources,
+.article-credits .article-extra-sources {
+  padding-inline-start: 0;
+  list-style: none;
+  color: var(--muted);
+  font: .78rem/1.5 var(--ui);
+}
+.article-credits .article-blog-sources li[data-source-number],
+.article-credits .article-extra-sources li[data-source-number] {
+  position: relative;
+  margin-block: .3rem;
+  padding-inline-start: 2.15em;
+  overflow-wrap: anywhere;
+}
+.article-credits .article-blog-sources li[data-source-number]::before,
+.article-credits .article-extra-sources li[data-source-number]::before {
+  position: absolute;
+  inset-inline-start: 0;
+  color: var(--muted);
+  font: 600 .78rem/1.5 var(--mono);
+  content: "[" attr(data-source-number) "]";
+}
+.article-credits .article-blog-sources small {
+  font-size: .72rem;
+}
