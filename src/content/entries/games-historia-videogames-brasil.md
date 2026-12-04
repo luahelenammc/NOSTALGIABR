@@ -37,8 +37,7 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html
 related_ids:
   - games-lan-house
-media_refs:
-  - "../../assets/media/games-brazil-history.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -47,10 +46,6 @@ gaps:
 ---
 
 A história dos videogames no Brasil é também a história de conseguir um lugar para jogar. Um cartucho podia chegar pelo distribuidor oficial, pelo comércio informal ou emprestado de um parente; o aparelho nem sempre estava na mesma casa. Durante décadas, jogar em casa, alugar uma fita, disputar uma ficha no fliperama e depois pagar por uma hora de computador foram experiências diferentes que conviveram entre si.
-
-![Linha de formas de acesso descritas no verbete: modos fixos no Telejogo, cartuchos, locadoras e fliperamas, depois computadores compartilhados em lan houses.](../../assets/media/games-brazil-history.svg)
-
-*Ilustração editorial original dos caminhos de acesso mencionados no verbete; as práticas coexistiram e variaram por região. Baseada em [registro do Telejogo — Museu da Tecnologia do IFSP](https://museutec.ti.srt.ifsp.edu.br/acervo/jogos/j01.html); [A história dos videogames no Brasil — Blog Nostalgia](https://nostalgia.mooon.com.br/2024/09/a-historia-dos-videogames-no-brasil.html).*
 
 ## Entre o Telejogo e os clones
 

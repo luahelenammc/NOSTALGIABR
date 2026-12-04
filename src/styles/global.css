@@ -591,27 +591,6 @@ p { margin: 0; }
 .article-content pre, .article-content code { font-family: var(--mono); font-size: .85em; }
 .article-content table { display: block; overflow-x: auto; border-collapse: collapse; }
 .article-content :is(th, td) { padding: .4rem .65rem; border: 1px solid var(--line); }
-.article-figure {
-  width: min(100%, 56rem);
-  margin: 1.6rem auto 2rem;
-  padding: clamp(.65rem, 2vw, 1rem);
-  overflow-x: auto;
-  border: 1px solid var(--line);
-  border-radius: .45rem;
-  background: var(--surface);
-  scrollbar-color: var(--line) transparent;
-}
-.article-figure img { display: block; width: 100%; max-inline-size: 100%; height: auto; }
-.article-figure figcaption {
-  margin-block-start: .65rem;
-  color: var(--muted);
-  font: .9rem/1.5 var(--ui);
-}
-.figure-scroll-hint { display: none; }
-@media (max-width: 48rem) {
-  .article-figure img { width: 46rem; max-inline-size: none; }
-  .figure-scroll-hint { display: block; margin-block-end: .35rem; font-weight: 650; }
-}
 .prose-page .prose-more { margin-block-start: 1.5rem; }
 
 .article-credits {

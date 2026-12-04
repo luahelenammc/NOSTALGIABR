@@ -19,8 +19,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2026/01/msn-messenger.html
 related_ids: ["games-lan-house"]
-media_refs:
-  - "../../assets/media/internet-msn-messenger.svg"
+media_refs: []
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -28,10 +27,6 @@ gaps:
 ---
 
 MSN Messenger foi o mensageiro instantâneo da Microsoft conhecido por reunir contatos e conversas em uma lista de presença no computador. A autora do Blog Nostalgia descreve uma interface em que o estado “online”, “ocupado” ou “ausente”, o nome escolhido para exibição e os emoticons faziam parte da própria conversa. Esses recursos sustentavam uma forma visível de entrar e sair da vida social on-line.
-
-![Sequência conceitual: a lista de contatos mostra estados online, ocupado ou ausente e oferece o contexto para abrir uma conversa.](../../assets/media/internet-msn-messenger.svg)
-
-*Ilustração editorial original de conceitos descritos no relato; não reproduz janela, ícones ou captura do Messenger. Baseada em [MSN Messenger — Blog Nostalgia](https://nostalgia.mooon.com.br/2026/01/msn-messenger.html); [anúncio de transição para Skype — Microsoft América Latina](https://blogs.windows.com/latam/2012/11/14/el-siguiente-captulo-para-la-red-de-windows-live-messenger/).*
 
 ## Lista de contatos e sinais de presença
 

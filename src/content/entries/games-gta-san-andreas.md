@@ -35,8 +35,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/01/gta-sa.html
 related_ids: []
-media_refs:
-  - "../../assets/media/games-gta-san-andreas.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -44,10 +43,6 @@ gaps:
 ---
 
 *Grand Theft Auto: San Andreas* é um jogo de ação em mundo aberto da Rockstar North, lançado para PlayStation 2 em 2004. A história se passa no começo dos anos 1990. Carl “CJ” Johnson volta a Los Santos após a morte da mãe e reencontra parentes, antigos aliados e inimigos ligados à Grove Street. As missões contam essa história, mas tomam apenas parte do tempo: o jogador pode passar uma tarde dirigindo sem seguir a próxima marca no mapa.
-
-![Relação esquemática, sem escala geográfica: Los Santos remete a Los Angeles, San Fierro a San Francisco e Las Venturas a Las Vegas.](../../assets/media/games-gta-san-andreas.svg)
-
-*Ilustração editorial original de relações entre cidades; não é mapa, não está em escala e não reproduz o jogo. Baseada em [Grand Theft Auto: San Andreas — Rockstar Games](https://www.rockstargames.com/games/sanandreas).*
 
 ## Três cidades e o caminho entre elas
 

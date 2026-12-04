@@ -19,8 +19,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2024/10/rollercoaster-tycoon-1-2.html
 related_ids: ["games-the-sims", "games-lan-house"]
-media_refs:
-  - "../../assets/media/games-rollercoaster-tycoon.svg"
+media_refs: []
 legacy_redirects: []
 revision: "1"
 gaps:
@@ -28,10 +27,6 @@ gaps:
 ---
 
 *RollerCoaster Tycoon* é uma série de jogos de simulação criada por Chris Sawyer. O primeiro título foi lançado em 1999; *RollerCoaster Tycoon 2* chegou em 2002. Nos dois jogos, o parque é tanto um espaço de construção quanto uma operação a manter: o jogador planeja brinquedos, caminhos e serviços e precisa equilibrar custos, visitantes e objetivos dos cenários.
-
-![Ciclo de gestão: projetar atrações e caminhos, operar equilibrando visitantes, custos e metas, e ajustar o parque conforme os resultados.](../../assets/media/games-rollercoaster-tycoon.svg)
-
-*Ilustração editorial original do ciclo de gestão; não reproduz parques, brinquedos ou interface dos jogos. Baseada em [Chris Sawyer — informação sobre os jogos](https://www.chrissawyergames.com/info.htm).*
 
 ## Construir e administrar
 

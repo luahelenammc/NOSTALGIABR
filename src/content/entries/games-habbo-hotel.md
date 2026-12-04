@@ -36,8 +36,7 @@ source_refs:
 blog_refs:
   - https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html
 related_ids: []
-media_refs:
-  - "../../assets/media/games-habbo-hotel.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -46,10 +45,6 @@ gaps:
 ---
 
 Habbo Hotel é um mundo social online da empresa finlandesa Sulake, inaugurado em 2000. O jogador cria um avatar, escolhe roupa e aparência e entra num hotel desenhado em pixel art isométrico. Em vez de avançar por uma campanha, circula entre salas. Pode conversar, visitar festas, mobiliar um quarto ou transformar o próprio espaço em um jogo que os visitantes aprendem ali mesmo.
-
-![Diagrama de um mundo social: avatar circula entre salas públicas e quartos de usuários; mobis podem decorar e também servir a jogos improvisados.](../../assets/media/games-habbo-hotel.svg)
-
-*Ilustração editorial original de relações funcionais; não reproduz o hotel, a interface nem pixel art de terceiros. Baseada em [tipos de jogos e competições — Habbo](https://help.habbo.com.br/hc/pt-br/articles/360011503380-Tipos-de-Jogos); [Habbo Hotel — Blog Nostalgia](https://nostalgia.mooon.com.br/2025/12/habbo-hotel.html).*
 
 ## Um hotel construído em dois níveis
 

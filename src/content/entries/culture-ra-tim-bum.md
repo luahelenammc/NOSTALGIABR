@@ -22,18 +22,13 @@ source_refs:
 blog_refs:
   - "https://nostalgia.mooon.com.br/2025/10/ra-tim-bum-1990.html"
 related_ids: ["culture-cade-o-leo", "culture-zapping-zone"]
-media_refs:
-  - "../../assets/media/ra-tim-bum-formato-em-quadros.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps: []
 ---
 
 *Rá-Tim-Bum* foi um programa infantil da TV Cultura que estreou em 5 de fevereiro de 1990. Uma família diante da televisão abria e fechava a atração. Entre uma cena e outra, o programa mudava de assunto, personagens e técnicas como quem muda de canal: uma história podia dar lugar a uma charada, a uma aula cômica ou a um pequeno número musical. Não era preciso acompanhar uma trama de um dia para o outro.
-
-![Faixa esquemática do formato: uma família abre o programa, quadros independentes variam o assunto e a família volta no encerramento.](../../assets/media/ra-tim-bum-formato-em-quadros.svg)
-
-*Ilustração editorial original do formato em quadros; os exemplos não reproduzem imagens da série. Baseada em [Almanaque infantojuvenil — TV Cultura](https://assets.tvcultura.com.br/upload/tvcultura/acontece/20190607180356_almanaque-infantojuvenil.pdf#page=12).*
 
 ## Quem aparecia entre a abertura e o fim
 

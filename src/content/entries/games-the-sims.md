@@ -37,8 +37,7 @@ blog_refs:
   - https://nostalgia.mooon.com.br/2025/01/the-sims-2.html
   - https://nostalgia.mooon.com.br/2025/04/the-sims-3.html
 related_ids: []
-media_refs:
-  - "../../assets/media/games-the-sims.svg"
+media_refs: []
 legacy_redirects: []
 revision: "5"
 gaps:
@@ -46,10 +45,6 @@ gaps:
 ---
 
 *The Sims* é uma série de simulação de vida criada pela Maxis e publicada pela Electronic Arts. No primeiro jogo, lançado em 2000, o jogador cria uma família, escolhe onde ela vai morar e acompanha o dia a dia de seus integrantes. Construir uma casa, arranjar trabalho e manter amizades podem ser objetivos, mas o jogo não tem uma campanha única. Uma casa bem planejada, uma família em confusão ou um vizinho inconveniente dão origem a histórias diferentes com as mesmas regras.
-
-![Ciclo entre Construção, Compra e Simulação: construir a planta, escolher objetos dentro do orçamento e testar como os Sims vivem no espaço.](../../assets/media/games-the-sims.svg)
-
-*Ilustração editorial original dos modos descritos; não reproduz interface nem conteúdo visual de The Sims. Baseada em [Sobre a Maxis — Electronic Arts](https://careers.ea.com/pt-br/ea-studios/maxis/about); [The Sims 1 — Blog Nostalgia](https://nostalgia.mooon.com.br/2023/10/thesims1.html).*
 
 ## A casa como centro do jogo
 
