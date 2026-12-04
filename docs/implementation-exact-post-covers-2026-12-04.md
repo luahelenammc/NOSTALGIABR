@@ -8,7 +8,7 @@ A titular do projeto confirmou autorização direta para implementar e publicar 
 
 O conjunto contém 19 arquivos WebP locais para 21 verbetes mapeados: dois arquivos são reutilizados em pares de verbetes conforme a relação editorial já registrada no inventário anterior. A origem de cada arquivo é a imagem principal do post público correspondente, identificada pela mesma mídia `og:image`/corpo e conferida visualmente. Os arquivos removem metadados privados; mantêm o enquadramento, com redução proporcional apenas para limitar a dimensão máxima a 1600 px. O GIF de Resident Evil foi convertido em WebP animado preservando os quadros.
 
-As capas aparecem no início do conteúdo do artigo, com texto alternativo conciso e legenda vinculada ao post. Não foi publicada URL, foto nem metadado do álbum privado.
+As capas aparecem logo após o cabeçalho do verbete e antes do índice e do texto, com texto alternativo conciso e legenda vinculada ao post. Não foi publicada URL, foto nem metadado do álbum privado.
 
 ## Inventário por verbete
 
