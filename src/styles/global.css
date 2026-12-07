@@ -1039,7 +1039,7 @@ input[type="search"] {
 .article-grid { gap: clamp(1.25rem, 2.6vw, 2.2rem); }
 .article-main { min-width: 0; }
 .article-cover { width: min(100%, 48rem); margin: 0 auto clamp(1.5rem, 3vw, 2.25rem); }
-.article-cover img { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; border-radius: .35rem; }
+.article-cover img { display: block; width: calc(100% - 16px); height: auto; max-width: calc(100% - 16px); margin: 8px; object-fit: contain; border-radius: 15%; }
 .article-cover figcaption { margin-block-start: .55rem; color: var(--muted); font-size: .875rem; line-height: 1.5; }
 .article-content > :is(h2, h3, h4):first-child { margin-block-start: .25em; }
 .article-content :is(p, ul, ol, blockquote, pre) { margin-block-end: 1em; }
