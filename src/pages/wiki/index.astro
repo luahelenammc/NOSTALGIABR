@@ -7,7 +7,7 @@ import { withBase } from "../../lib/paths";
 const entries = (await getCollection("entries", ({ data }) => data.status === "published"))
   .sort((a, b) => a.data.title.localeCompare(b.data.title, "pt-BR"));
 ---
-<SiteLayout title="Enciclopédia">
+<SiteLayout title="Enciclopédia" description="Verbetes sobre jogos, cultura digital, televisão, objetos e práticas cotidianas no Brasil, organizados com contexto e fontes.">
   <header class="page-intro">
     <p class="eyebrow">Enciclopédia</p>
     <h1>Um mapa do que a gente viveu.</h1>
