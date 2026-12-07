@@ -1587,7 +1587,7 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
 .article-content figure {
   padding: clamp(.5rem, 1.25vw, .8rem);
   border: 1px solid var(--xp-border);
-  border-radius: 1.8rem;
+  border-radius: 1.15rem;
   background: linear-gradient(180deg, var(--xp-panel-top), var(--xp-panel-bottom));
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,.82),
@@ -1596,7 +1596,7 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
     0 8px 18px rgba(27,76,123,.18);
 }
 .article-cover {
-  margin-block: clamp(1.45rem, 2.8vw, 2rem) clamp(1.75rem, 3.2vw, 2.5rem);
+  margin-block: clamp(1.25rem, 2.5vw, 1.65rem) clamp(1.5rem, 3vw, 2.2rem);
 }
 .article-content figure {
   width: min(100%, 48rem);
@@ -1609,15 +1609,17 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
   max-width: 100%;
   height: auto;
   margin: 0;
-  border-radius: 1.5rem;
+  border-radius: 1rem;
   object-fit: contain;
 }
+/* Image-only paragraphs use the image spacing once, without stacking paragraph margins. */
+.article-content p:has(img) { margin-block: 0; }
 .article-content img {
   display: block;
   width: auto;
   max-width: min(100%, 48rem);
   height: auto;
-  margin: clamp(1.5rem, 3vw, 2.25rem) auto;
+  margin: clamp(1.25rem, 2.5vw, 1.9rem) auto;
   border-radius: 1.5rem;
   box-shadow:
     0 2px 0 var(--xp-border),
@@ -1636,12 +1638,12 @@ input[type="search"]::placeholder { color: var(--muted); opacity: 1; }
   .article-cover,
   .article-content figure {
     padding: .45rem;
-    border-radius: 1.35rem;
+    border-radius: .95rem;
   }
   .article-cover img,
   .article-content figure img,
   .article-content img {
-    border-radius: 1.1rem;
+    border-radius: .85rem;
   }
   .article-content figure figcaption,
   .article-cover figcaption {
