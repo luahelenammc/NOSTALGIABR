@@ -40,6 +40,33 @@ const blogSources = data.blog_refs.flatMap((url) => {
   return match ? [match] : [];
 });
 const coverSource = data.post_cover && sourceMap.get(data.post_cover.source);
+const articleUrl = new URL(entryPath(data.slug), Astro.site ?? Astro.url).href;
+const siteUrl = new URL(withBase(), Astro.site ?? Astro.url).href;
+const articleStructuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      mainEntityOfPage: { "@type": "WebPage", "@id": articleUrl },
+      headline: data.title,
+      description: data.summary,
+      dateModified: data.updated,
+      author: data.authors.map((name) => ({ "@type": "Person", name })),
+      publisher: { "@type": "Organization", name: "NOSTALGIABR", url: siteUrl },
+      ...(data.post_cover ? { image: new URL(withBase(`images/post-covers/${data.post_cover.file}`), Astro.site ?? Astro.url).href } : {}),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: siteUrl },
+        { "@type": "ListItem", position: 2, name: "Enciclopédia", item: new URL(withBase("wiki/"), Astro.site ?? Astro.url).href },
+        { "@type": "ListItem", position: 3, name: data.title, item: articleUrl },
+      ],
+    },
+  ],
+};
+const articleStructuredDataJson = JSON.stringify(articleStructuredData)
+  .replaceAll("<", "\\u003c").replaceAll("\u2028", "\\u2028").replaceAll("\u2029", "\\u2029");
 const articlePortals = portals.filter((portal) => data.portals.includes(portal.id));
 const fileName = entry.filePath?.split("/").pop();
 const historyUrl = fileName && `https://github.com/luahelenammc/NOSTALGIABR/commits/main/src/content/entries/${encodeURIComponent(fileName)}`;
@@ -55,7 +82,8 @@ const updated = new Date(`${data.updated}T00:00:00Z`).toLocaleDateString("pt-BR"
     </section>
   </SiteLayout>
 ) : (
-  <SiteLayout title={data.title} description={data.summary}>
+  <SiteLayout title={data.title} description={data.summary} ogType="article" socialImage={data.post_cover ? withBase(`images/post-covers/${data.post_cover.file}`) : undefined}>
+    <script slot="head" type="application/ld+json" set:html={articleStructuredDataJson} />
     <nav class="breadcrumbs" aria-label="Trilha de navegação">
       <ol><li><a href={withBase()}>Início</a></li><li><a href={withBase("wiki/")}>Enciclopédia</a></li><li aria-current="page">{data.title}</li></ol>
     </nav>

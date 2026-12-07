@@ -6,7 +6,7 @@ import { entryPath, withBase } from "../../lib/paths";
 const entries = await getCollection("entries", ({ data }) => data.status === "published");
 const hrefs = entries.map((entry) => entryPath(entry.data.slug));
 ---
-<SiteLayout title="Verbete aleatório">
+<SiteLayout title="Verbete aleatório" robots="noindex,follow">
   <section class="page-intro">
     <p class="eyebrow">Verbete aleatório</p>
     <h1>Deixa a lembrança escolher.</h1>

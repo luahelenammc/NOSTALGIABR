@@ -24,6 +24,7 @@ npm run preview
 
 - Os verbetes em Markdown ficam em [`src/content/entries/`](src/content/entries/). O [esquema de conteúdo](src/lib/entry-schema.ts) define os campos e os estados editoriais. O site público usa os verbetes com estado `published`.
 - O [índice do Blog Nostalgia](src/data/blog-sources.json) registra os textos e seus endereços canônicos. Veja a [política editorial](CONTENT_POLICY.md) para os critérios de documentação, publicação e uso de mídia.
+- O [guia de descoberta e indexação](docs/search-discovery.md) documenta sitemap, `robots.txt`, metadados e as etapas que dependem de contas de webmaster.
 - Para sugerir uma correção ou tema, use o [guia de contribuição](CONTRIBUTING.md). O [aviso de direitos e créditos](NOTICE.md) explica a situação do código, do conteúdo e das referências externas.
 
 Para atualizar o índice com uma nova captura do Atom público, siga o [guia de importação](scripts/import-blog/README.md). A ajuda do comando está em `npm run import:blog -- --help`.
